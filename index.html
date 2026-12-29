@@ -3,8 +3,7 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Touchline · Premier League 2026/27</title>
 <meta name="description" content="Premier League team scouting, form, chance quality and player performance. 2026/27 season.">
-<style>
-*{box-sizing:border-box}
+<style>*{box-sizing:border-box}
 :root{--deep:#102f29;--green:#087455;--border:#dce4df;--mute:#586963;--red:#b03e35;--light:#e2f6e9;--ink:#142c26;--lime:#bafa80}
 body{margin:0;background:#f3f6f4;color:var(--ink);font:1rem/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
 .wrap{max-width:1480px;margin:auto;padding:0 4%}header{background:#0c2924;color:white}
@@ -94,6 +93,13 @@ textarea{width:100%;border:1px solid #b6c9bf;border-radius:9px;resize:vertical;m
 @media(max-width:760px){.top{height:auto;flex-direction:column;gap:8px;align-items:stretch}.brand{margin-top:14px;font-size:1.25rem}.brand svg{width:28px;height:26px}.season{display:block;position:absolute;top:18px;right:4%}nav{gap:8px;justify-content:space-between}nav a{font-size:clamp(.75rem,3.45vw,.9rem);padding:5px 0 10px}}
 @media(max-width:390px){.footballer span{font-size:.75rem}.dossier .footer a{padding:5px}.dossier .footer{padding:10px}.season{font-size:.77rem}}
 
+.past,.perspective button{display:flex;align-items:center;gap:12px;background:#f1f6f4;color:var(--ink);border:1px solid var(--border);padding:12px 14px;border-radius:10px;text-decoration:none;margin:12px 0 18px}.past b,.past small{display:block}.past:hover,.perspective button:hover{border-color:var(--green)}.past b{font-size:.94rem}
+.resultSides{grid-template-columns:1fr 92px 1fr}.resultSides strong{color:var(--lime);font-size:2.1rem}.reviewStats{padding:16px 21px;background:#f6f9f8;margin:20px 0;border-radius:12px}.reviewStats .row{padding:0 10px}.reviewStats .split{grid-template-columns:1fr 153px 1fr;margin:8px 0}.reviewStats .track{height:7px;background:#e3eae7}
+.turns{padding:0 0 0 20px;margin:19px 0 0 5px;border-left:2px solid #c1dfd1;list-style:none}.turns li,.breakdown li{position:relative;margin:0 0 18px}.turns li:before{content:'';position:absolute;left:-27px;top:6px;width:11px;height:11px;border-radius:50%;background:#0c8264;box-shadow:0 0 0 4px white}.turns h4{color:#09654c}.breakdown{padding-left:21px}.breakdown li::marker{color:var(--green)}
+.perspective{display:flex;gap:10px}.perspective button{flex:1;justify-content:center;margin:6px 0 4px}.perspective button[aria-pressed=true]{background:var(--deep);color:white}#angle{scroll-margin-top:12px}.reviewNext+.reviewNext{margin-top:22px}.reviewNext .past{margin-bottom:9px}
+@media(max-width:950px){nav{gap:14px}.top{gap:14px}.season{display:none}.reviewStats .split{grid-template-columns:1fr 106px 1fr}}
+@media(max-width:760px){nav{overflow-x:auto;gap:17px;white-space:nowrap}.season{display:block}.top{gap:7px}.reviewStats{padding:12px 7px}.resultSides{grid-template-columns:1fr 65px 1fr}.resultSides strong{font-size:1.6rem}.gameTabs{flex-wrap:wrap;gap:0 16px}.gameTabs button{font-size:.84rem}.perspective button{padding:8px 5px;gap:6px}.reviewStats .row{padding:0 8px}}
+@media(max-width:510px){.gameTabs{display:grid;grid-template-columns:1fr 1fr;gap:0 10px}.gameTabs button{padding:11px 0 8px}.reviewStats .split{grid-template-columns:1fr 90px 1fr}.reviewStats .split small{font-size:.77rem}nav{gap:13px}}
 </style>
 </head>
 <body>
@@ -680,8 +686,8 @@ const reports={
  "NFO": {
   "headline": "Forest’s finishing deficit runs deeper than Delap",
   "attack": "Glasner’s wing-backs stretch the field, letting Delap drift wide or drop to release Ndoye. At Sunderland the striker supplied the cross for one goal, then sent a pass over the defence and sprinted to finish the return. Delap and Ndoye have nine goals from 9.3 xG between them. Look beyond that pair for the source of the team’s 10.7-goal shortfall.",
-  "defence": "Forest’s back five can limit shot quality. At Old Trafford, United took 16 shots for just 0.58 xG by Sky’s count, yet scored twice in four minutes. Sitting so deep made the comeback harder. Sunderland exposed a different weakness, rotating Hume and Mukiele on the right and later winning a second ball from a long throw.",
-  "test": "When opponents sit off, check whether the wing-backs can get behind them. Forest mustered only 0.67 open-play xG at United. Repeated low totals against vulnerable defences would weaken the case that finishing alone is holding them back.",
+  "defence": "Forest’s back five can limit shot quality. At Old Trafford, United took 16 shots for just 0.62 xG by Sky’s count, yet scored twice in four minutes. Sitting so deep made the comeback harder. Sunderland exposed a different weakness, rotating Hume and Mukiele on the right and later winning a second ball from a long throw.",
+  "test": "When opponents sit off, check whether the wing-backs can get behind them. Forest mustered only 0.75 open-play xG at United. Repeated low totals against vulnerable defences would weaken the case that finishing alone is holding them back.",
   "players": [
    [
     "Morgan Gibbs-White",
@@ -879,8 +885,8 @@ const reports={
  },
  "MUN": {
   "headline": "Better against Forest, still vulnerable to clear chances",
-  "attack": "Pochettino used Mount drifting inside from the left against Forest, leaving Dorgu room to advance and giving Tielemans another short passing option. The corners mattered more than the ball circulation. Both goals followed routines and Sky recorded only 0.31 open-play xG from United. Across the season they lead the league with 322 shots but rank seventh with 45 big chances.",
-  "defence": "There is a real distinction between limiting shots and protecting the middle. United have conceded the eighth fewest attempts, yet only Ipswich have allowed more than their 61 big chances. Forest still missed two in United’s first clean sheet. The 1.01 xG conceded is encouraging. Away from Old Trafford they remain winless in nine with 19 goals conceded.",
+  "attack": "Pochettino used Mount drifting inside from the left against Forest, leaving Dorgu room to advance and giving Tielemans another short passing option. The corners mattered more than the ball circulation. Both goals followed routines and Sky recorded only 0.33 open-play xG from United. Across the season they lead the league with 322 shots but rank seventh with 45 big chances.",
+  "defence": "There is a real distinction between limiting shots and protecting the middle. United have conceded the eighth fewest attempts, yet only Ipswich have allowed more than their 61 big chances. Forest still missed two in United’s first clean sheet. The 1.07 xG conceded is encouraging. Away from Old Trafford they remain winless in nine with 19 goals conceded.",
   "test": "Look for the midfielder protecting Dorgu’s side when Mount drifts inside. Upgrade the defence if opponents repeatedly get pushed into long shots after turnovers, particularly away. A second clean sheet would mean less if opponents still reach the six-yard area.",
   "players": [
    [
@@ -1695,7 +1701,7 @@ const previews={
  },
  "MUN": {
   "title": "Hume can test United’s makeshift left side",
-  "verdict": "United have a slight home advantage through Fernandes and Rashford, especially with Angulo suspended. Sky recorded just 0.58 xG for United in the Forest win. Sunderland have kept clean sheets on their last two league trips and can challenge a reshuffled defence with Hume’s crosses and Danso’s throws.",
+  "verdict": "United have a slight home advantage through Fernandes and Rashford, especially with Angulo suspended. Sky recorded just 0.62 xG for United in the Forest win. Sunderland have kept clean sheets on their last two league trips and can challenge a reshuffled defence with Hume’s crosses and Danso’s throws.",
   "teams": [
    {
     "xi": [
@@ -2145,8 +2151,8 @@ let activeFixture='HUL',view='Tactics'
 const kickoff=([a,b,d,t])=>`${d===30?'Wed':'Thu'} ${d} Dec · ${t} HKT`
 const formation=v=>v.xi.slice(1).map(row=>row.length).join('–')
 const fixtureTitle=f=>brief(by(f[0]))+' vs '+brief(by(f[1]))
-const tabsPreview=['Tactics','Predicted XIs','What to watch']
-const displayTab=['tactics','lineups','watch']
+const tabsPreview=['Tactics','Predicted XIs','What to watch','Last meeting']
+const displayTab=['tactics','lineups','watch','history']
 const scheduleURL='https://www.premierleague.com/en/news/4713230'
 function previewCard(f){
  const v=previews[f[0]]
@@ -2171,9 +2177,9 @@ function signal(f){
 }
 function previewPage(){
  let f=getFixture(activeFixture),[a,b]=f,v=previews[a]
- let section=view==='Tactics'?`<div class="eyebrow">Matchup verdict</div><h2>${v.title}</h2><p>${v.verdict}</p>
+ let section=view==='Last meeting'?historyPanel(a,b):view==='Tactics'?`<div class="eyebrow">Matchup verdict</div><h2>${v.title}</h2><p>${v.verdict}</p>
  <div class="battles"><h3>Key tactical battles</h3><ul>${v.battles.map(([title,note])=>`<li><h4>${title}</h4><p>${note}</p></li>`).join('')}</ul></div>
- ${signal(f)}`:
+ ${signal(f)}<section class="section"><h3>Previous match reviews</h3>${backLink(a)}${backLink(b)}<a class="button" href="#preview/${a}/history">Last league meeting</a></section>`:
  view==='Predicted XIs'?`<h2>Projected starting lineups</h2><p class="muted">Both sides attack towards the top. These are projections based on recent games and team news.</p>
  <div class="pairfields">${v.teams.map((t,i)=>pitchLineup(f[i],t)).join('')}</div>`:
  `<div class="eyebrow">Opening 15 minutes</div><h2>What to watch</h2><ul class="watchlist">${v.watch.map(s=>`<li>${s}</li>`).join('')}</ul>
@@ -2186,6 +2192,876 @@ function previewPage(){
  <div class="pad">${section}
  <details class="section"><summary>Team news and sources</summary><p class="muted">Projected on 29 December 2026 from published team news, recent selections and tactical fit. Recheck late fitness calls before kickoff. Season and recent xG use different models.</p>${sources.map(link).join('')}<a href="#guide">Data methods</a></details></div>
  <div class="footer"><a class="button" href="#league/${a}/Tactics">${a} report</a><a class="button" href="#league/${b}/Tactics">${b} report</a><a class="button" href="#compare/${a}/${b}">${icon('compare')}Compare</a></div></article></div>`
+}
+
+
+</script><script>
+const reviews={
+ "NEW": {
+  "title": "Haaland split the line, then drew it in",
+  "verdict": "Newcastle matched City for shots and split possession almost evenly. City created more than twice as much open-play xG. Haaland stretched the back line for the opener and then occupied two defenders to free Doku. Those contrasting movements decided the game.",
+  "phases": [
+   [
+    "17′ · Gvardiol sees the run",
+    "Gvardiol had time to look up and slide a low pass through Newcastle’s defence. Haaland accelerated beyond Burn and Hall, beating Horníček as he advanced. The first problem was the distance to the passer. Once Gvardiol could see the run without rushing his delivery, Newcastle needed to retreat together or catch Haaland offside. They did neither."
+   ],
+   [
+    "41′–44′ · City recover immediately",
+    "Donnarumma caught the ball but threw it straight into Murphy’s path. Murphy let it drop and lifted it over the stranded keeper. From the restart Haaland held off two opponents and fed Doku, who curled in from the edge of the area. The danger changed from a run beyond the defence to a winger receiving as defenders converged centrally."
+   ],
+   [
+    "Second half · City still threaten behind",
+    "Fernández-Pardo had a shot deflected wide while Semenyo forced one close-range intervention and put another effort narrowly past the post. Fresh legs then mattered. O’Reilly exchanged passes with Gvardiol and Thiaw had to clear near the line. Dedić tested Donnarumma at the other end before Cherki’s late shot was tipped against the post. Chasing the equaliser kept Newcastle vulnerable."
+   ]
+  ],
+  "teams": {
+   "NEW": {
+    "worked": "Murphy’s crosses and Fernández-Pardo’s acceleration forced City’s centre-backs to defend while turning. Newcastle also won possession high enough to create immediate chances. One risky clearance from Donnarumma brought a shot from Barnes before Murphy punished another distribution error. Staying alert when the keeper had the ball gave Newcastle an extra route to goal.",
+    "failed": "A González recovery went through Barnes to Ramsey, who delayed until City recovered their shape. Newcastle’s first forward pass often left the next receiver with another decision to make. Defensively, Hall was chasing Haaland alongside Burn for the opener. The available sequence shows a gap behind the line but doesn’t establish that Hall moving inside in possession caused it.",
+    "fix": "Give Hall a conditional midfield role. When Barnes holds the touchline, Hall can step beside González and release Ramsey beyond the striker on a regain. Keep Miley deeper on the opposite side. This costs Murphy an overlap and requires Barnes to recover quickly if Semenyo stays high.",
+    "next": "Against Forest, track whether Hall can draw Muñoz out and release Barnes inside Jair Cunha. If Gibbs-White tracks Hall and Muñoz stays home, the left-side advantage disappears. Check whether Newcastle switch to Murphy before Williams can recover or keep forcing Barnes into two defenders."
+   },
+   "MCI": {
+    "worked": "City gave Newcastle’s full-backs different jobs on consecutive attacks. Semenyo could threaten Hall directly while Gvardiol had the range to find Haaland from deeper positions. Doku could either hold Miley wide or come inside once Haaland attracted cover. Even after taking the lead, Gvardiol’s combination with O’Reilly gave City a runner beyond the winger.",
+    "failed": "Newcastle put the goalkeeper under pressure even after he secured possession because the next pass was predictable. Donnarumma’s clearance let Barnes shoot and his throw gave Murphy a finish over an empty goalmouth. An attack that starts with the goalkeeper needs a short option facing forward, especially when the nearest midfielder has an opponent behind him.",
+    "fix": "Drop Anderson diagonally towards one centre-back and keep Bouaddi higher on the opposite side. If Murphy follows Anderson, the full-back becomes the safer first pass. If he stays wide, Anderson can turn. The extra support slows the counter and gives Newcastle more time to recover behind the ball.",
+    "next": "At Everton, see whether Doku can isolate Röhl before Garner slides across. A quick switch from Anderson could make that possible. If Everton keep a second defender outside and force Doku backwards, watch whether Cherki can move beyond Garner into the space that opens centrally."
+   }
+  },
+  "evidence": [
+   [
+    "Shots",
+    "12",
+    "12"
+   ],
+   [
+    "On target",
+    "5",
+    "6"
+   ],
+   [
+    "xG",
+    "0.97",
+    "2.16"
+   ],
+   [
+    "Open-play xG",
+    "0.87",
+    "2.02"
+   ],
+   [
+    "xG on target",
+    "1.12",
+    "1.26"
+   ]
+  ],
+  "provider": "Sky Sports",
+  "sources": [
+   [
+    "Sky Sports · Match statistics",
+    "https://www.skysports.com/football/newcastle-vs-man-city/stats/8399565158750403232"
+   ],
+   [
+    "Manchester City · Sequences and changes",
+    "https://live.mancity.com/news/mens/newcastle-v-city-boxing-day-2026-match-report-63933909"
+   ],
+   [
+    "The Guardian · Haaland and Doku",
+    "https://www.theguardian.com/football/2026/dec/26/newcastle-manchester-city-premier-league-match-report"
+   ],
+   [
+    "Tactical Football Analysis · Newcastle recoveries",
+    "https://tacticalfootballanalysis.com/newcastle-united-manchester-city-premier-league-2026-2027-tactical-analysis/"
+   ]
+  ]
+ },
+ "MUN": {
+  "title": "Two corners hid United’s open-play problem",
+  "verdict": "United earned territory and defended their lead with commitment. Their first league clean sheet came within a goal-line clearance of disappearing, though. Both goals started with corners and 16 shots generated only 0.62 xG. The result flatters the attacking performance.",
+  "phases": [
+   [
+    "First half · Dorgu stretches the five",
+    "Maguire found Fernandes running beyond midfield with a lofted pass, and a deflection forced Sels to scramble. Rashford also went close down the left channel. Dorgu then ran beyond the defence, sought Tielemans and saw Mount finish the loose ball. Dorgu was offside. The movement still showed how a late midfield run could compete with Forest’s three centre-backs."
+   ],
+   [
+    "47′–51′ · Two answers to the same defence",
+    "Fernandes delivered from the left, Mount volleyed and the deflection fell to Tielemans for the opener. Soon afterwards Williams blocked Fernandes at the back post. United took the resulting corner quickly, this time finding Rashford short on the left edge of the box. His strike went in off the near post before Forest could close the angle."
+   ],
+   [
+    "62′ · A clean sheet on the line",
+    "With Forest chasing, Lammens parried Delap’s header and Gibbs-White struck the rebound. Mazraoui headed it off the line. The striker had occupied the central defenders, leaving the next shot to a midfielder arriving behind him. Another handling error later gave Gibbs-White a further opening. United’s second line of cover saved them when the first intervention failed."
+   ]
+  ],
+  "teams": {
+   "MUN": {
+    "worked": "United alternated runs beyond Forest’s last line with quick combinations in front of it. That helped earn seven corners. Mount attacked the first delivery after half-time and Tielemans stayed alive to the loose ball. By taking the next one short, Fernandes found a shooting lane outside the crowd that had contested the earlier delivery.",
+    "failed": "For all their possession United managed just 0.33 open-play xG. The disallowed Mount finish illustrates the timing problem. Dorgu broke beyond the line before the ball came. At the other end, the midfield never fully removed Delap’s layoff to Gibbs-White. Once United led, relying on Lammens to control the first header nearly cost them.",
+    "fix": "Hold one of Mainoo or Tielemans close to Delap’s receiving zone and release the other only as the wide runner starts. That gives United a later arrival for cutbacks and cover against Gibbs-White. The cost is one fewer player pressing the initial clearance if Forest go long.",
+    "next": "Against Sunderland, check whether Fernandes can release Mount inside Hume while Rashford occupies Danso. If Ahoka follows Fernandes deep, that channel should open. If United settle for repeated crosses against three centre-backs and again depend on a corner, the Forest win offers little evidence of attacking progress."
+   },
+   "NFO": {
+    "worked": "Forest limited the value of United’s shots and found a way to move past the first challenge when Delap received with his back to goal. Gibbs-White could run onto the layoff or follow the striker’s header. Both actions asked Shaw and Maguire to defend the next movement while still dealing with the first.",
+    "failed": "The first corner exposed Forest to a deflection inside the box. The second exposed the time it took to reset outside it. Williams had just saved a shooting opportunity with a block when Rashford received the short pass. Forest generated the better xG total, but two linked chances in the same 62nd-minute attack were contingent on the first shot staying out.",
+    "fix": "Assign one player to the short option immediately whenever the ball goes behind, with another protecting the top of the area. Leave Delap available to secure the clearance. That reduces the number defending the initial delivery, so Milenković’s aerial presence could become more valuable than an additional midfielder inside the box.",
+    "next": "At Newcastle, watch for Delap dropping towards González and releasing Gibbs-White beyond him. If Thiaw follows, Igor Jesus could attack the gap beside Burn. If González handles the layoff alone and both centre-backs stay deep, Forest need quicker width from Williams to disorganise that cover."
+   }
+  },
+  "evidence": [
+   [
+    "Shots",
+    "16",
+    "13"
+   ],
+   [
+    "Corners",
+    "7",
+    "2"
+   ],
+   [
+    "xG",
+    "0.62",
+    "1.07"
+   ],
+   [
+    "Open-play xG",
+    "0.33",
+    "0.75"
+   ],
+   [
+    "Big chances missed",
+    "0",
+    "2"
+   ]
+  ],
+  "provider": "Sky Sports",
+  "sources": [
+   [
+    "Sky Sports · Match statistics",
+    "https://www.skysports.com/football/man-utd-vs-n-forest/stats/6687971766930714232"
+   ],
+   [
+    "Manchester United · Match report",
+    "https://www.manutd.com/en/matches/mens-team/manchester-united-v-nottingham-forest-premier-league-20261227"
+   ],
+   [
+    "The Guardian · Corner routines and Forest response",
+    "https://www.theguardian.com/football/2026/dec/27/manchester-united-nottingham-forest-premier-league-match-report"
+   ]
+  ]
+ },
+ "EVE": {
+  "title": "Everton lost the space outside their own box",
+  "verdict": "Everton had 18 shots and the higher xG but tested Roefs only twice. Sunderland threatened early, then defended a lead for most of the second half. Two unchallenged finishes from distance turned Everton’s collapse around loose balls into a decisive margin.",
+  "phases": [
+   [
+    "Opening minutes · A pass across danger",
+    "Hackney’s square pass and Tarkowski’s slip put Angulo through almost immediately. Pickford saved and Branthwaite blocked Tutierov’s follow-up. Soon Sadiki worked his way down the left and pulled the ball across the six-yard area, where Tutierov missed contact. The second move produced no shot despite reaching an area Everton should have protected first."
+   ],
+   [
+    "41′ · The free man behind the duel",
+    "Danso launched a long throw, Ahoka won the first header and the ball dropped to Angulo outside the crowd. He struck first time into the bottom corner. Everton’s defenders had a clear aerial contest to attack. The less obvious responsibility was covering the space behind that contest, where Angulo could see both the dropping ball and the goal."
+   ],
+   [
+    "Half-time to 70′ · Territory changes hands",
+    "George and O’Brien replaced Dibling and Röhl. Everton pushed Sunderland back, with Branthwaite, Mykolenko and Grealish all getting opportunities to equalise. Then O’Brien gave the ball away, Tutierov found Sadiki and nobody closed down the midfielder before he fired in from 25 yards. A turnover recreated the same free shooting zone as the long throw."
+   ]
+  ],
+  "teams": {
+   "EVE": {
+    "worked": "Pickford and Branthwaite combined to stop the early break and Pickford also clawed away Mukiele’s header. After the interval Everton forced Sunderland to defend sustained pressure. The right-sided changes coincided with openings for a centre-back, a left-back and a winger, a sign that Everton could bring more players into the attack as Sunderland sat deeper.",
+    "failed": "With Garner suspended, Hackney and Armstrong struggled to protect the centre. The goals came from different situations but shared a missing defensive action. Nobody reached Angulo or Sadiki before the strike. In attack, Everton’s 1.41 xG translated into just 0.26 xG on target. Their time spent chasing explains why the shot count looks more encouraging than the chances felt.",
+    "fix": "Give the deeper midfielder a clear job on long throws. Stay goal-side of the player outside the contest and close as the ball drops. During build-up, stagger the midfield pair to leave someone behind a square pass. That removes one forward option for Dewsbury-Hall but offers protection if possession changes.",
+    "next": "Against City, watch whether Garner can screen Cherki when Röhl goes out to Doku. If Hackney stays near Garner, Everton might force City into wider crosses. If both midfielders slide across together and Haaland pins Tarkowski, Cherki could receive in the same uncovered shooting zone."
+   },
+   "SUN": {
+    "worked": "Angulo attacked depth early and then held his position outside the aerial contest for the opener. Sadiki likewise contributed as both a provider from the left and a finisher through the middle. Those changes of role gave Sunderland a route to goal without Brobbey. Five efforts on target generated 1.72 xG on target, helped by exceptional shot placement.",
+    "failed": "Sunderland had trouble getting out after Everton’s half-time changes. Defending a lead helps explain the 37.3% possession, but allowing 11 corners gave Everton repeated chances to bring Branthwaite forward. The second goal relieved that pressure through an opponent’s mistake and an outstanding finish. A repeatable route out of the block remained harder to identify.",
+    "fix": "Keep Tutierov high enough to receive a clearance and ask the nearer midfielder to run beyond him immediately. Hold the far wing-back alongside the centre-backs until the pass sticks. This gives the team a route upfield but leaves less support at the edge of its own box if the first duel is lost.",
+    "next": "At Old Trafford, suspended Angulo leaves a vacancy around Danso’s throws. Watch whether Sadiki can collect the second ball outside Maguire while Isidor pins Shaw. If Tielemans controls that space and Fernandes receives the clearance, Sunderland’s attacking restart could instead release Rashford on the counter."
+   }
+  },
+  "evidence": [
+   [
+    "Shots",
+    "18",
+    "11"
+   ],
+   [
+    "On target",
+    "2",
+    "5"
+   ],
+   [
+    "xG",
+    "1.41",
+    "1.04"
+   ],
+   [
+    "xG on target",
+    "0.26",
+    "1.72"
+   ],
+   [
+    "Corners",
+    "11",
+    "4"
+   ]
+  ],
+  "provider": "Sky Sports",
+  "sources": [
+   [
+    "Sky Sports · Match statistics",
+    "https://www.skysports.com/football/everton-vs-sunderland/stats/5870779451477524232"
+   ],
+   [
+    "Sunderland · Chances and team changes",
+    "https://www.safc.com/news/2026/december/26/sunderland-claim-dominant-boxing-day-win-at-everton/"
+   ],
+   [
+    "The Guardian · Everton’s defensive errors",
+    "https://www.theguardian.com/football/2026/dec/26/everton-sunderland-premier-league-match-report"
+   ],
+   [
+    "Manchester United · Angulo suspension",
+    "https://www.manutd.com/en/news/how-to-watch-and-follow-united-v-sunderland-on-30-dec-2026"
+   ]
+  ]
+ },
+ "CRY": {
+  "provider": "Sky Sports",
+  "sources": [
+   [
+    "Crystal Palace · Match report",
+    "https://www.cpfc.co.uk/news/match-reports/report-highlights-crystal-palace-arsenal-december-2026/"
+   ],
+   [
+    "Sky Sports · Match stats",
+    "https://www.skysports.com/football/c-palace-vs-arsenal/stats/7008379296317574232"
+   ]
+  ],
+  "evidence": [
+   [
+    "Shots",
+    "6",
+    "9"
+   ],
+   [
+    "Shots on target",
+    "1",
+    "7"
+   ],
+   [
+    "Expected goals (xG)",
+    "0.55",
+    "1.33"
+   ],
+   [
+    "xG open play",
+    "0.31",
+    "1.01"
+   ],
+   [
+    "xG set play",
+    "0.24",
+    "0.32"
+   ],
+   [
+    "xG on target (xGOT)",
+    "0.69",
+    "2.05"
+   ]
+  ],
+  "title": "Arsenal found the run twice and lost a marker once",
+  "verdict": "Seven shots on target look convincing. The timing tells a different story. Arsenal needed over an hour to find the space behind Palace, then had a short window to put the game away. Palace needed one accurate header.",
+  "phases": [
+   [
+    "16′–34′ · Outside the block",
+    "Rice drove at Henderson after a corner clearance. Dowman bent one wide and later forced another save. Palace let Arsenal’s ball carriers approach the edge, then defended the next pass. Dowman beating his first man looked dangerous but a recovering defender could still protect the centre."
+   ],
+   [
+    "71′–74′ · The movement changes",
+    "Ødegaard finally had a runner going away from the ball. Havertz got beyond the line to score and Henderson denied him again three minutes later. Watch the defender’s hips. Closing the passer is risky once the striker starts moving across a shoulder the defender cannot see."
+   ],
+   [
+    "80′–90′ · Two box assignments",
+    "Disasi got away from Saliba to head in Kamada’s free kick. At the other end Khalaili intercepted at the back post late on. Both plays turn on the defender scanning away from the ball. One missing runner changed the result despite Palace creating little in open play."
+   ]
+  ],
+  "teams": {
+   "CRY": {
+    "worked": "Palace protected the area between their midfield and centre-backs. Even when Dowman drove inside, the nearest defender could delay him while the next one kept the striker in view. Henderson then protected the point when that spacing broke down.",
+    "failed": "Pino’s first-half run was an exception. With Nketiah isolated, Palace rarely turned a regain into a second forward pass. Their only shot on target came from the equaliser. The low block gave them a chance to stay level but little room to recover if Havertz scored twice.",
+    "fix": "Keep the winger on the far side several yards higher when the ball is secure. That gives the first receiver a diagonal pass beyond the press. The price is asking the far wing-back to deal with a switch alone if possession is lost.",
+    "next": "Against Bournemouth, check whether Osorio runs inside Soler when Strand Larsen contests the first ball. If he waits for the knockdown from a standing start, Adams can clear it before Palace establish an attack."
+   },
+   "ARS": {
+    "worked": "Havertz’s run forced the centre-backs to turn. It gave Ødegaard a forward option before the second midfielder could recover. Sky’s 2.05 xG on target against 1.33 pre-shot xG also suggests the shots that reached Henderson were generally well placed.",
+    "failed": "The first-half problem was getting behind Palace. After the goal it was managing the next two decisive actions. Henderson won the second duel with Havertz and the marking failed at a restart. Blaming the left wing alone misses both the timing of the breakthrough and the type of chance conceded.",
+    "fix": "When the right winger holds width and Havertz comes short, send the left winger diagonally past the far full-back. Keep Rice underneath the move until the pass is secure. That costs one late arrival but gives Saliba cover if the switch is intercepted.",
+    "next": "At Fulham watch Tzolis as Ødegaard turns. A run inside Tete can pull the centre-back away from Havertz. If Tzolis stays wide and both full-backs advance, check whether Rice is alone against the first ball to Muniz and Iwobi’s second run."
+   }
+  }
+ },
+ "HUL": {
+  "provider": "Sky Sports",
+  "sources": [
+   [
+    "Opta · Match report",
+    "https://theanalyst.com/articles/hull-city-vs-liverpool-stats-premier-league-boxing-day-2026"
+   ],
+   [
+    "Sky Sports · Match stats",
+    "https://www.skysports.com/football/hull-city-vs-liverpool/stats/8435814897537915232?_sp_pass_consent=true"
+   ]
+  ],
+  "evidence": [
+   [
+    "Shots",
+    "11",
+    "21"
+   ],
+   [
+    "Shots on target",
+    "3",
+    "7"
+   ],
+   [
+    "Expected goals (xG)",
+    "1.56",
+    "2.91"
+   ],
+   [
+    "xG open play",
+    "0.23",
+    "2.19"
+   ],
+   [
+    "xG set play",
+    "1.33",
+    "0.72"
+   ],
+   [
+    "xG on target (xGOT)",
+    "0.93",
+    "1.81"
+   ]
+  ],
+  "title": "A second-half recovery built on dead balls",
+  "verdict": "Hull were outplayed early but the second half was competitive. Opta’s half splits and Sky’s breakdown by type tell complementary stories. Hull increased their threat while still struggling to build chances in open play.",
+  "phases": [
+   [
+    "First half · The left-side supply",
+    "Ngumoha put one across the face of goal that Isak could not convert. Another cross found the striker’s head and the ball hit the bar. Kerkez also cut back for Szoboszlai. The same flank produced a low ball, an aerial delivery and a trailing runner."
+   ],
+   [
+    "First-half stoppage time · A different finish",
+    "Szoboszlai’s inswinging corner found Mac Allister moving away from his marker. Liverpool finally scored through a midfielder. Opta recorded 1.93 first-half xG for Liverpool against Hull’s 0.23. The narrow lead understated how often Liverpool had got through."
+   ],
+   [
+    "60′ onwards · Cover after the stoppage",
+    "Gomez was temporarily off following a collision. Thomas crossed from the left and Egan escaped Jacquet. Opta’s second-half numbers swung to 1.09–0.70 for Hull. Liverpool waited until after 81 minutes for a shot on target in the half. The equaliser alone cannot explain that drop."
+   ]
+  ],
+  "teams": {
+   "HUL": {
+    "worked": "Hull kept central defenders involved as attacking targets. Egan nearly turned another ball home soon after scoring. Sky assigns 1.33 of Hull’s 1.56 xG to set plays. Follow who stays high after a clearance and who supplies the next delivery.",
+    "failed": "Liverpool repeatedly reached delivery positions on Hull’s right. If the wing-back steps to the winger and the outside centre-back follows the overlap, the nearest midfielder has to protect the pass back to the edge. That third assignment was just as important as stopping Isak.",
+    "fix": "Slide the nearest midfielder towards the cutback zone and leave the wing-back outside. That protects the second runner but opens a switch through midfield. Keeping one forward high makes it harder for both opposition full-backs to join in.",
+    "next": "Against Leeds, watch the territory of Hull’s first three clearances. Without McBurnie, can Cho earn a throw or foul near the corner? If Ampadu collects all three in midfield, the route that produced so much set-play danger may disappear."
+   },
+   "LIV": {
+    "worked": "Isak kept arriving where the cross finished. A miss across goal and a header off the bar require different corrections. The first is about meeting the pace of the delivery. The second shows he could still separate in the air. Neither suggests the supply had dried up before half-time.",
+    "failed": "After the interval Liverpool lost attacking pressure as well as a lead. Gomez’s temporary absence mattered because the marking assignments had to change instantly. But Liverpool’s delayed response on target points to another problem, getting a runner beyond a deeper opponent once Hull were level.",
+    "fix": "Allocate the spare centre-back’s man explicitly before a restart. In possession, stagger the full-backs and ask the far winger to attack the back post earlier. The trade is losing one wide recycling option if the initial cross is cleared.",
+    "next": "Against Villa, count the passes after a turnover behind Frimpong. If Manzambi needs two touches to turn, Liverpool have recovery time. If he can release Jackson first time while the nearest midfielder is ahead of the ball, territorial control is misleading."
+   }
+  }
+ },
+ "AVL": {
+  "provider": "Sky Sports",
+  "sources": [
+   [
+    "Aston Villa · Match report",
+    "https://www.premierleague.com/en/news/4805205/aston-villa-2-0-leeds-united"
+   ],
+   [
+    "Sky Sports · Match stats",
+    "https://www.skysports.com/football/aston-villa-vs-leeds/stats/5619626684301403232"
+   ]
+  ],
+  "evidence": [
+   [
+    "Shots",
+    "19",
+    "9"
+   ],
+   [
+    "Shots on target",
+    "6",
+    "4"
+   ],
+   [
+    "Expected goals (xG)",
+    "1.66",
+    "0.76"
+   ],
+   [
+    "xG open play",
+    "1.42",
+    "0.69"
+   ],
+   [
+    "xG set play",
+    "0.25",
+    "0.07"
+   ],
+   [
+    "xG on target (xGOT)",
+    "0.94",
+    "0.36"
+   ]
+  ],
+  "title": "One excellent diagonal and one costly blind pass",
+  "verdict": "Villa’s first goal is a pattern worth following. Their second was a gift. Leeds still missed two big chances, so the clean sheet gives Villa’s back line more credit than the late openings warrant.",
+  "phases": [
+   [
+    "16′ · One pass beats the midfield",
+    "Kamara switched play from deep to Manzambi on the left. His outside-of-the-foot delivery reached Jackson eight yards out. The unusual contact mattered because Manzambi could play the cross without resetting his feet, before the centre-back could get goal-side."
+   ],
+   [
+    "Before half-time · The keeper moves",
+    "Trafford passed to Muharemović, who found Gruev. Gruev rolled the ball towards an empty goal while Trafford was still wide. Splitting the first line only works when the third player checks the keeper’s new angle. That error does not count as a Villa shot."
+   ],
+   [
+    "Closing stages · The score changes the risk",
+    "Okafor and Nmecha missed openings and Suzuki denied Bogle after a carry. At the other end substitute Mbaye twice tested Trafford. Leeds were chasing two goals, which gave both sides more space than at the start."
+   ]
+  ],
+  "teams": {
+   "AVL": {
+    "worked": "Kamara’s deep starting point drew the eye centrally while Manzambi stayed available outside. Jackson could wait for the ball to travel before accelerating. The run only had to beat a defender over a few yards because the pass had already beaten the midfield.",
+    "failed": "The space Bogle found late is the warning. If a wide defender follows a forward inside, the next defender has to leave his line to stop the carrier. Leeds’ two missed big chances show how little protection the score alone guarantees.",
+    "fix": "Keep the winger nearest the ball close enough to delay the outside runner when protecting a lead. That costs Manzambi a few metres on the break but buys time for Maatsen to stay connected to the centre-backs.",
+    "next": "Against Liverpool watch Kamara’s first touch under Isak’s press. If he opens towards Manzambi immediately, Frimpong has a long recovery. If Wirtz forces the ball back to Suzuki, the diagonal may come too late."
+   },
+   "LEE": {
+    "worked": "Bogle gave Leeds a carrier who could attack a gap rather than cross into a set defence. Okafor and Nmecha added targets after the break. The finishing was weak, but the ability to reach dangerous areas survived the early setbacks.",
+    "failed": "The own goal is memorable. More transferable is the opener. A deep midfielder had time to switch, the wide receiver advanced before pressure arrived and Jackson reached the cross first. All three actions have to be defended by different players.",
+    "fix": "Ampadu can drop into view as the outlet instead of relying on a blind return pass. If he drops, Tanaka must remain available beyond the first line. Otherwise Leeds simply add a safe passer behind the press and lose the next ball.",
+    "next": "Against Hull expect less pressure on the initial pass. The test is whether Bogle gets beyond the wide midfielder before receiving. If he repeatedly crosses from in front of the back five, Hull are choosing the contest."
+   }
+  }
+ },
+ "FUL": {
+  "provider": "Sky Sports",
+  "sources": [
+   [
+    "Premier League · Match report",
+    "https://www.premierleague.com/en/news/4797066/match-report"
+   ],
+   [
+    "Sky Sports · Match stats",
+    "https://www.skysports.com/football/fulham-vs-brighton/stats/6528898058633215232"
+   ]
+  ],
+  "evidence": [
+   [
+    "Shots",
+    "4",
+    "21"
+   ],
+   [
+    "Shots on target",
+    "3",
+    "8"
+   ],
+   [
+    "Expected goals (xG)",
+    "0.31",
+    "3.49"
+   ],
+   [
+    "xG open play",
+    "0.31",
+    "2.43"
+   ],
+   [
+    "xG set play",
+    "0",
+    "1.07"
+   ],
+   [
+    "xG on target (xGOT)",
+    "0.27",
+    "4.56"
+   ]
+  ],
+  "title": "Brighton kept finding the player Fulham could not see",
+  "verdict": "A four-goal margin can flatter a side. Here the 21–4 shot count and 2.43 open-play xG for Brighton show how much trouble Fulham had both generating pressure and tracking the next runner.",
+  "phases": [
+   [
+    "6′ · The dummy",
+    "Gómez flicked on and Kostoulas controlled before crossing low. De Cuyper let the delivery travel to Hinshelwood. Once the first defender turns towards the apparent receiver, the arriving midfielder has the cleaner sight of goal. Three different players influenced the finish without taking the shot."
+   ],
+   [
+    "Before the break · Another runner",
+    "Gómez pulled back for Boscagli, who shot wide. The identity of the arriving player changed but the defending problem stayed the same. Fulham needed someone to look away from the delivery and track the player arriving behind their first line."
+   ],
+   [
+    "Second half · No relief",
+    "Hinshelwood struck again before Cairney finally registered Fulham’s first shot from distance. Kostoulas then finished Boscagli’s cross and Ayari beat Bassey for the fourth. The game opened up late, but Fulham’s inability to escape had been obvious at 0–1."
+   ]
+  ],
+  "teams": {
+   "FUL": {
+    "worked": "Bassey heading a cross back into traffic offered one route to keep Brighton defending their own box. Leno later denied Groß one-on-one. Those were isolated actions. There is little evidence here of a sustained attacking phase to build around.",
+    "failed": "The first goal began with a flick and ended with an untracked midfielder. Solving only the aerial duel would leave the same issue after a switch. Fulham also failed to shoot before half-time, allowing Brighton to keep sending extra men forward.",
+    "fix": "Give the nearest midfielder responsibility for the penalty spot while the full-back closes the cross. Leave the opposite winger available for the exit. That concedes some far-side width but makes a regain more useful than another clearance straight back.",
+    "next": "Against Arsenal watch whether Charles tracks Ødegaard as Robinson closes Madueke. If Iwobi has to double up outside every time, Muniz will have no support. A clean Iwobi reception beyond Timber would change the picture."
+   },
+   "BHA": {
+    "worked": "Kostoulas could leave the centre to supply the opener because Hinshelwood filled it. De Cuyper’s dummy prevented a defender setting for a shot. That exchange explains how Brighton can create width and central numbers without a conventional winger on both sides.",
+    "failed": "The evidence of a defensive weakness here is thin. The better challenge is repeatability. Once Fulham were chasing, Brighton could attack isolated defenders. Do not assume those late one-on-ones will exist against a side that can keep the ball after regaining it.",
+    "fix": "Against a tighter block, keep the opposite wide player outside until the first runner crosses the defender’s face. That preserves a switch. It also leaves one fewer player around Kostoulas if Brighton have to fight for a loose clearance.",
+    "next": "Against Spurs check who follows Hinshelwood when Kostoulas moves wide. If Tonali passes him on to a centre-back already occupied, the same cutback is available. If Spurs track him cleanly, watch whether Brighton introduce Minteh for direct isolation."
+   }
+  }
+ },
+ "IPS": {
+  "provider": "Sky Sports",
+  "sources": [
+   [
+    "Brentford · Match report",
+    "https://www.brentfordfc.com/en/news/match-reports-ipswich-town-0-brentford-0-premier-league-26-12-2026"
+   ],
+   [
+    "Sky Sports · Match stats",
+    "https://www.skysports.com/football/ipswich-vs-brentford/stats/6317243924337234232"
+   ]
+  ],
+  "evidence": [
+   [
+    "Shots",
+    "11",
+    "13"
+   ],
+   [
+    "Shots on target",
+    "1",
+    "1"
+   ],
+   [
+    "Expected goals (xG)",
+    "1.26",
+    "1.05"
+   ],
+   [
+    "xG open play",
+    "1.09",
+    "0.85"
+   ],
+   [
+    "xG set play",
+    "0.17",
+    "0.2"
+   ],
+   [
+    "xG on target (xGOT)",
+    "0.06",
+    "0.32"
+   ]
+  ],
+  "title": "Two shots on target hide a fight for the second ball",
+  "verdict": "Each side managed one shot on target in 24 attempts combined. Ipswich’s change in midfield made the first pass harder for Brentford. It also left Ipswich dependent on the wide players to create once they won it.",
+  "phases": [
+   [
+    "Opening exchanges · Full-back at the far post",
+    "Fatawu crossed and Davis appeared on the opposite side. One early sequence was offside, another delivery flashed through to Davis. The repeated run is useful even when the chance does not count. Brentford’s far winger had a long way to recover."
+   ],
+   [
+    "24′ · Thiago as the passer",
+    "Thiago carried the counter and released Damsgaard. The first delivery failed, Lewis-Potter recovered possession and Janelt’s effort was deflected wide. Ipswich had time to regroup because the ball had to go back outside. The striker’s starting role left a midfielder attacking the finish."
+   ],
+   [
+    "After half-time · The spare man",
+    "Clarke beat his opponent and pulled the ball back. It reached Fatawu via Davis but Balcombe and a defender smothered the opening. Diop later hit the bar. The low on-target count misses both the initial wide breakthrough and the danger from the woodwork."
+   ]
+  ],
+  "teams": {
+   "IPS": {
+    "worked": "Florentino ahead of Lukić and Matusiwa gave Ipswich another player to compete around the first contact. The wide runner could then attack the full-back while the other winger arrived late. Fatawu both supplied and received those moves.",
+    "failed": "The final action was slow enough for defenders to recover. Ipswich generated 1.09 open-play xG but only 0.06 xG on target across the match. Blocks and misses explain why those measures can be so far apart. The issue came after breaking the first line.",
+    "fix": "Use Enciso once the opponent’s deeper midfielders start following Florentino away from their positions. He can turn and play the next pass earlier. The cost is losing a physical challenger just when the opposing side may be increasing its pressure.",
+    "next": "Against Chelsea check whether Clarke or Davis can receive behind Gusto before Caicedo slides across. If both have to carry from their own half, the nearest Chelsea centre-back has time to reset and the apparent overload disappears."
+   },
+   "BRE": {
+    "worked": "Balcombe handled the emergency when Fatawu found space. Going forward, Lewis-Potter’s recovery on the Thiago break showed why Brentford can keep an attack alive when the first cross fails. A second delivery can still find a midfielder arriving from deeper.",
+    "failed": "The far side opened when the first defender was beaten. Davis could get beyond the winger and arrive at the back post. At the other end, one shot on target from 13 is thin evidence that Brentford could turn recoveries into clear finishing chances.",
+    "fix": "Let Damsgaard take the first forward pass more often so Thiago can attack the near centre-back. Keep the far winger a few steps deeper until the pass is secure. That improves cover against Davis-type runs but reduces the immediate far-post threat.",
+    "next": "Against Coventry count the times Ouattara receives beyond Mfuni with Thiago already between the posts. If Thiago is making the pass from the touchline again, watch whether anyone else fills the centre before Brentford recycle."
+   }
+  }
+ },
+ "COV": {
+  "provider": "Sky Sports",
+  "sources": [
+   [
+    "Chelsea · Match report",
+    "https://www.chelseafc.com/en/match/coventry-city-vs-chelsea-english-premier-league-2026-12-27"
+   ],
+   [
+    "Sky Sports · Match stats",
+    "https://www.skysports.com/football/coventry-city-vs-chelsea/stats/559605"
+   ]
+  ],
+  "evidence": [
+   [
+    "Shots",
+    "11",
+    "13"
+   ],
+   [
+    "Shots on target",
+    "4",
+    "4"
+   ],
+   [
+    "Expected goals (xG)",
+    "1.36",
+    "1.99"
+   ],
+   [
+    "xG open play",
+    "0.81",
+    "1.9"
+   ],
+   [
+    "xG set play",
+    "0.54",
+    "0.09"
+   ],
+   [
+    "xG on target (xGOT)",
+    "1.41",
+    "2.21"
+   ]
+  ],
+  "title": "Pedro turned two different deliveries into the same finish",
+  "verdict": "Chelsea created 1.90 open-play xG to Coventry’s 0.81. Both teams still put four shots on target. The win showed what a fit central striker changes and why the margin alone is a poor test of Chelsea’s defensive recovery.",
+  "phases": [
+   [
+    "7′ · Gusto supplies the width",
+    "Martínez had already denied Gboho when Chelsea went down the right. Gusto’s cross found João Pedro. When a wing-back narrows to help deal with the inside receiver, an overlapping full-back can cross before the outside centre-back has sorted out who follows the striker."
+   ],
+   [
+    "56′ · Palmer supplies it himself",
+    "This time Palmer exchanged passes in the final third and delivered for Pedro. Sending the wing-back out earlier to stop Gusto would not solve this version. The nearest midfielder also has to follow Palmer’s return run, otherwise Chelsea have a second route to the same target."
+   ],
+   [
+    "62′–76′ · The third route",
+    "Rogers played Pedro through for his third, a finish into the far corner. Mason-Clark pulled one back after the game had changed. Coventry’s early chance matters more when evaluating Chelsea at level scores than the late goal in isolation."
+   ]
+  ],
+  "teams": {
+   "COV": {
+    "worked": "Gboho forced an early save before Chelsea settled. Coventry also produced 0.54 set-play xG, a meaningful share of their total. When the midfield could not sustain possession, a restart still let the centre-backs join an attack without having to progress through Caicedo.",
+    "failed": "The left side had to defend two heights at once. Stepping out to Gusto left the inside lane to Palmer. Sitting narrower allowed the early cross. The recurring issue was who stayed goal-side of Pedro while the defenders were looking towards the supplier.",
+    "fix": "Have the left-sided attacker follow the overlapping full-back until the wing-back can hand off the inside runner. Let the outside centre-back defend the box. The attacking cost is obvious. That winger starts much deeper when Coventry regain the ball.",
+    "next": "Against Brentford see whether Mfuni faces Kayode and Ouattara together. If Hamer gets across in time, Damsgaard may become free centrally. A backward pass forced before either player turns is the sign the handover worked."
+   },
+   "CHE": {
+    "worked": "Gusto could stretch the block while Palmer and Rogers worked inside. Pedro changed the value of their passes by reaching the finish before the back line could set. His third goal showed he could also attack depth when Coventry stepped towards the ball.",
+    "failed": "Four shots on target conceded and an early save mean Chelsea still gave the opponent chances before and after taking control. Just over half an expected goal came from Coventry restarts. That part needs a separate review from Caicedo’s work protecting open play.",
+    "fix": "Keep the far full-back inside and stagger the two central midfielders when Gusto goes. One can support Palmer and the other screens the first pass out. This leaves less immediate width for Neto after a switch but shortens the recovery run.",
+    "next": "At Ipswich check the starting striker first. If Welbeck starts, watch whether he attacks Gusto’s first cross or comes towards the ball. In the latter case Rogers needs to go beyond him. Otherwise Palmer’s work may end in possession around an empty penalty spot."
+   }
+  }
+ },
+ "TOT": {
+  "provider": "Sky Sports",
+  "sources": [
+   [
+    "Premier League · Match report",
+    "https://www.premierleague.com/es/news/4797068/report"
+   ],
+   [
+    "Sky Sports · Match stats",
+    "https://www.skysports.com/football/spurs-vs-b%27mouth/stats/8805693597095643232 ; rewritten summary of https://www.skysports.com/football/spurs-vs-b'mouth/stats/8805693597095643232"
+   ]
+  ],
+  "evidence": [
+   [
+    "Shots",
+    "14",
+    "11"
+   ],
+   [
+    "Shots on target",
+    "4",
+    "3"
+   ],
+   [
+    "Expected goals (xG)",
+    "1.34",
+    "0.96"
+   ],
+   [
+    "xG open play",
+    "1.31",
+    "0.59"
+   ],
+   [
+    "xG set play",
+    "0.03",
+    "0.36"
+   ],
+   [
+    "xG on target (xGOT)",
+    "1.33",
+    "0.73"
+   ]
+  ],
+  "title": "The decisive run came after two blocks",
+  "verdict": "Maddison won the match by reacting inside the area. Bournemouth’s strongest spells came at the start of each half. Their territorial pressure after falling behind produced only 0.59 open-play xG, while Spurs still threatened late.",
+  "phases": [
+   [
+    "Early exchanges · The rebound",
+    "Kluivert tested Kinský from the edge. At the other end a deflected Kudus attempt reached Solanke, Silva blocked and Maddison’s first effort met another defender. Maddison reacted first to finish. A team can win the first two challenges and still lose the space around the loose ball."
+   ],
+   [
+    "After the break · Width returns",
+    "Kluivert sent a cross just beyond Smith and Truffert cut back for Rayan, whose effort deflected over. Those moves tested different assignments. The first needed a far-side runner tracked, the second a midfielder protecting the space behind the first defender."
+   ],
+   [
+    "Stoppage time · The risk of chasing",
+    "Bournemouth pushed on but Solanke hit the post with an acrobatic effort. A one-goal deficit forced Bournemouth to commit bodies. That final chance tells us something about Tottenham’s outlet under pressure, though much less about their ability to create against a settled block."
+   ]
+  ],
+  "teams": {
+   "TOT": {
+    "worked": "Solanke occupied the central defenders while Maddison stayed near enough to compete for the next touch. Kudus cutting inside provided the initial disruption. A second player entering the area made the difference between a blocked shot and a sustained attack.",
+    "failed": "Both halves began with Bournemouth finding a way forward. The cross towards Smith and the pullback for Rayan show why merely counting defenders in the area can mislead. Someone still has to see the runner outside the centre-back’s field of vision.",
+    "fix": "Keep the far winger narrow until the opposition full-back has committed. The central midfielder can then stay near the penalty spot to collect a cutback. The compromise is a longer route to the flank when Spurs break out.",
+    "next": "Against Brighton watch who tracks Hinshelwood when Kostoulas moves wide. If Bergvall replaces Maddison, also check whether he reaches Solanke’s knockdowns. Winning the first header helps little when the next nearest white shirt is ten yards away."
+   },
+   "BOU": {
+    "worked": "The full-backs varied their runs. Smith appeared at the far post while Truffert supplied a cutback from the other side. Those different angles forced Spurs to defend the width of the area and the space just behind the first line.",
+    "failed": "The blocks on Solanke and Maddison were useful interventions, but nobody won the next contact. Going forward, only three shots reached the target. A high press can keep a team close to the penalty area without giving the striker a playable pass.",
+    "fix": "Leave a midfielder a step outside the cluster chasing the block. His first job is the loose ball. With possession, use Evanilson as a wall for Kluivert before releasing the wide runner. That sacrifices one immediate run behind for a cleaner second pass.",
+    "next": "At Palace, Truffert’s suspension changes the left-side delivery. Watch whether Soler can advance without leaving Osorio free. If Adams has to keep covering that flank, Bournemouth may again lack a midfielder near the second ball."
+   }
+  }
+ }
+};
+const meetings={
+ "HUL": [
+  "Hull 3–3 Leeds",
+  "4 Jan 2025 · Championship",
+  "The switch before the cross",
+  "Wöber and Solomon moved the ball down Leeds’ left before Bogle appeared on the other flank and cut back for James. Leeds created space on the right by first making Hull defend the opposite side.",
+  "Bogle is still the runner to track. If Bard draws Thomas across and Leeds switch quickly, does Belloumi see Bogle behind him? A higher starting position for Belloumi could also make Bogle hesitate. Treat the old score cautiously given the change of division.",
+  "https://www.leedsunited.com/en/news/report-hull-city-3-3-leeds-united"
+ ],
+ "TOT": [
+  "Tottenham 2–2 Brighton",
+  "18 Apr 2026 · Premier League",
+  "The second action near the byline",
+  "Spurs led twice but conceded in added time in both halves. Van Hecke dispossessed Danso near goal and cut back for Rutter to finish first time. The dangerous moment began with Spurs in possession.",
+  "Van Hecke now features in the Spurs projection. The transferable detail is where the next pass goes under pressure. If Solanke is too far away, watch the nearest midfielder offer an angle inside. A square outlet lets Brighton trap the receiver again.",
+  "https://www.premierleague.com/es/news/4630590/match-report"
+ ],
+ "EVE": [
+  "Everton 3–3 Man City",
+  "4 May 2026 · Premier League",
+  "Two ways around City",
+  "Barry intercepted Guéhi’s short backpass for the equaliser. Five minutes later O’Brien glanced in Garner’s near-post corner. Everton went ahead without having to sustain possession.",
+  "Garner’s return makes that delivery relevant. Does Barry curve his press to screen the pivot and force a pass back? If the keeper finds Anderson directly, Everton’s first line is out of the game. A repeat error is a weak assumption.",
+  "https://www.mancity.com/news/mens/everton-v-city-match-report-63913515"
+ ],
+ "COV": [
+  "Coventry 2–0 Brentford",
+  "20 Feb 2021 · Championship",
+  "When to press a goal kick",
+  "Walker scored a penalty, then O’Hare intercepted Raya’s pass from a goal kick and found Walker for the second. Coventry could commit to the short press while already in front.",
+  "Five years of squad turnover make this the weakest comparison. If Thomas-Asante closes the keeper and Gboho blocks Janelt, can Kelleher play straight to Thiago? A layoff to Damsgaard would bypass both pressers and expose Coventry’s wing-backs.",
+  "https://www.skysports.com/football/coventry-city-vs-brentford/430067"
+ ],
+ "CRY": [
+  "Bournemouth 3–0 Crystal Palace",
+  "3 May 2026 · Premier League",
+  "An early set piece changed the game",
+  "Scott’s corner reached Evanilson and his header went in off Lerma. Palace had to chase and only registered their first effort after the break when substitute Sarr combined with Strand Larsen.",
+  "Check who picks up Evanilson when he moves across the centre-backs. With Sarr missing, Palace need a different runner close to Strand Larsen. Osorio’s position when the long pass is played will tell you whether they have one.",
+  "https://www.premierleague.com/ar/news/4643650/match-report"
+ ],
+ "FUL": [
+  "Arsenal 3–0 Fulham",
+  "2 May 2026 · Premier League",
+  "What Saka and Gyökeres exchanged",
+  "Saka beat Jiménez and drove a low cross for Gyökeres. On the second goal the striker became the passer and Saka finished at the near post. Fulham had to defend opposite movements from the same pair.",
+  "With Madueke holding the touchline and Havertz dropping to link, who threatens the last defender? Look for Ødegaard going beyond Havertz or Tzolis attacking the far post. Without either run, Arsenal could dominate the right and still have an empty box.",
+  "https://www.skysports.com/football/news/13538564/arsenal-3-0-fulham-viktor-gyokeres-and-bukayo-saka-on-target-as-gunners-go-six-points-clear-of-man-city"
+ ],
+ "MUN": [
+  "Sunderland 0–0 Man United",
+  "9 May 2026 · Premier League",
+  "Who arrives behind the striker?",
+  "Brobbey protected the ball and set up Sadiki for a first-time shot that Maguire deflected behind. Geertruida later hit the post. The clean sheet hides the problem of defending both the first duel and the space behind it.",
+  "With Brobbey unavailable, Isidor offers a mobile target. If Maguire stays deep, Sadiki can receive in front of him. If he follows, Hume can deliver behind him. Watch which midfielder drops to cover.",
+  "https://www.premierleague.com/en/news/4649682/match-report"
+ ],
+ "NEW": [
+  "Forest 1–1 Newcastle",
+  "10 May 2026 · Premier League",
+  "Barnes needs a passer facing forward",
+  "Substitutes Ramsey and Barnes combined in the 74th minute. Ramsey slipped the pass behind and Barnes lifted it over Sels. McAtee found Anderson for Forest’s late equaliser.",
+  "Both Newcastle players are projected to start. If Hall steps inside and takes a midfielder with him, Ramsey can turn to release Barnes. If Hall and Ramsey both come short into the same lane, Barnes may receive standing still against two defenders. Fresh substitutes had more space in May than starters may get here.",
+  "https://www.premierleague.com/en/news/4649686/match-report"
+ ],
+ "AVL": [
+  "Aston Villa 4–2 Liverpool",
+  "15 May 2026 · Premier League",
+  "Separate the turnover from the finish",
+  "At 1–1, Szoboszlai slipped and Rogers immediately fed Watkins for a first-time finish. Villa’s third followed a corner. Those goals tell us little about breaking a settled defence.",
+  "Manzambi and Jackson could reproduce the speed of the first combination. Can Manzambi face forward immediately after a regain behind Frimpong? If Liverpool delay him until midfield recovers, Villa need a different route.",
+  "https://www.liverpoolfc.com/news/liverpool-suffer-4-2-defeat-away-aston-villa"
+ ],
+ "IPS": [
+  "Chelsea 2–2 Ipswich",
+  "13 Apr 2025 · Premier League",
+  "The supplier becomes the runner",
+  "Johnson squared for Enciso, then Enciso crossed for Johnson to double the lead. Chelsea had to defend the initial delivery and the original supplier coming back into the box. An own goal and Sancho’s late strike brought Chelsea level.",
+  "If Enciso starts on the bench, check whether Ipswich can still get a second runner beyond Flemming. Davis advancing while Clarke carries the ball could create the same decision for Gusto. If both stay outside, Chelsea’s centre-backs can focus on one target.",
+  "https://www.premierleague.com/en/news/4282472/che-v-ips-hp-report"
+ ]
+};
+</script><script>
+
+let focusClub='ARS'
+const lastGames=()=>games.filter(g=>g[0]===17)
+const matchFor=k=>lastGames().find(g=>g[2]==k||g[3]==k)
+const scoreline=g=>`${brief(by(g[2]))} ${g[4]}–${g[5]} ${brief(by(g[3]))}`
+function backLink(k){
+ const g=matchFor(k)
+ return `<a href="#reviews/${k}" class="past">${kit(k,28)}<span><small>${k} · Last match</small><b>${scoreline(g)}</b></span></a>`
+}
+function historyPanel(a,b){
+ const [score,date,title,story,now,url]=meetings[a]
+ return `<div class="eyebrow">Last league meeting · ${date}</div><h2>${score}</h2><div class="section"><h3>${title}</h3><p>${story}</p></div><div class="box"><h3>What still applies</h3><p>${now}</p></div><div class="links">${link(['Original match report',url])}</div>
+ <div class="section"><h3>Since then · Matchweek 17</h3>${[a,b].map(k=>`<div class="reviewNext">${backLink(k)}<p>${reviews[matchFor(k)[2]].teams[k].next}</p></div>`).join('')}</div>`
+}
+function reviewPage(){
+const g=matchFor(focusClub),[,date,a,b,x,y]=g,v=reviews[a],k=focusClub,side=v.teams[k],f=getFixture(k)
+return `<div class="previewLayout"><aside class="card fixtures"><div class="bar"><h2>Results</h2><small>MW17</small></div>${[1226,1227].map(d=>`<div class="day">${d%100} December · UK</div>${lastGames().filter(m=>m[1]==d).map(m=>`<a class="game ${a==m[2]?'chosen':''}" href="#reviews/${m[2]}"><div>${m.slice(2,4).map(t=>`<span>${kit(t,24)}${brief(by(t))}</span>`).join('')}</div><div><b>${m[4]}</b><b>${m[5]}</b></div></a>`).join('')}`).join('')}</aside>
+<select class="mobile fixturePicker" aria-label="Choose result" onchange="go('reviews/'+this.value)">${lastGames().map(m=>`<option value="${m[2]}" ${a===m[2]?'selected':''}>${scoreline(m)}</option>`).join('')}</select>
+<article class="card dossier"><div class="duel"><div class="time">Full time · ${date%100} Dec 2026</div><div class="sides resultSides">${[a,b].map((t,i)=>`${i?'<strong>'+x+'–'+y+'</strong>':''}<a href="#league/${t}">${kit(t,56)}<h2>${brief(by(t))}</h2></a>`).join('')}</div></div>
+<div class="pad"><div class="eyebrow">Performance review</div><h2>${v.title}</h2><p>${v.verdict}</p>
+<div class="reviewStats"><div class="row"><b>${a}</b><small>${v.provider}</small><b>${b}</b></div>${v.evidence.map(([label,l,r])=>`<div class="split">${[l,r].map((n,i)=>`${i?'<small>'+label+'</small>':''}<div><b>${n}</b><span class="track"><i class="${i?'against':'for'}" style="width:${100*Number(n)/Math.max(Number(l),Number(r),.001)}%"></i></span></div>`).join('')}</div>`).join('')}<small>xG measures chance quality. xG on target also accounts for placement. The match log uses Balonario, so estimates may differ.</small></div>
+<section class="section"><h3>Where the game turned</h3><ol class="turns">${v.phases.map(([title,note])=>`<li><h4>${title}</h4><p>${note}</p></li>`).join('')}</ol></section>
+<section class="section" id="angle"><h3>Team breakdown</h3><div class="perspective">${[a,b].map(t=>`<button aria-pressed="${k==t}" onclick="focusClub='${t}';history.replaceState(null,'','#reviews/${t}');draw();$('angle').scrollIntoView()">${kit(t,24)}${brief(by(t))}</button>`).join('')}</div>
+<ul class="breakdown">${[['What worked',side.worked],['What went wrong',side.failed],['One adjustment and its cost',side.fix]].map(([label,t])=>`<li><h4>${label}</h4><p>${t}</p></li>`).join('')}</ul></section>
+<div class="box"><div class="eyebrow">Next test · ${fixtureTitle(f)}</div><p>${side.next}</p><a class="button" style="margin-top:14px" href="#preview/${f[0]}">Read the preview</a></div>
+<details class="section"><summary>Match reports and statistics</summary>${v.sources.map(link).join('')}${link(['Next match · team news',previews[f[0]].sources[0][1]])}</details></div></article></div>`
 }
 
 
@@ -2289,7 +3165,7 @@ return `<div class="hero">
 <div class="mark">${kit(c.id,66)}<div><h2>${c.name}</h2><small>${sum(c.ms).rec} W–D–L &nbsp; · &nbsp; ${c.pts} points</small></div>${btn('Compare','compare',"compare('"+id+"')")}</div>
 <div class="statline">${[['Position','#'+c.rank],['xPts rank','#'+c.xrank],['xGD',signed(c.xgd)],['Pts gap',signed(c.diff)]].map(([l,v],i)=>`<div><small>${l}</small><b class="${i==3?'lime':''}">${v}</b></div>`).join('')}</div></div>
 <div class="tabs">${['Overview','Tactics','Players','Matches'].map(v=>`<button class="${v==tab?'active':''}" aria-pressed="${tab==v}" onclick="switchTab('${v}')">${v}</button>`).join('')}</div>
-<div class="pad">${previewCard(getFixture(id))}${panel(c)}
+<div class="pad">${previewCard(getFixture(id))}${backLink(id)}${panel(c)}
 
 <details><summary>Sources for ${brief(c)}</summary>${all.filter((v,i)=>all.findIndex(a=>a[1]==v[1])==i).map(link).join('')}<a href="#guide">Model differences and definitions</a></details></div>
 <div class="footer">${btn(readNote(id)?'Edit note':'Add note','notes','note()')}</div>`
@@ -2332,7 +3208,7 @@ function guide(){return `<div class="card pad guide"><h3>How to read the table</
 <p>The 2026/27 league through 27 December 2026 covers 170 fixtures. The table uses PL Standings and PredictStats. The points gap uses the displayed xPts, so rounding can shift it by 0.1. Season xGD uses the provider’s separately rounded figure. PL Stats supplies club event counts. Match logs, recent form commentary and venue xG use Balonario matchday pages 1–17, rounded to one decimal per match. Each date in a match log links to its source. Opponent splits use current positions, which can be influenced by the results being measured. They are a quick check on schedule strength. Season totals and match estimates come from different models and will not always add up.</p>
 <p>The player tables use Timeline’s finishing and creativity lists. Missing entries are not zeros. Player notes use the provider named on the club tab, sometimes with additional match sources. Differences between FotMob, Opta, Sky and Timeline can be material. Compare estimates within one source. A player above xG is not automatically due a drought.</p>
 <p>Team reports combine sourced observations with tactical interpretations. The figures are unadjusted for schedule, red cards and lineup changes. They do not establish a betting edge or account for prices.</p>
-<h3>Matchweek 18 previews</h3><p>Team news checked on 29 December 2026. Kickoffs use Hong Kong time, eight hours ahead of the UK in December. Projections combine last selections, reported availability and tactical judgement. The two XIs are possibilities. Late team news and rotation can change them. The tactical scenarios are interpretations, not forecasts of a particular result. Each fixture includes its sources.</p><p>This edition is a dated snapshot. Notes are stored in this browser only.</p>
+<h3>How to read a match review</h3><p>Reviews use Sky Sports match stats, with other models named where used. Bars scale to the larger number on each line. Reports and event data establish the sequences. Tactical explanations, proposed fixes and upcoming tests are our interpretation. The last meeting refers to league games only.</p><h3>Matchweek 18 previews</h3><p>Team news checked on 29 December 2026. Kickoffs use Hong Kong time, eight hours ahead of the UK in December. Projections combine last selections, reported availability and tactical judgement. The two XIs are possibilities. Late team news and rotation can change them. The tactical scenarios are interpretations, not forecasts of a particular result. Each fixture includes its sources.</p><p>This edition is a dated snapshot. Notes are stored in this browser only.</p>
 
 <div class="section links"><h3>Core sources</h3>${links.map(link).join('')}${link(['PL Stats · Team profiles','https://plstats.uk/teams/'])}<p class="muted">Source pages may update after the snapshot date. Each report lists its own match and tactics sources. Shirt icons are illustrative club colours.</p></div></div>`}
 const dialog=$('modal')
@@ -2345,19 +3221,20 @@ function saveNote(){try{localStorage.setItem('tl26-'+id,$('promptText').value.tr
 
 
 
-const pages={preview:['Previews','Opponent previews','Premier League · Matchweek 18'],league:['League','Premier League','Team scouting and underlying performance'],compare:['Compare','Compare teams','Choose a home side and an away side.'],players:['Players','Player explorer','Compare finishing and chance creation across all 20 clubs.'],guide:['Methodology','Sources and methods','How to interpret and update this edition.']}
+const pages={preview:['Previews','Opponent previews','Premier League · Matchweek 18'],reviews:['Reviews','Match reviews','Premier League · Matchweek 17'],league:['League','Premier League','Team scouting and underlying performance'],compare:['Compare','Compare teams','Choose a home side and an away side.'],players:['Players','Player explorer','Compare finishing and chance creation across all 20 clubs.'],guide:['Methodology','Sources and methods','How to interpret and update this edition.']}
 function draw(){
-$('nav').innerHTML=Object.entries(pages).map(([k,v])=>`<a class="${page==k?'active':''}" href="#${k}${k=='preview'?'/'+(page=='league'?getFixture(id)[0]:activeFixture):k=='league'?'/'+(page=='preview'&&!getFixture(activeFixture).slice(0,2).includes(id)?activeFixture:id)+'/'+tab:k=='compare'?'/'+(page=='preview'?getFixture(activeFixture):page=='league'?getFixture(id):[home,away]).slice(0,2).join('/'):''}">${v[0]}</a>`).join('')
-$('main').innerHTML=`<div class="title"><div><h1>${pages[page][1]}</h1><p class="muted">${pages[page][2]}</p></div><div class="meta">${icon('calendar')} ${page=='preview'?'Team news · 29 Dec 2026':'Matchweek '+week+' &nbsp;·&nbsp; Through '+cut}</div></div>`+({preview:previewPage,league,compare:comparison,players:indexPage,guide})[page]()
+$('nav').innerHTML=Object.entries(pages).map(([k,v])=>`<a class="${page==k?'active':''}" href="#${k}${k=='reviews'?'/'+(page=='league'?id:page=='preview'&&!getFixture(activeFixture).slice(0,2).includes(focusClub)?activeFixture:focusClub):k=='preview'?'/'+(page=='reviews'?getFixture(focusClub)[0]:page=='league'?getFixture(id)[0]:activeFixture):k=='league'?'/'+(page=='preview'&&!getFixture(activeFixture).slice(0,2).includes(id)?activeFixture:id)+'/'+tab:k=='compare'?'/'+(page=='preview'?getFixture(activeFixture):page=='league'?getFixture(id):[home,away]).slice(0,2).join('/'):''}">${v[0]}</a>`).join('')
+$('main').innerHTML=`<div class="title"><div><h1>${pages[page][1]}</h1><p class="muted">${pages[page][2]}</p></div><div class="meta">${icon('calendar')} ${page=='preview'?'Team news · 29 Dec 2026':'Matchweek '+week+' &nbsp;·&nbsp; Through '+cut}</div></div>`+({preview:previewPage,reviews:reviewPage,league,compare:comparison,players:indexPage,guide})[page]()
 if(page=='players'){$('lookup').value=query;playerTable()}}
 function go(route){if(location.hash=='#'+route)routePage();else location.hash=route}
 function routePage(){
 const [p,a,b]=location.hash.slice(1).split('/'),old=page;page=Object.hasOwn(pages,p)?p:'preview'
+if(page=='reviews'){focusClub=by(a)?a:focusClub}
 if(page=='preview'){activeFixture=getFixture(a)?.[0]||activeFixture;view=tabsPreview[displayTab.indexOf(b)]||'Tactics'}
 if(page=='league'){if(by(a))id=a;tab=['Tactics','Players','Matches'].includes(b)?b:'Overview';mobileTable=false}
 if(page=='compare'&&by(a)&&by(b)&&a!=b){home=a;away=b}
 if(page=='players'){playerClub=by(a)?a:''}
-draw();if(page!==old||page=='preview'||page=='league'&&innerWidth<=900)window.scrollTo(0,0)
+draw();if(page!==old||page=='reviews'||page=='preview'||page=='league'&&innerWidth<=900)window.scrollTo(0,0)
 }
 window.addEventListener('hashchange',routePage);routePage()
 
