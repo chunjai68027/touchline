@@ -1,0 +1,2366 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Touchline · Premier League 2026/27</title>
+<meta name="description" content="Premier League team scouting, form, chance quality and player performance. 2026/27 season.">
+<style>
+*{box-sizing:border-box}
+:root{--deep:#102f29;--green:#087455;--border:#dce4df;--mute:#586963;--red:#b03e35;--light:#e2f6e9;--ink:#142c26;--lime:#bafa80}
+body{margin:0;background:#f3f6f4;color:var(--ink);font:1rem/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+.wrap{max-width:1480px;margin:auto;padding:0 4%}header{background:#0c2924;color:white}
+.top,nav,.row,.brand,.actions,.form,.statline,.legend,.tabs,.bar,.title,.mark,.team,.meta,.vs{display:flex;align-items:center}
+.top{gap:5%;height:72px}.brand{gap:7px;color:white;font-size:1.53rem;font-weight:750;letter-spacing:-1px;text-decoration:none}
+nav{height:100%;gap:28px}nav a{color:#c1d2cc;font-weight:550;text-decoration:none;display:flex;align-items:center;height:100%;border-bottom:3px solid transparent;padding:3px 2px 0;font-size:.95rem}nav a.active,nav a:hover{border-bottom-color:var(--lime);color:var(--lime)}
+.season{margin-left:auto;font-size:.875rem;font-weight:600;color:#d8e7e0;letter-spacing:.06em}
+main{padding-bottom:56px!important}.title{justify-content:space-between;gap:12px;margin:30px 0 22px}.title p{margin:4px 0 0}
+h1,h2,h3,h4,p{margin:0}h1,h2,h3{line-height:1.2;letter-spacing:-.04em}h1{font-size:clamp(1.8rem,2.6vw,2.4rem)}h2{font-size:1.4rem}h3{font-size:1.18rem}h4{margin-bottom:6px}p{line-height:1.58;color:#344a43}p+p{margin-top:12px}
+small,.muted,.meta,.legend{color:var(--mute);font-size:.875rem}
+.meta{gap:8px}.icon{height:18px;width:18px;flex:none;vertical-align:middle}
+button,select,input,textarea,.button{font:inherit;color:inherit}
+button,.button,select{cursor:pointer}button,.button{border:0;background:none;padding:0;font-weight:600;font-size:.91rem}
+button:hover,a:hover{color:var(--green)}.button,.btn,select,input{background:white;border:1px solid #cfdad4;border-radius:9px;min-height:40px;padding:8px 13px;font-size:.9rem}
+.btn,.button{display:inline-flex;gap:8px;align-items:center;justify-content:center;text-decoration:none;white-space:nowrap}.btn:hover,.button:hover{background:#e8f4ed;border-color:#a5c6b5}
+.btn.primary{background:var(--deep);color:white;border-color:var(--deep)}.btn.primary:hover{background:#176047}
+select{appearance:none;background:white url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' stroke='%23456054' stroke-width='2'%3E%3Cpath d='m3 6 5 5 5-5'/%3E%3C/svg%3E") no-repeat right 10px center;padding-right:32px;font-weight:550;max-width:100%}
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #499fe2;outline-offset:2px}
+.layout{display:grid;grid-template-columns:minmax(0,1.03fr) minmax(0,1fr);gap:24px;align-items:start}
+.card{background:white;border:1px solid var(--border);border-radius:17px;overflow:hidden;box-shadow:0 2px 3px #18392804;min-width:0}
+.bar,.row{justify-content:space-between;gap:10px}.bar{padding:19px 22px}.bar h2{font-size:1.24rem}.bar select{min-height:34px;padding-top:6px;padding-bottom:6px;font-size:.875rem}
+table{border-collapse:collapse;width:100%;font-size:.94rem;text-align:right}
+th{background:#f6f9f7;color:var(--mute);font-size:.8125rem;font-weight:550;white-space:nowrap}th button{font-size:inherit;font-weight:600}
+td,th{padding:10px 10px;border-bottom:1px solid #e7ede9;white-space:nowrap}td:first-child,th:first-child{padding-left:18px}td:last-child,th:last-child{padding-right:21px}
+.l{text-align:left}.c{text-align:center}.league td:first-child,.league th:first-child{width:42px;text-align:center;color:var(--mute);font-size:.875rem}
+.team{gap:10px;text-align:left;letter-spacing:-.02em;font-size:.96rem}.kit{display:block;flex:none;filter:drop-shadow(0 1px 1px #14282012)}
+.league tbody tr,.pick{cursor:pointer}.league tbody tr:hover,.pick:hover{background:#f2f9f4}.league tr.sel{background:#e0f6e9!important;box-shadow:inset 4px 0 var(--green)}.sel .team{color:#035b3e}
+.form{gap:4px;justify-content:center}.res{display:inline-grid;place-items:center;width:21px;height:23px;font-size:.75rem;font-weight:700;border-radius:5px}.W{background:#d8f4e4;color:#087142}.L{background:#ffe2df;color:#b73434}.D{background:#e6eceb;color:#56655f}
+.pos{color:var(--green)}.neg{color:var(--red)}.gap{font-weight:650}.tfoot{padding:15px 20px;color:var(--mute);font-size:.85rem}
+.hero{background:linear-gradient(105deg,#10372e,#11533f);padding:24px 26px 21px;color:white;position:relative;isolation:isolate;overflow:hidden}
+.pitch{position:absolute;right:-26px;top:-70px;width:245px;transform:rotate(22deg);opacity:.12;z-index:-1}
+.mark{gap:16px}.mark h2{font-size:clamp(1.5rem,2.1vw,2rem);letter-spacing:-.035em}.mark small{display:block;color:#d3e9df;margin-top:4px}
+.hero .btn{margin-left:auto;background:#ffffff12;color:white;border:1px solid #ffffff55;min-height:36px}.hero .btn:hover{background:#ffffff35}
+.statline{margin-top:23px}.statline div{flex:1;border-left:1px solid #ffffff30;padding-left:5%}.statline div:first-child{padding:0;border:0}
+.statline small{display:block;color:#cee4db;line-height:1.2}.statline b{font-size:1.5rem;font-weight:600;letter-spacing:-.025em;line-height:1.5}
+.lime{color:var(--lime)}.tabs{gap:25px;padding:0 25px;border-bottom:1px solid var(--border)}
+.tabs button{padding:15px 0 12px;border-bottom:3px solid transparent;color:var(--mute)}.tabs button.active,.tabs button:hover{border-bottom-color:var(--green);color:var(--green)}
+.pad{padding:24px 26px}.eyebrow{font-size:.77rem;font-weight:700;letter-spacing:.11em;color:var(--green);text-transform:uppercase;margin-bottom:8px}
+.pad h2{font-size:1.43rem;margin-bottom:9px}.section{margin-top:23px;border-top:1px solid var(--border);padding-top:21px}.section h3{margin-bottom:9px}
+.legend{font-size:.8125rem;gap:14px}.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px}.for{background:#128660}.against{background:#f49a66}
+.chart{padding:0 0 0 26px;margin:20px 0 12px;position:relative}
+.plot{height:126px;display:flex;justify-content:space-around;position:relative;background:repeating-linear-gradient(to top,#dee7e2 0,#dee7e2 1px,transparent 1px,transparent var(--h))}
+.pair{display:flex;gap:4px;align-items:end;height:100%;justify-content:center;flex:1}.pair i{width:24%;max-width:25px;position:relative;border-radius:4px 4px 0 0}.pair span{position:absolute;top:-19px;left:50%;transform:translateX(-50%);font:600 .75rem Arial;color:#435d53}
+.tick{position:absolute;transform:translateY(50%);left:-25px;color:#667b72;font-size:.75rem}.xaxis{display:flex}.xaxis div{flex:1;text-align:center;padding-top:7px;font-size:.8rem;font-weight:600}.xaxis small{display:block;font-size:.78rem;font-weight:500;margin-top:4px}
+.box{background:#f0f6f2;border-radius:12px;padding:17px;margin-top:19px}.box p{margin-top:6px}.box h3{font-size:1rem}
+.footer{padding:17px 24px;border-top:1px solid var(--border);display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center}
+details{margin-top:20px}summary{font-weight:600;font-size:.91rem;color:var(--green);cursor:pointer}details a,.links a{display:block;margin:9px 0;color:#07654b;font-size:.91rem;text-underline-offset:3px}
+.pill{display:inline-block;border-radius:6px;font-size:.8rem;padding:3px 8px;font-weight:600;background:#e9f1ee;color:#34574b;white-space:nowrap}
+.pill.above{color:#805005;background:#fff0d3}.pill.below{color:#95382f;background:#ffebe6}
+.player{padding:19px 0 0;margin-top:18px;border-top:1px solid var(--border)}.player p{margin-top:7px}
+.scroll{overflow:auto}.compact{font-size:.9rem}.compact td,.compact th{padding:9px 6px}.compact td:first-child,.compact th:first-child{text-align:left}.compact td:last-child,.compact th:last-child{padding-right:9px}
+.actions{gap:10px;flex-wrap:wrap}.vs{gap:15px;justify-content:center;margin:8px auto 20px}.vs select{flex:1;max-width:340px;min-width:0;font-size:1rem}
+.pickers{display:grid;grid-template-columns:1fr 1fr;gap:20px}.compare{max-width:1030px;margin:auto}.compare .mark{justify-content:center;flex-direction:column;gap:8px;text-align:center}
+.split{display:grid;grid-template-columns:1fr 130px 1fr;gap:15px;align-items:center;margin:12px 0}.split>div{display:flex;gap:10px;align-items:center}.split>div:first-child{flex-direction:row-reverse}.track{flex:1;height:10px;border-radius:3px;background:#edf1ef;overflow:hidden}.track i{display:block;height:100%}.split>div:first-child i{float:right}.split b{min-width:50px;text-align:center}.split small{text-align:center}
+dialog{color:var(--ink);border:0;border-radius:18px;width:min(92vw,580px);padding:26px;box-shadow:0 15px 60px #092e2640}dialog::backdrop{background:#0d28249e}
+textarea{width:100%;border:1px solid #b6c9bf;border-radius:9px;resize:vertical;margin:14px 0;padding:12px;line-height:1.5;min-height:150px}dialog p{margin-top:13px}dialog .actions{justify-content:flex-end}
+.mobile{display:none}.wideonly{display:inline}.guide{max-width:870px;margin:auto}.guide p{margin:9px 0 18px}.guide h3{margin-top:20px}.guide h3:first-child{margin-top:0}.lookup{max-width:220px;width:100%}
+@media(max-width:1230px){.wrap{padding:0 2.4%}.layout{gap:16px}.league td,.league th{padding-left:6px;padding-right:6px}.league td:last-child,.league th:last-child{padding-right:13px}.team{gap:7px;font-size:.9125rem}.form{gap:3px}.res{width:19px}.tabs{gap:19px}.pad,.hero{padding:21px}.mark{gap:12px}}
+@media(max-width:1050px) and (min-width:901px){.league .form .res{width:15px;font-size:.7rem}.team{font-size:.85rem}.league td:first-child,.league th:first-child{width:28px}.league td,.league th{padding-left:4px;padding-right:4px}.league{font-size:.88rem}.tabs{gap:14px;padding:0 15px}.hero .btn{font-size:0;gap:0}}
+@media(max-width:900px){.wrap{padding:0 4%}.layout{grid-template-columns:100%}.mobile{display:flex}.layout:not(.showtable) .standings,.layout.showtable .report{display:none}.switcher{justify-content:space-between;gap:8px}.switcher select{min-width:0;flex:1}.top{gap:28px}nav{gap:16px}.season{display:none}.title{margin:22px 0 18px}.report,.standings{scroll-margin-top:12px}.league td,.league th{padding-left:9px;padding-right:9px}}
+@media(max-width:640px){.top{height:auto;flex-direction:column;gap:8px;align-items:stretch}.brand{margin-top:14px;font-size:1.25rem}.brand svg{width:28px;height:26px}.season{display:block;position:absolute;top:18px;right:4%}nav{gap:0;justify-content:space-between}nav a{font-size:.88rem;padding:5px 0 10px}.title{align-items:flex-start;flex-direction:column;gap:9px}.title h1{font-size:1.8rem}.meta{font-size:.82rem}.title p{font-size:.9rem}.hero,.pad,.bar{padding:17px}.hero .btn{font-size:0;gap:0;padding:8px}.hero .kit{width:49px;height:49px}.mark h2{font-size:1.35rem}.mark small{font-size:.8rem}.statline{margin-top:18px}.statline div{padding-left:3.5%}.statline small{font-size:.78rem}.statline b{font-size:1.28rem}.tabs{justify-content:space-between;gap:0;padding:0 15px}.tabs button{font-size:.86rem}.wideonly{display:none}.pad h2{font-size:1.25rem}.row{flex-wrap:wrap}.legend{gap:9px}.form{gap:2px}.league .res{width:15px;height:20px;font-size:.69rem}.league td,.league th{padding:9px 3px;font-size:.8rem}.league td:last-child,.league th:last-child{padding-right:8px}.league td:first-child,.league th:first-child{width:24px;padding-left:5px;font-size:.78rem}.team{font-size:.82rem;gap:5px}.league .team .kit{width:20px}.team .label{max-width:23vw;white-space:normal;line-height:1.15}.pickers{grid-template-columns:100%;gap:10px}.split{gap:7px;grid-template-columns:1fr 85px 1fr}.split>div{gap:4px}.split b{min-width:36px;font-size:.85rem}.split small{font-size:.8rem}.vs{gap:6px}.vs select{font-size:.87rem;padding-left:7px}.compare .mark .kit{width:42px}.compare .mark h3{font-size:.98rem}.compare .pickers:first-child{grid-template-columns:1fr 1fr}.footer{padding:15px}.footer .btn{font-size:.82rem;padding:8px 10px}.lookup{max-width:100%}.bar{flex-wrap:wrap}.chart{padding-left:16px}.tick{left:-15px}.pair span{font-size:.68rem}.pair{gap:6px}.xaxis div{font-size:.76rem}input,textarea{font-size:1rem}}
+.previewLayout{display:grid;grid-template-columns:minmax(260px,27%) minmax(0,1fr);gap:24px;align-items:start}
+.fixtures .bar{padding:17px 20px}.day{background:#eef3f0;padding:9px 20px;color:#496259;font-size:.83rem;font-weight:600}
+.game{padding:12px 20px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #e4ece6;gap:10px;text-decoration:none;color:var(--ink)}.game:last-child{border:0}
+.game div{display:grid;gap:4px}.game span{display:flex;align-items:center;gap:10px;font-weight:600;font-size:.94rem}.game time{color:#4a6259;font-size:.85rem;font-weight:550}.game.chosen{background:var(--light);box-shadow:inset 4px 0 var(--green);color:#045c3e}.game:hover{background:#edf9f2}
+.duel{text-align:center;color:white;position:relative;isolation:isolate;background:radial-gradient(circle at center,#17563f 0%,#0f382d 95%);padding:19px 25px 29px;overflow:hidden}
+.duel:before,.duel:after{content:"";position:absolute;z-index:-1;top:50%;left:50%;transform:translate(-50%,-50%);opacity:.09}.duel:before{height:230px;width:230px;border-radius:50%;border:1px solid white}.duel:after{width:1px;height:100%;background:white}
+.time{font-weight:600;letter-spacing:.03em;color:#d4f4d8;font-size:.875rem}
+.sides{display:grid;align-items:center;grid-template-columns:1fr 60px 1fr;margin-top:17px}.sides a{display:flex;gap:15px;align-items:center;color:white;justify-content:center;text-decoration:none}.sides a:last-child{flex-direction:row-reverse}
+.sides a:hover h2{color:var(--lime)}.sides small{color:#d2e7df;display:block;margin-top:5px}.sides h2{font-size:clamp(1.33rem,2vw,1.92rem)}.versus{color:var(--lime);font-weight:700;font-size:1.14rem}
+.gameTabs{gap:34px}.gameTabs button{padding:16px 1px 14px;font-size:.97rem}
+.dossier .pad{padding:26px 31px}.dossier h2{letter-spacing:-.03em}.dossier .pad>h2{font-size:clamp(1.33rem,1.9vw,1.65rem)}.dossier .pad>p:not(.muted){font-size:1.046rem;line-height:1.6}
+.battles{border-top:1px solid var(--border);margin-top:22px;padding-top:21px}
+.battles ul,.watchlist{margin:12px 0 0;padding:0;list-style:none}.battles li,.watchlist li{padding:0 0 0 23px;position:relative;margin:17px 0 0}.battles li:before,.watchlist li:before{content:'';position:absolute;left:0;top:7px;height:9px;width:9px;border-radius:50%;background:#128360}.battles h4{margin-bottom:3px;font-size:1.04rem;letter-spacing:-.016em}.watchlist li{line-height:1.58;color:#344a43}
+.dataread{margin-top:26px;padding:21px 22px}.dataread .compact{margin:15px 0}.dataread .compact th{background:#dfede5}.dataread .compact td,.dataread .compact th{padding:8px 12px;border-color:#d5e4db}.dataread a{color:#006747;font-weight:600;font-size:.9rem}.dataread td:not(:first-child){font-weight:600}
+.pairfields{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:24px}.formation{min-width:0}.formation b{font-size:.9rem;color:var(--green)}
+.field{background:repeating-linear-gradient(0deg,#175741 0%,#175741 10%,#1b5f47 10%,#1b5f47 20%);position:relative;isolation:isolate;display:flex;flex-direction:column-reverse;justify-content:space-around;min-height:430px;border-radius:12px;padding:13px 6px;gap:13px;margin:11px 0 15px}
+.lines{z-index:-1;position:absolute;inset:0;width:100%;height:100%;stroke:#f2fff763;stroke-width:1.2;fill:none}
+.unit{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));align-items:start;gap:2px}
+.footballer{display:flex;align-items:center;flex-direction:column;gap:3px}.footballer .kit{filter:drop-shadow(0 2px 2px #0004)}.footballer span{max-width:100%;font-weight:550;font-size:.8125rem;line-height:1.2;overflow-wrap:anywhere;padding:3px 4px;border-radius:4px;color:white;background:#092e26dc;text-align:center}
+.formation h4{margin:0 0 4px}.dossier .footer{justify-content:flex-start}.dossier .footer a:last-child{margin-left:auto}.dossier details .muted{margin-top:10px}
+.meet{display:block;background:#f0f8f3;border:1px solid #d5e8de;padding:15px 17px;border-radius:11px;text-decoration:none;color:var(--ink);margin-bottom:22px}
+.meet:hover{border-color:#59a485}.meet span{color:var(--green);font-size:.87rem;font-weight:600}.meet p{margin:5px 0 0;font-size:.94rem}.meet h3{font-size:1.12rem}.meet .eyebrow{letter-spacing:.045em}.compare .meet{margin-top:20px}
+@media(max-width:1100px){.previewLayout{gap:16px}.dossier .pad{padding:22px}.game{padding:11px 14px}.sides{grid-template-columns:1fr 30px 1fr}.sides a{gap:9px}.footballer span{font-size:.76rem}.pairfields{gap:12px}.formation h3{font-size:1.02rem}}
+@media(max-width:900px){.fixtures{display:none}.previewLayout{grid-template-columns:100%}.fixturePicker{width:100%;display:block;font-size:1rem;padding-block:11px}.top{gap:18px}nav{gap:16px}.sides .kit{width:52px}.sides h2{font-size:1.3rem}}
+@media(max-width:690px){.pairfields{grid-template-columns:100%;gap:26px}.footballer span{font-size:.81rem}.formation h3{font-size:1.13rem}.field{min-height:410px}.duel{padding:16px 8px 20px}.sides a,.sides a:last-child{flex-direction:column;gap:6px}.sides{margin-top:10px}.sides h2{font-size:1.08rem}.sides .kit{height:48px}.sides small{font-size:.8rem}.sides .versus{font-size:1rem}.time{font-size:.81rem}.dossier .pad{padding:19px 17px}.gameTabs{gap:0;justify-content:space-between;padding:0 18px}.gameTabs button{font-size:.88rem}.dossier .pad>p:not(.muted){font-size:1rem}.battles li,.watchlist li{padding-left:17px}.battles li:before,.watchlist li:before{width:7px;height:7px}.dossier .footer{gap:6px;padding:13px}.dossier .footer a{padding:6px 8px;font-size:.81rem}.dossier .footer .icon{display:none}.dataread{padding:15px 12px}.dataread .compact th,.dataread .compact td{padding:7px 4px;font-size:.81rem}.dataread .compact td:first-child{white-space:normal}.previewLayout{gap:12px}}
+@media(max-width:760px){.top{height:auto;flex-direction:column;gap:8px;align-items:stretch}.brand{margin-top:14px;font-size:1.25rem}.brand svg{width:28px;height:26px}.season{display:block;position:absolute;top:18px;right:4%}nav{gap:8px;justify-content:space-between}nav a{font-size:clamp(.75rem,3.45vw,.9rem);padding:5px 0 10px}}
+@media(max-width:390px){.footballer span{font-size:.75rem}.dossier .footer a{padding:5px}.dossier .footer{padding:10px}.season{font-size:.77rem}}
+
+</style>
+</head>
+<body>
+<header><div class="wrap top"><a class="brand" href="#preview"><svg width="36" height="32" viewBox="0 0 36 32" aria-hidden="true"><path d="M8 3h28l-3 7H22l-8 19H6l8-19H5zM25 13h7l-7 16h-7z" fill="#bafa80"/></svg>Touchline</a><nav id="nav"></nav><span class="season">2026 / 27</span></div></header>
+<main class="wrap" id="main"></main>
+<dialog id="modal"></dialog>
+<script>
+const DATA={"clubs":[{"id":"ARS","name":"Arsenal","rank":1,"pts":38,"gf":29,"ga":15,"form":"DDWWD","xp":30.8,"xg":29.8,"xga":18.5,"xgd":11.3,"xrank":2,"slug":"arsenal","shots":224,"sot":88,"big":48,"cs":7,"sa":203,"sta":52,"ba":27,"pos":58.7,"corn":89},{"id":"MCI","name":"Manchester City","rank":2,"pts":34,"gf":34,"ga":22,"form":"WDDWW","xp":31.7,"xg":33.9,"xga":21,"xgd":12.8,"xrank":1,"slug":"manchester-city","shots":260,"sot":89,"big":56,"cs":4,"sa":172,"sta":65,"ba":40,"pos":61.8,"corn":103},{"id":"BHA","name":"Brighton & Hove Albion","rank":3,"pts":33,"gf":36,"ga":11,"form":"DDWWW","xp":30.5,"xg":34.9,"xga":21.7,"xgd":13.1,"xrank":3,"slug":"brighton","shots":305,"sot":95,"big":67,"cs":11,"sa":181,"sta":56,"ba":36,"pos":59.6,"corn":93},{"id":"LIV","name":"Liverpool","rank":4,"pts":30,"gf":24,"ga":17,"form":"WLDWD","xp":28.9,"xg":32.1,"xga":22.1,"xgd":10,"xrank":4,"slug":"liverpool","shots":305,"sot":91,"big":43,"cs":6,"sa":227,"sta":65,"ba":32,"pos":55.2,"corn":113},{"id":"AVL","name":"Aston Villa","rank":5,"pts":28,"gf":31,"ga":23,"form":"WDWWW","xp":25.4,"xg":27.2,"xga":25.5,"xgd":1.6,"xrank":9,"slug":"aston-villa","shots":239,"sot":76,"big":41,"cs":6,"sa":248,"sta":74,"ba":49,"pos":50.6,"corn":80},{"id":"LEE","name":"Leeds United","rank":6,"pts":27,"gf":22,"ga":14,"form":"LWDWL","xp":26.4,"xg":26.3,"xga":19.6,"xgd":6.6,"xrank":7,"slug":"leeds-united","shots":218,"sot":67,"big":50,"cs":7,"sa":213,"sta":68,"ba":30,"pos":48.2,"corn":75},{"id":"BRE","name":"Brentford","rank":7,"pts":26,"gf":29,"ga":17,"form":"DDWLD","xp":22.8,"xg":27.7,"xga":27.5,"xgd":0.3,"xrank":10,"slug":"brentford","shots":233,"sot":63,"big":42,"cs":7,"sa":271,"sta":85,"ba":35,"pos":47.2,"corn":68},{"id":"CHE","name":"Chelsea","rank":8,"pts":26,"gf":33,"ga":30,"form":"WWDLW","xp":22.7,"xg":25.4,"xga":26.9,"xgd":-1.5,"xrank":11,"slug":"chelsea","shots":244,"sot":94,"big":41,"cs":3,"sa":206,"sta":84,"ba":53,"pos":54.3,"corn":93},{"id":"HUL","name":"Hull City","rank":9,"pts":25,"gf":23,"ga":17,"form":"DWWLD","xp":17.8,"xg":18.8,"xga":27.2,"xgd":-8.4,"xrank":17,"slug":"hull","shots":176,"sot":63,"big":26,"cs":6,"sa":279,"sta":95,"ba":43,"pos":31.1,"corn":70},{"id":"NEW","name":"Newcastle United","rank":10,"pts":25,"gf":26,"ga":23,"form":"WLWWL","xp":19.8,"xg":21,"xga":26.9,"xgd":-5.9,"xrank":16,"slug":"newcastle","shots":215,"sot":66,"big":38,"cs":4,"sa":262,"sta":80,"ba":39,"pos":49.4,"corn":92},{"id":"TOT","name":"Tottenham Hotspur","rank":11,"pts":23,"gf":18,"ga":17,"form":"DDLLW","xp":25.9,"xg":22.8,"xga":19,"xgd":3.8,"xrank":8,"slug":"tottenham","shots":261,"sot":79,"big":34,"cs":7,"sa":205,"sta":62,"ba":29,"pos":61.4,"corn":118},{"id":"BOU","name":"AFC Bournemouth","rank":12,"pts":23,"gf":22,"ga":23,"form":"DLLDL","xp":27.4,"xg":30.2,"xga":23.2,"xgd":7,"xrank":5,"slug":"afc-bournemouth","shots":260,"sot":88,"big":52,"cs":5,"sa":185,"sta":60,"ba":30,"pos":50.8,"corn":94},{"id":"NFO","name":"Nottingham Forest","rank":13,"pts":18,"gf":17,"ga":23,"form":"DDDWL","xp":26.8,"xg":27.7,"xga":22.3,"xgd":5.5,"xrank":6,"slug":"nottingham-forest","shots":261,"sot":64,"big":43,"cs":2,"sa":198,"sta":57,"ba":36,"pos":46.1,"corn":65},{"id":"EVE","name":"Everton","rank":14,"pts":18,"gf":18,"ga":25,"form":"LDLLL","xp":20.6,"xg":22.5,"xga":27.5,"xgd":-5,"xrank":14,"slug":"everton","shots":232,"sot":73,"big":45,"cs":4,"sa":266,"sta":76,"ba":41,"pos":46.8,"corn":91},{"id":"SUN","name":"Sunderland","rank":15,"pts":17,"gf":16,"ga":25,"form":"LWDDW","xp":21.5,"xg":22.7,"xga":27.2,"xgd":-4.5,"xrank":13,"slug":"sunderland","shots":191,"sot":56,"big":36,"cs":6,"sa":249,"sta":71,"ba":45,"pos":42.6,"corn":59},{"id":"COV","name":"Coventry City","rank":16,"pts":16,"gf":18,"ga":37,"form":"WLLDL","xp":17.1,"xg":19,"xga":30.2,"xgd":-11.2,"xrank":18,"slug":"coventry","shots":194,"sot":64,"big":32,"cs":2,"sa":292,"sta":88,"ba":47,"pos":39.9,"corn":64},{"id":"MUN","name":"Manchester United","rank":17,"pts":14,"gf":23,"ga":35,"form":"LWLLW","xp":22.6,"xg":30.3,"xga":31.9,"xgd":-1.6,"xrank":12,"slug":"manchester-united","shots":322,"sot":95,"big":45,"cs":1,"sa":212,"sta":90,"ba":61,"pos":54.8,"corn":103},{"id":"FUL","name":"Fulham","rank":18,"pts":13,"gf":15,"ga":27,"form":"DDLLL","xp":20.1,"xg":22.1,"xga":30,"xgd":-7.9,"xrank":15,"slug":"fulham","shots":209,"sot":75,"big":31,"cs":3,"sa":244,"sta":74,"ba":56,"pos":53.8,"corn":88},{"id":"CRY","name":"Crystal Palace","rank":19,"pts":13,"gf":23,"ga":39,"form":"LDWDD","xp":16.7,"xg":21.8,"xga":34.4,"xgd":-12.5,"xrank":20,"slug":"crystal-palace","shots":168,"sot":62,"big":48,"cs":1,"sa":307,"sta":111,"ba":55,"pos":43.1,"corn":48},{"id":"IPS","name":"Ipswich Town","rank":20,"pts":13,"gf":18,"ga":35,"form":"LLLLD","xp":16.7,"xg":19.5,"xga":32.9,"xgd":-13.4,"xrank":19,"slug":"ipswich","shots":183,"sot":57,"big":29,"cs":1,"sa":280,"sta":92,"ba":63,"pos":44.8,"corn":55}],"games":[[1,822,"ARS","COV",3,0,2,0.2],[1,822,"BRE","TOT",3,0,4.2,0.5],[1,822,"EVE","CRY",2,0,1.2,1.6],[1,822,"HUL","MUN",2,0,1.5,1.5],[1,822,"IPS","SUN",2,1,1.6,0.9],[1,822,"NFO","LEE",0,1,0.6,0.6],[1,823,"BHA","AVL",4,0,2.5,0.4],[1,823,"MCI","BOU",2,1,1.8,0.5],[1,823,"NEW","LIV",2,2,1.6,3.1],[1,824,"FUL","CHE",2,3,1.2,2.1],[2,829,"BOU","EVE",1,1,2.2,1.4],[2,829,"COV","HUL",0,1,1,1],[2,829,"CRY","MCI",1,4,0.5,1.6],[2,829,"LIV","NFO",2,2,1.4,2.2],[2,829,"TOT","NEW",0,2,1.2,0.9],[2,830,"CHE","BHA",4,3,3.1,1.3],[2,830,"LEE","BRE",1,1,1.1,1.8],[2,830,"MUN","IPS",5,2,4.1,1],[2,830,"SUN","FUL",1,0,0.8,1.3],[2,831,"AVL","ARS",0,1,0.4,0.8],[3,905,"BRE","SUN",1,1,1.1,2],[3,905,"BHA","LEE",1,1,1.9,1.6],[3,905,"FUL","CRY",2,3,3.6,1.3],[3,905,"HUL","AVL",0,0,0.7,1.2],[3,905,"IPS","LIV",0,2,0.9,0.9],[3,905,"MCI","COV",1,0,1.9,1],[3,905,"NEW","BOU",2,2,0.8,1.4],[3,905,"NFO","TOT",0,0,0.9,1.8],[3,906,"ARS","CHE",2,1,2.4,0.5],[3,906,"EVE","MUN",2,2,1.5,0.7],[4,912,"AVL","NFO",1,2,0.9,2.2],[4,912,"BOU","BRE",2,2,1.6,0.5],[4,912,"CHE","HUL",2,2,0.8,0.9],[4,912,"CRY","IPS",2,3,0.9,1.5],[4,912,"LIV","FUL",0,0,1.3,0.8],[4,912,"SUN","ARS",0,2,1,2.1],[4,912,"TOT","EVE",0,0,0.8,1.2],[4,913,"COV","BHA",0,5,1.7,2.6],[4,913,"MUN","MCI",0,1,0.8,0.4],[4,914,"LEE","NEW",4,1,1.6,0.5],[5,919,"BRE","CHE",3,0,2,1],[5,919,"BHA","ARS",3,0,2.2,1.4],[5,919,"EVE","IPS",1,0,1.4,1.4],[5,919,"NEW","HUL",2,1,0.8,1.5],[5,919,"NFO","COV",0,1,1.7,0.6],[5,919,"TOT","AVL",2,3,1.4,1.9],[5,920,"BOU","LIV",0,1,0.7,1.1],[5,920,"FUL","MUN",1,1,1.4,2],[5,920,"LEE","CRY",0,0,1.1,0.8],[5,920,"MCI","SUN",5,3,2.9,2.2],[6,1010,"ARS","LEE",2,1,1.7,0.7],[6,1010,"AVL","BRE",2,2,1.7,1.2],[6,1010,"CHE","BOU",5,1,0.8,1.4],[6,1010,"IPS","FUL",2,1,1,1.4],[6,1010,"MUN","TOT",1,1,1,1.1],[6,1010,"SUN","BHA",0,2,0.6,1.5],[6,1011,"CRY","NFO",3,1,1.8,2.5],[6,1011,"HUL","EVE",2,2,2,1.7],[6,1011,"LIV","MCI",0,3,1.3,1.1],[6,1012,"COV","NEW",4,1,1.7,1.7],[7,1017,"BRE","LIV",1,2,1,1.6],[7,1017,"EVE","CHE",0,2,0.5,1.6],[7,1017,"FUL","HUL",1,0,1.2,0.1],[7,1017,"MCI","IPS",3,2,2.5,1.8],[7,1017,"NEW","AVL",0,1,1.9,1.3],[7,1018,"BOU","SUN",2,0,2.7,0.1],[7,1018,"BHA","CRY",5,0,2,0.1],[7,1018,"LEE","MUN",1,1,1.2,0.8],[7,1018,"NFO","ARS",0,1,0.8,1],[7,1019,"TOT","COV",3,1,1.5,1.5],[8,1023,"IPS","NFO",1,1,0.4,2],[8,1024,"ARS","EVE",2,0,2,0.7],[8,1024,"AVL","MCI",2,1,0.8,1.5],[8,1024,"CHE","TOT",0,2,0.6,0.9],[8,1024,"COV","FUL",0,1,0.8,0.8],[8,1025,"CRY","NEW",0,2,2.3,0.8],[8,1025,"HUL","BRE",1,1,1.8,1.3],[8,1025,"LIV","BHA",2,0,0.8,1.4],[8,1025,"MUN","BOU",0,3,1.3,1],[8,1025,"SUN","LEE",0,0,1.1,0.7],[9,1031,"AVL","FUL",1,1,2.2,2.4],[9,1031,"BOU","LEE",2,0,0.7,0.7],[9,1031,"BRE","NFO",2,0,1,1],[9,1031,"CHE","MUN",2,0,1.2,1.7],[9,1031,"COV","SUN",3,1,0.6,2.3],[9,1031,"HUL","IPS",2,2,0.4,1.4],[9,1031,"MCI","BHA",0,1,1.9,1.2],[9,1031,"TOT","CRY",2,0,3.5,0.2],[9,1101,"LIV","ARS",0,1,1.8,0.6],[9,1102,"NEW","EVE",0,1,1,2],[10,1106,"EVE","COV",3,1,1.6,1.1],[10,1107,"ARS","HUL",1,0,1.3,0.6],[10,1107,"FUL","NEW",1,1,0.7,0.7],[10,1107,"LEE","TOT",1,0,3.1,0.7],[10,1107,"NFO","MCI",3,1,2.2,1.3],[10,1108,"BHA","BRE",2,0,2.4,0.9],[10,1108,"CRY","LIV",1,3,2.3,2.8],[10,1108,"IPS","BOU",1,2,1.3,1.7],[10,1108,"MUN","AVL",4,4,3.1,3.6],[10,1108,"SUN","CHE",1,0,2.2,0.7],[11,1121,"MCI","FUL",1,1,1.7,0.7],[11,1121,"AVL","SUN",0,0,1.4,0.4],[11,1121,"BOU","NFO",2,0,2.6,1.8],[11,1121,"CHE","LEE",1,4,1,2.3],[11,1121,"COV","CRY",3,2,1.1,1.5],[11,1121,"TOT","IPS",2,0,2.6,0.5],[11,1121,"NEW","ARS",2,2,2,1.5],[11,1122,"HUL","BHA",2,0,2.1,1.4],[11,1122,"LIV","MUN",4,0,4,0.6],[11,1123,"BRE","EVE",4,0,2.6,0.2],[12,1127,"NFO","CHE",3,2,1.7,0.8],[12,1128,"LEE","COV",3,0,2.5,1],[12,1128,"MUN","BRE",0,4,2.1,1.6],[12,1128,"IPS","AVL",2,2,1,2.1],[12,1129,"EVE","LIV",1,1,1.4,1.6],[12,1129,"BHA","NEW",0,1,1.8,1.3],[12,1129,"CRY","HUL",2,3,0.8,1.1],[12,1129,"FUL","BOU",1,2,0.9,1.5],[12,1129,"SUN","TOT",0,2,0.5,1],[12,1129,"ARS","MCI",2,2,1.1,1.6],[13,1201,"COV","IPS",2,0,1.6,1.1],[13,1202,"CHE","CRY",2,1,1.5,1.1],[13,1202,"HUL","NFO",1,1,2.5,0.7],[13,1202,"LIV","SUN",2,1,2,1],[13,1202,"MCI","LEE",2,0,1,0.4],[13,1202,"AVL","EVE",2,1,1.9,2.6],[13,1202,"BOU","BHA",0,0,1.5,1.4],[13,1202,"BRE","ARS",1,1,1.1,3.6],[13,1202,"NEW","MUN",2,1,1.9,1.6],[13,1203,"TOT","FUL",1,1,0.8,0.7],[14,1205,"CHE","LIV",3,0,3,0.7],[14,1205,"AVL","CRY",3,3,1.6,0.4],[14,1205,"BOU","HUL",0,2,2,0.3],[14,1205,"LEE","IPS",2,1,0.8,0.7],[14,1205,"MUN","COV",3,1,2.5,1.5],[14,1205,"NFO","BHA",0,0,1.7,1.1],[14,1205,"BRE","MCI",1,1,2.6,2.6],[14,1206,"EVE","FUL",2,2,2.7,1.5],[14,1206,"NEW","SUN",0,1,1.6,1.3],[14,1206,"TOT","ARS",1,1,1.3,1],[15,1212,"FUL","BRE",0,2,2.2,1.9],[15,1212,"IPS","NEW",0,3,1.5,1],[15,1212,"LIV","LEE",0,0,2.4,0.7],[15,1212,"MCI","CHE",3,3,2.7,1.3],[15,1213,"ARS","BOU",4,1,3.9,1.5],[15,1213,"BHA","EVE",2,1,1.6,0.9],[15,1213,"SUN","NFO",2,2,2.3,1.8],[15,1213,"COV","AVL",0,6,1,2.5],[15,1213,"CRY","MUN",2,1,1.7,2.3],[15,1214,"HUL","TOT",2,0,1.5,1.9],[16,1219,"BRE","NEW",1,4,1.2,1.5],[16,1219,"BOU","COV",1,1,1.9,1],[16,1219,"LEE","FUL",3,0,2.6,0.3],[16,1219,"MCI","HUL",2,1,1.9,0.3],[16,1219,"LIV","TOT",2,1,1.6,1.6],[16,1220,"BHA","IPS",4,0,3.3,1.2],[16,1220,"NFO","EVE",2,1,2.2,0.7],[16,1220,"SUN","CRY",2,2,1.3,1.1],[16,1220,"ARS","MUN",3,2,0.9,2.8],[16,1221,"CHE","AVL",0,2,1.5,0.9],[17,1226,"AVL","LEE",2,0,1.9,1.2],[17,1226,"EVE","SUN",0,2,1.4,0.9],[17,1226,"FUL","BHA",0,4,0.3,3.4],[17,1226,"IPS","BRE",0,0,1.8,1.2],[17,1226,"TOT","BOU",1,0,1.2,1.4],[17,1226,"HUL","LIV",1,1,0.9,2.6],[17,1226,"NEW","MCI",1,2,1.3,1.8],[17,1227,"COV","CHE",1,3,1.6,2],[17,1227,"MUN","NFO",2,0,1,1.1],[17,1227,"CRY","ARS",1,1,0.5,1.1]],"players":[["MCI","Erling Haaland",1520,16,12.59],["EVE","Thierno Barry",1428,7,9.93],["LEE","Dominic Calvert-Lewin",1482,10,9.88],["LIV","Alexander Isak",1326,7,8.89],["AVL","Nicolas Jackson",1272,10,6.84],["MUN","Bryan Mbeumo",1328,5,6.77],["MUN","Bruno Fernandes",1440,7,6.19],["BOU","Evanilson",1350,6,6.19],["BRE","Igor Thiago",1177,3,6.04],["NFO","Morgan Gibbs-White",1440,3,5.63],["ARS","Kai Havertz",1244,7,5.27],["NFO","Liam Delap",1156,5,4.96],["HUL","Oliver McBurnie",1208,7,4.94],["NEW","Harvey Barnes",1497,8,4.93],["CRY","Jean-Philippe Mateta",493,5,4.85],["BOU","Marcus Tavernier",1372,6,4.73],["BHA","Pascal Groß",1511,6,4.7],["FUL","Gonzalo García",1028,1,4.61],["BHA","Jack Hinshelwood",509,5,4.57],["BHA","Charalampos Kostoulas",1075,5,4.27],["TOT","Dominic Solanke",1009,2,4.26],["CHE","João Pedro",615,8,4.15],["SUN","Brian Brobbey",668,3,4.03],["CHE","Morgan Rogers",1513,6,3.99],["NFO","Dan Ndoye",957,4,3.99],["BHA","Maxim De Cuyper",1403,2,3.89],["BRE","Kevin Schade",1042,4,3.87],["BOU","Rayan",1385,1,3.84],["SUN","Enzo Le Fée",1026,3,3.8],["MCI","Iliman Ndiaye",1193,1,3.7],["CHE","Cole Palmer",1440,4,3.65],["SUN","Wilson Isidor",651,3,3.59],["AVL","John McGinn",1338,2,3.58],["ARS","Martin Ødegaard",1391,5,3.55],["ARS","Bukayo Saka",598,3,3.51],["LIV","Florian Wirtz",1345,3,3.45],["COV","Brandon Thomas-Asante",909,2,3.42],["BHA","Diego Gómez",1422,4,3.4],["BHA","Yasin Ayari",1055,4,3.39],["COV","Jack Rudoni",1223,4,3.35],["NEW","Yoane Wissa",788,1,3.34],["BRE","Jaidon Anthony",1061,2,3.31],["HUL","Mohamed Belloumi",1165,4,3.26],["LIV","Dominik Szoboszlai",1191,3,3.2],["IPS","Emersonn",942,3,3.2],["EVE","Kiernan Dewsbury-Hall",1502,4,3.14],["AVL","Johan Manzambi",971,3,3.1],["CHE","Emmanuel Emegha",264,4,3],["IPS","Julio Enciso",1339,2,2.88],["LIV","Bradley Barcola",905,1,2.88],["LEE","Jayden Bogle",1350,1,2.87],["BOU","Justin Kluivert",936,3,2.87],["FUL","Rodrigo Muniz",689,4,2.81],["COV","Taiwo Awoniyi",491,2,2.79],["TOT","James Maddison",645,5,2.78],["BRE","Keane Lewis-Potter",1301,5,2.76],["CHE","Pedro Neto",1304,3,2.73],["NEW","Joe Willock",903,2,2.73],["BRE","Dango Ouattara",959,3,2.67],["BOU","António Silva",1530,1,2.56],["MCI","Rayan Cherki",699,5,2.53],["MCI","Enzo Fernández",1081,3,2.51],["CRY","Jørgen Strand Larsen",742,3,2.49],["CRY","Yéremy Pino",1172,3,2.47],["CRY","Eddie Nketiah",390,1,2.45],["MCI","Phil Foden",506,1,2.43],["NFO","Igor Jesus",581,2,2.36],["NEW","Matías Fernández-Pardo",574,3,2.36],["MUN","Matheus Cunha",892,3,2.32],["IPS","Leif Davis",1450,3,2.3],["FUL","Josh King",1073,2,2.27],["MCI","Nico O'Reilly",593,0,2.16],["AVL","Alysson",675,8,2.11],["AVL","Emiliano Buendía",895,1,2.1],["LIV","Cody Gakpo",782,3,2.07],["FUL","Oscar Bobb",816,1,2.05],["IPS","Zian Flemming",469,2,2.05],["ARS","Noni Madueke",927,2,2.03],["LIV","Alexis Mac Allister",1191,2,2.01],["LEE","Ao Tanaka",1150,0,1.99],["LIV","Víctor Muñoz",824,3,1.98],["ARS","Gabriel",1530,2,1.96],["BOU","Eli Junior Kroupi",337,0,1.96],["ARS","Viktor Gyökeres",353,0,1.94],["TOT","Jan Paul van Hecke",1395,2,1.92],["MUN","Patrick Dorgu",541,1,1.79],["TOT","Mohammed Kudus",1099,1,1.73],["FUL","Alex Iwobi",1289,1,1.71],["MUN","Mason Mount",516,0,1.7],["LEE","Anton Stach",807,1,1.68],["SUN","Trai Hume",1272,1,1.66],["BHA","Luka Vušković",1472,1,1.61],["CHE","Levi Colwill",1231,2,1.61],["IPS","Daizen Maeda",684,1,1.61],["TOT","Sandro Tonali",1326,0,1.59],["NFO","Chris Wood",220,0,1.59],["ARS","Bruno Guimarães",864,3,1.58],["MCI","Antoine Semenyo",767,2,1.58],["ARS","Eberechi Eze",556,2,1.57],["LEE","Noah Okafor",772,4,1.53],["BRE","Kristoffer Ajer",1440,2,1.51],["CRY","Daichi Kamada",1493,1,1.5],["MUN","Marcus Rashford",579,1,1.5],["MUN","Amad Diallo",486,0,1.49],["ARS","Mikel Merino",487,0,1.46],["MUN","Harry Maguire",1359,0,1.44],["SUN","Nordi Mukiele",1311,1,1.44],["BHA","Malick Yalcouyé",336,2,1.4],["NFO","Murillo",1438,0,1.38],["NFO","James McAtee",1023,0,1.38],["TOT","Conor Gallagher",481,1,1.38],["IPS","Chuba Akpom",198,1,1.37],["HUL","Semi Ajayi",1483,1,1.34],["TOT","Pedro Porro",827,0,1.33],["MUN","Joshua Zirkzee",364,1,1.33],["EVE","Brennan Johnson",482,0,1.31],["EVE","Harrison Armstrong",1162,1,1.3],["SUN","Luke O'Nien",998,1,1.3],["LIV","Ronald Araújo",1114,0,1.28],["BOU","Alex Scott",856,1,1.28],["FUL","César Palacios",494,1,1.27],["EVE","Jarrad Branthwaite",1431,0,1.26],["TOT","Omar Marmoush",870,1,1.26],["AVL","Brian Madjo",108,2,1.26],["IPS","Jack Clarke",587,2,1.25],["LIV","Rio Ngumoha",534,1,1.24],["CRY","Anan Khalaili",1001,1,1.23],["BHA","Pascal Struijk",652,0,1.23],["ARS","Riccardo Calafiori",1094,1,1.21],["TOT","Luca Williams-Barnett",422,1,1.21],["BOU","Ryan Christie",634,0,1.2],["HUL","Joe Gelhardt",162,1,1.19],["MCI","Joško Gvardiol",1188,1,1.18],["AVL","Pau Torres",937,0,1.18],["NEW","Anthony Elanga",672,2,1.17],["FUL","Sander Berge",1369,0,1.16],["MUN","Youri Tielemans",1146,2,1.16],["BHA","Georginio Rutter",457,0,1.16],["LEE","Tarik Muharemović",1530,0,1.14],["ARS","Christos Tzolis",849,1,1.14],["BRE","Fabio Carvalho",44,2,1.14],["HUL","Mohamed Ali Cho",363,1,1.1],["IPS","Abdul Fatawu Issahaku",1048,0,1.07],["LEE","Sean Longstaff",672,2,1.07],["LIV","Jérémy Jacquet",1495,0,1.06],["NFO","Daniel Muñoz",1216,0,1.06],["MCI","Jérémy Doku",920,2,1.04],["COV","Tatsuhiro Sakamoto",923,3,1.03],["BRE","Michael Kayode",1375,1,1.01],["CRY","Jefferson Lerma",531,1,1.01],["BOU","Amine Adli",236,1,1.01],["CHE","Danny Welbeck",467,0,1],["BOU","James Hill",1530,1,0.99],["LEE","Harry Wilson",648,0,0.98],["NFO","Neco Williams",1361,1,0.97],["BHA","Chema Andrés",983,1,0.97],["SUN","Nilson Angulo",863,2,0.95],["MCI","Marc Guéhi",1350,1,0.92],["FUL","Hugo Larsson",231,1,0.92],["CHE","Roméo Lavia",985,1,0.91],["MCI","Rúben Dias",1343,0,0.9],["CRY","Darío Osorio",368,2,0.9],["LEE","Lukas Nmecha",290,0,0.9],["LEE","Daniel James",223,1,0.88],["NEW","William Osula",685,1,0.87],["TOT","Mathys Tel",596,1,0.87],["LIV","Lewis Koumas",190,0,0.86],["COV","Ephron Mason-Clark",411,1,0.83],["EVE","James Garner",1315,0,0.81],["AVL","Leon Goretzka",308,1,0.81],["BOU","Adam Smith",1392,0,0.8],["FUL","Shea Charles",1241,0,0.8],["FUL","Timothy Castagne",1013,0,0.8],["HUL","Sorba Thomas",761,1,0.8],["CHE","Estêvão",413,2,0.79],["NFO","Jair",1321,1,0.78],["COV","Victor Torp",720,0,0.78],["BRE","Callum Wilson",224,2,0.78],["CHE","Valentín Barco",167,0,0.78],["AVL","Ian Maatsen",1229,0,0.77],["BRE","Mamadou Sangare",1030,0,0.77],["CRY","Axel Disasi",950,1,0.77],["LEE","James Justin",1426,1,0.76],["NEW","Lewis Hall",1527,1,0.75],["COV","Ethan Pinnock",1362,0,0.75],["CRY","Tyrick Mitchell",1191,2,0.75],["TOT","Micky van de Ven",1276,0,0.74],["BRE","Vitaly Janelt",1422,3,0.73],["HUL","John Egan",1286,1,0.73],["LIV","Virgil van Dijk",1260,0,0.73],["EVE","Tyler Dibling",465,1,0.73],["LEE","Nico Elvedi",1300,0,0.71],["IPS","Florentino Luís",795,2,0.7],["AVL","João Gomes",756,2,0.7],["HUL","Nobel Mendy",1117,1,0.69],["NEW","Jacob Murphy",779,2,0.69],["HUL","Regan Slater",1481,1,0.68],["COV","Stephen Mfuni",942,1,0.68],["EVE","Tyrique George",879,1,0.68],["ARS","Jurriën Timber",684,1,0.68],["AVL","Ross Barkley",547,0,0.67],["BOU","Álvaro Rodriguez",101,0,0.67],["MCI","Elliot Anderson",1396,1,0.66],["CRY","Dwight McNeil",603,0,0.66],["NFO","Ousmane Diomande",794,0,0.65],["ARS","Ezri Konsa",1091,1,0.64],["TOT","Archie Gray",978,1,0.64],["SUN","Noah Sadiki",1316,1,0.63],["NFO","Xaver Schlager",1300,0,0.63],["FUL","David Affengruber",1252,0,0.63],["BHA","Costinha",667,0,0.63],["NFO","Ryan Yates",383,1,0.63],["COV","Bobby Thomas",1308,0,0.62],["ARS","Declan Rice",1306,0,0.62],["MUN","Kobbie Mainoo",1032,0,0.61],["MUN","Luke Shaw",875,1,0.6],["LEE","Ethan Ampadu",1440,0,0.59],["COV","Yann Gboho",465,1,0.59],["AVL","Victor Lindelöf",1227,0,0.58],["AVL","Ibrahim Mbaye",377,1,0.58],["NEW","Malick Thiaw",1328,1,0.57],["BRE","Mikkel Damsgaard",882,0,0.57],["EVE","Jake O'Brien",584,1,0.57],["NEW","Joelinton",500,1,0.57],["CRY","Adam Wharton",1513,1,0.56],["MUN","Diogo Dalot",1198,0,0.56],["TOT","Rodrigo Bentancur",679,0,0.56],["TOT","Sávio",356,0,0.56],["IPS","Dara O'Shea",1530,1,0.55],["SUN","Jules Ahoka",741,0,0.55],["HUL","Liam Millar",50,1,0.55],["BHA","Olivier Boscagli",1131,0,0.54],["SUN","Kevin Danso",827,1,0.54],["COV","Sidiki Cherif",483,1,0.54],["BOU","David Brooks",177,0,0.53],["IPS","Issa Diop",1485,0,0.52],["COV","Jay DaSilva",1111,1,0.52],["SUN","Chemsdine Talbi",506,0,0.52],["NFO","Nikola Milenković",834,0,0.51],["HUL","Tim Iroegbunam",412,1,0.5],["FUL","Antonee Robinson",1159,0,0.49],["NEW","Dan Burn",869,0,0.49],["CRY","Quinten Timber",601,0,0.48],["BRE","Nathan Collins",242,0,0.48],["AVL","Boubacar Kamara",1378,0,0.47],["CHE","Jordan Henderson",775,2,0.47],["SUN","Thomas Meunier",729,0,0.47],["SUN","Timur Tuterov",227,0,0.47],["BHA","Yankuba Minteh",95,1,0.46],["NEW","Lewis Miley",1207,0,0.45],["NEW","Jacob Ramsey",647,1,0.45],["FUL","Calvin Bassey",1440,0,0.44],["AVL","Matty Cash",992,0,0.43],["FUL","Ryan Sessegnon",410,1,0.43],["CRY","Zavier Gozo",51,0,0.42],["EVE","Jack Grealish",819,0,0.41],["MUN","Shea Lacey",98,0,0.41],["EVE","Carlos Alcaraz",83,0,0.41],["SUN","Chris Rigg",534,0,0.4],["BHA","Promise David",23,0,0.4],["CHE","Maxence Lacroix",731,0,0.39],["SUN","Malick Fofana",195,0,0.39],["COV","Ellis Simms",144,1,0.39],["COV","Loum Tchaouna",224,0,0.38],["TOT","Mikey Moore",90,0,0.38],["BRE","Sepp van den Berg",950,0,0.37],["TOT","Mateus Fernandes",892,0,0.37],["NEW","Bazoumana Touré",141,1,0.36],["MUN","Benjamin Šeško",76,1,0.36],["LIV","Trey Nyoni",638,0,0.35],["FUL","Kenny Tete",693,1,0.34],["EVE","Vitaliy Mykolenko",1418,0,0.33],["CHE","Reece James",292,0,0.33],["HUL","Lewie Coyle",1036,0,0.32],["IPS","Abdoul Ouattara",1176,1,0.31],["HUL","Lucas Gourna-Douath",706,1,0.31],["SUN","Daniel Ballard",458,0,0.3],["LEE","Gabriel Gudmundsson",1045,0,0.29],["HUL","Matt Crooks",847,0,0.29],["EVE","Hayden Hackney",629,0,0.29],["FUL","Kevin",241,0,0.29],["MUN","Lisandro Martínez",793,0,0.28],["TOT","Andy Robertson",1017,0,0.27],["MCI","Ayyoub Bouaddi",663,0,0.27],["AVL","Taylor Harwood-Bellis",653,0,0.27],["SUN","Habib Diarra",242,0,0.27],["BHA","Matt O'Riley",24,0,0.27],["CRY","Chris Richards",1530,0,0.26],["BOU","Adrien Truffert",1515,0,0.26],["MUN","Noussair Mazraoui",439,0,0.26],["LIV","Miloš Kerkez",1385,0,0.25],["EVE","James Tarkowski",1210,1,0.25],["CRY","Ben Chilwell",316,1,0.25],["ARS","William Saliba",270,0,0.25],["MUN","Andrey Santos",593,0,0.24],["BHA","Ferdi Kadıoğlu",1012,0,0.23],["NEW","Sven Botman",671,1,0.23],["CHE","Malo Gusto",570,0,0.23],["LEE","Brenden Aaronson",384,1,0.23],["IPS","Jaden Philogene-Bidace",384,0,0.23],["BHA","Mats Wieffer",361,0,0.23],["MCI","Mateo Kovačić",175,0,0.23],["BRE","Yehor Yarmoliuk",636,1,0.22],["CHE","Josh Acheampong",1127,0,0.21],["ARS","Myles Lewis-Skelly",505,0,0.21],["COV","Gustavo Hamer",475,0,0.21],["HUL","Ilyas Ansah",183,1,0.21],["ARS","Max Dowman",124,0,0.21],["NFO","Callum Hudson Odoi",93,0,0.21],["COV","Aurèle Amenda",498,0,0.2],["BOU","Tyler Adams",1313,0,0.19],["ARS","Ben White",816,0,0.19],["CHE","Wesley Fofana",656,0,0.19],["ARS","Martín Zubimendi",122,0,0.19],["MCI","Abdukodir Khusanov",1093,0,0.18],["CHE","Moisés Caicedo",975,1,0.18],["NEW","Amar Dedić",819,0,0.18],["HUL","Elliot Stroud",706,0,0.18],["MUN","Leny Yoro",640,0,0.18],["AVL","Tyrone Mings",618,0,0.18],["BRE","Mathias Jensen",447,0,0.18],["EVE","Michael Keane",330,0,0.18],["ARS","Piero Hincapié",381,1,0.17],["COV","Matt Grimes",980,0,0.16],["LIV","Ryan Gravenberch",344,0,0.16],["LIV","Joe Gomez",214,0,0.16],["MCI","Rico Lewis",102,0,0.16],["SUN","Romaine Mundle",1,0,0.16],["SUN","Granit Xhaka",814,0,0.15],["COV","Caleb Yirenkyi",729,0,0.15],["TOT","Lucas Bergvall",267,1,0.15],["MUN","Matthijs de Ligt",257,0,0.15],["MCI","Matheus Nunes",798,0,0.14],["HUL","Brooke Norton-Cuffy",550,0,0.14],["LIV","Jeremie Frimpong",394,0,0.14],["BHA","Jaouen Hadjam",123,1,0.14],["CHE","Pep Chavarría",990,0,0.13],["COV","Frank Onyeka",521,0,0.13],["NFO","Ibrahim Sangaré",424,0,0.13],["CHE","Marco Palestra",351,0,0.13],["BRE","El Hadji Malick Diouf",302,0,0.13],["CRY","Evann Guessand",158,0,0.13],["CHE","Geovany Quenda",141,0,0.13],["LEE","Jaka Bijol",265,0,0.12],["NEW","Fabian Schär",236,0,0.12],["MUN","Carlos Baleba",235,0,0.12],["BOU","Ben Gannon-Doak",119,0,0.12],["HUL","Jens Hjertø-Dahl",86,0,0.12],["SUN","Reinildo Mandava",1423,0,0.11],["EVE","Merlin Röhl",1019,0,0.11],["MUN","Ayden Heaven",354,0,0.11],["FUL","Macauley Zepa",83,0,0.11],["IPS","Jacob Greaves",741,0,0.1],["BRE","Jannik Schuster",298,0,0.1],["LEE","Joe Rodon",226,0,0.1],["IPS","Sindre Walle Egeli",19,0,0.1],["TOT","Tosin Adarabioyo",124,0,0.09],["AVL","Alejandro Garnacho",45,0,0.09],["BOU","Daniel Jebbison",38,0,0.09],["MCI","Ryan McAidoo",38,0,0.09],["EVE","Beto",31,0,0.09],["IPS","Anis Mehmeti",10,0,0.09],["BOU","Lewis Cook",461,0,0.08],["BRE","Aaron Hickey",352,0,0.08],["NFO","Luca Netz",293,0,0.08],["CRY","Óscar Mingueza",486,0,0.07],["AVL","George Hemmings",319,0,0.07],["FUL","Tom Cairney",213,0,0.07],["NFO","Ola Aina",445,0,0.06],["EVE","Ainsley Maitland-Niles",377,1,0.06],["HUL","Cody Drameh",65,0,0.06],["FUL","Emile Smith Rowe",48,0,0.06],["CRY","Jaydee Canvot",1094,0,0.05],["BHA","Lewis Dunk",839,1,0.05],["NEW","Nico González",836,0,0.05],["NEW","Sean Steur",384,0,0.05],["FUL","Joachim Andersen",235,0,0.05],["BHA","Ibrahim Osman",61,0,0.05],["IPS","Kasey McAteer",50,0,0.05],["COV","Milan van Ewijk",1412,0,0.04],["IPS","Azor Matusiwa",302,0,0.04],["LIV","Kostas Tsimikas",151,0,0.04],["TOT","Dejan Kulusevski",112,0,0.04],["IPS","Cédric Kipré",47,0,0.04],["NEW","Lukáš Horníček",1530,0,0.03],["AVL","Matteo Ruggeri",159,0,0.03],["IPS","Marcelino Núñez",154,0,0.03],["SUN","Dayann Methalie",116,0,0.03],["NEW","Aladji Bamba",90,0,0.03],["NFO","Arnaud Kalimuendo",72,0,0.03],["TOT","Ben Davies",30,1,0.03],["IPS","Saša Lukić",969,0,0.02],["HUL","Ryan Giles",939,0,0.02],["IPS","Exequiel Palacios",873,0,0.02],["HUL","Lucas Herrington",500,0,0.02],["SUN","Omar Alderete",210,0,0.02],["NEW","Tino Livramento",185,0,0.02],["MCI","Allan",41,0,0.02],["LEE","Jean-Mattéo Bahoya",24,0,0.02],["NEW","Nick Woltemade",19,0,0.02],["CHE","Jorrel Hato",414,0,0.01],["BHA","Michael Svoboda",103,0,0.01]],"creators":[["MUN","Bruno Fernandes",5,4.26,56,7],["LIV","Florian Wirtz",6,4.14,53,11],["BHA","Pascal Groß",4,4.39,48,12],["NFO","Morgan Gibbs-White",4,4.3,47,14],["BHA","Maxim De Cuyper",6,4.52,43,11],["LIV","Dominik Szoboszlai",2,3.04,40,5],["AVL","John McGinn",5,2.32,39,7],["ARS","Martin Ødegaard",2,4.01,35,7],["EVE","Kiernan Dewsbury-Hall",1,2.67,34,9],["CHE","Cole Palmer",4,2.42,33,8],["BOU","Marcus Tavernier",1,3.21,32,8],["COV","Jack Rudoni",3,2.53,32,4],["CHE","Morgan Rogers",3,2.43,31,3],["BHA","Diego Gómez",4,2.6,30,7],["FUL","Alex Iwobi",0,3.19,29,6],["MCI","Jérémy Doku",3,3.12,29,7],["MUN","Bryan Mbeumo",1,2.73,29,7],["CHE","Pedro Neto",5,2.77,28,7],["NEW","Harvey Barnes",3,2.55,28,7],["BRE","Mikkel Damsgaard",0,2.62,25,5],["BOU","Justin Kluivert",3,1.99,25,6],["MCI","Rayan Cherki",2,1.95,25,4],["ARS","Declan Rice",6,3.28,24,7],["MCI","Elliot Anderson",2,2.6,24,7],["ARS","Noni Madueke",0,2.11,24,4],["IPS","Julio Enciso",3,3.07,23,7],["EVE","Jack Grealish",0,1.87,23,4],["BRE","Keane Lewis-Potter",1,1.87,23,3],["TOT","Andy Robertson",4,2.36,22,7],["MCI","Enzo Fernández",1,2.24,22,4],["NFO","James McAtee",0,1.84,22,2],["MUN","Diogo Dalot",1,1.46,22,2],["CRY","Yéremy Pino",3,2.26,21,9],["MCI","Iliman Ndiaye",4,2.19,21,6],["NEW","Jacob Murphy",4,1.76,21,6],["BOU","Evanilson",5,1.4,21,7],["AVL","Emiliano Buendía",2,2.14,20,3],["MUN","Youri Tielemans",1,1.31,20,3],["NFO","Daniel Muñoz",2,1.2,20,3],["SUN","Granit Xhaka",0,null,20,5],["AVL","Johan Manzambi",8,2.89,19,7],["LIV","Cody Gakpo",3,2.12,19,1],["BHA","Olivier Boscagli",2,1.62,19,4],["AVL","Nicolas Jackson",1,1.56,19,3],["FUL","Oscar Bobb",1,1.7,18,1],["TOT","Mohammed Kudus",4,1.67,18,5],["CRY","Adam Wharton",1,1.59,18,4],["NEW","Lewis Hall",2,1.56,18,2],["BRE","Dango Ouattara",3,1.45,18,4],["EVE","Tyrique George",0,1.44,18,4],["HUL","Regan Slater",2,1.21,18,3],["TOT","Sandro Tonali",1,2.07,17,4],["IPS","Abdul Fatawu Issahaku",1,2.06,17,5],["SUN","Enzo Le Fée",1,1.88,17,4],["EVE","James Garner",1,1.83,17,3],["ARS","Christos Tzolis",2,1.7,17,2],["HUL","Mohamed Belloumi",3,1.57,17,2],["BOU","Alex Scott",1,1.38,17,1],["MUN","Marcus Rashford",2,1.3,17,2],["BHA","Ferdi Kadıoğlu",0,1.13,17,1],["CRY","Daichi Kamada",4,1.07,17,5],["LEE","Ethan Ampadu",1,0.94,17,0],["MCI","Phil Foden",2,1.73,16,4],["LEE","Harry Wilson",2,1.48,16,5],["MUN","Matheus Cunha",2,1.46,16,4],["BRE","Jaidon Anthony",4,1.42,16,3],["IPS","Jack Clarke",2,1.13,16,2],["LIV","Bradley Barcola",5,1.79,15,4],["FUL","Shea Charles",1,1.55,15,3],["NFO","Neco Williams",0,1.42,15,2],["BOU","Rayan",0,1.23,15,1],["FUL","Sander Berge",1,1,15,2],["MUN","Kobbie Mainoo",1,0.95,15,0],["TOT","Jan Paul van Hecke",0,0.91,15,1],["LIV","Alexis Mac Allister",0,1.62,14,1],["SUN","Trai Hume",4,1.58,14,7],["LEE","Jayden Bogle",0,1.36,14,4],["TOT","Pedro Porro",1,1.11,14,2],["LEE","Dominic Calvert-Lewin",1,1.09,14,4],["TOT","Mateus Fernandes",0,1.05,14,3],["FUL","Antonee Robinson",1,0.91,14,2],["NFO","Liam Delap",0,0.86,14,1],["COV","Victor Torp",1,0.85,14,3],["LEE","Anton Stach",0,0.68,14,2],["HUL","Oliver McBurnie",3,0.4,14,1],["BOU","Adrien Truffert",1,1.8,13,3],["BRE","Michael Kayode",1,1.39,13,1],["HUL","Sorba Thomas",2,1.21,13,4],["IPS","Leif Davis",1,0.91,13,2],["AVL","Ian Maatsen",0,0.88,13,0],["BHA","Charalampos Kostoulas",2,0.87,13,2],["HUL","Ryan Giles",1,0.81,13,3],["SUN","Noah Sadiki",0,0.76,13,3],["BHA","Yasin Ayari",0,0.75,13,4],["MUN","Mason Mount",0,0.52,13,0],["LIV","Rio Ngumoha",1,2.58,12,4],["MCI","Joško Gvardiol",6,1.98,12,4],["BRE","Igor Thiago",3,1.61,12,3],["MCI","Antoine Semenyo",3,1.55,12,3],["FUL","Josh King",1,1.32,12,3],["NFO","Xaver Schlager",2,1.16,12,1],["LIV","Jeremie Frimpong",0,0.93,12,3],["LIV","Víctor Muñoz",1,0.81,12,2],["TOT","Dominic Solanke",1,0.76,12,1],["NEW","Lewis Miley",0,0.73,12,0],["COV","Milan van Ewijk",0,0.64,12,0],["LIV","Alexander Isak",0,0.62,12,1],["ARS","Ben White",5,1.84,11,5],["NFO","Dan Ndoye",1,1.69,11,5],["LEE","James Justin",1,1.66,11,4],["CRY","Darío Osorio",3,1.57,11,3],["MCI","Erling Haaland",1,1.51,11,4],["BOU","James Hill",2,1.28,11,4],["BRE","Vitaly Janelt",0,1.13,11,0],["ARS","Viktor Gyökeres",1,1.1,11,5],["ARS","Riccardo Calafiori",2,1.09,11,1],["CHE","Jordan Henderson",1,1.06,11,0],["CRY","Tyrick Mitchell",0,1.02,11,2],["EVE","Vitaliy Mykolenko",1,0.98,11,2],["TOT","Sávio",0,0.91,11,3],["LEE","Noah Okafor",0,0.89,11,4],["NEW","Nico González",1,0.79,11,1],["EVE","Thierno Barry",2,0.51,11,1],["IPS","Saša Lukić",1,0.49,11,0],["AVL","Ross Barkley",0,0.26,11,1],["ARS","Bukayo Saka",0,1.16,10,0],["LIV","Miloš Kerkez",0,0.9,10,1],["EVE","Harrison Armstrong",1,0.85,10,2],["ARS","Bruno Guimarães",0,0.85,10,0],["AVL","Ibrahim Mbaye",2,0.76,10,2],["NFO","Murillo",1,0.72,10,0],["CHE","Moisés Caicedo",1,0.63,10,1],["MUN","Joshua Zirkzee",0,0.61,10,1],["IPS","Abdoul Ouattara",2,0.59,10,3],["TOT","Mathys Tel",0,0.52,10,0],["BOU","Adam Smith",0,0.51,10,0],["NEW","Joe Willock",1,0.46,10,2],["TOT","Omar Marmoush",1,0.44,10,1],["IPS","Exequiel Palacios",0,0.41,10,0],["BOU","Amine Adli",0,null,10,3],["SUN","Nordi Mukiele",1,1.08,9,2],["CRY","Anan Khalaili",0,1.02,9,2],["COV","Gustavo Hamer",1,0.99,9,2],["BOU","Ryan Christie",0,0.94,9,2],["NEW","Anthony Elanga",1,0.85,9,3],["COV","Jay DaSilva",1,0.8,9,1],["LEE","Sean Longstaff",1,0.72,9,2],["CHE","Pep Chavarría",1,0.69,9,1],["EVE","Hayden Hackney",1,0.47,9,0],["IPS","Dara O'Shea",0,0.41,9,1],["LIV","Jérémy Jacquet",0,0.39,9,1],["IPS","Emersonn",1,0.25,9,2],["AVL","Alysson",0,null,9,1],["TOT","James Maddison",0,1.16,8,1],["BRE","Mamadou Sangare",1,0.95,8,1],["BRE","Mathias Jensen",1,0.9,8,4],["MCI","Marc Guéhi",1,0.89,8,2],["CHE","Estêvão",0,0.88,8,0],["EVE","Tyler Dibling",0,0.8,8,1],["FUL","Gonzalo García",0,0.76,8,2],["MUN","Luke Shaw",1,0.75,8,1],["BOU","António Silva",0,0.72,8,1],["ARS","Eberechi Eze",0,0.7,8,1],["BRE","Kristoffer Ajer",0,0.62,8,1],["HUL","Lucas Gourna-Douath",1,0.55,8,2],["MUN","Patrick Dorgu",2,0.54,8,2],["AVL","Boubacar Kamara",1,0.41,8,1],["MUN","Leny Yoro",0,0.38,8,0],["NEW","William Osula",2,0.34,8,3],["EVE","Jarrad Branthwaite",0,0.29,8,3],["CHE","Malo Gusto",1,null,8,3],["NEW","Amar Dedić",2,null,8,1],["HUL","Mohamed Ali Cho",0,null,8,1],["ARS","Kai Havertz",1,0.88,7,1],["ARS","Jurriën Timber",0,0.75,7,0],["AVL","Matty Cash",0,0.74,7,2],["COV","Stephen Mfuni",0,0.74,7,2],["TOT","Archie Gray",0,0.73,7,2],["COV","Tatsuhiro Sakamoto",0,0.71,7,1],["BOU","Tyler Adams",0,0.69,7,0],["MUN","Harry Maguire",0,0.66,7,1],["SUN","Reinildo Mandava",0,0.62,7,0],["LEE","Gabriel Gudmundsson",2,0.61,7,3],["NEW","Matías Fernández-Pardo",0,0.53,7,0],["NEW","Jacob Ramsey",1,0.51,7,2],["LIV","Virgil van Dijk",0,0.51,7,0],["COV","Ephron Mason-Clark",0,0.41,7,0],["TOT","Micky van de Ven",0,0.34,7,0],["CHE","Roméo Lavia",1,0.3,7,1],["CHE","João Pedro",3,0.28,7,1],["SUN","Kevin Danso",0,0.23,7,0],["NFO","Jair",0,0.21,7,0],["SUN","Brian Brobbey",0,0.13,7,1],["BRE","Yehor Yarmoliuk",1,1.02,6,1],["BHA","Georginio Rutter",2,1,6,3],["FUL","Timothy Castagne",1,0.93,6,2],["EVE","Ainsley Maitland-Niles",1,0.71,6,2],["MCI","Nico O'Reilly",0,0.69,6,1],["MCI","Matheus Nunes",0,0.66,6,1],["BHA","Chema Andrés",2,0.61,6,1],["CRY","Dwight McNeil",0,0.56,6,3],["LIV","Trey Nyoni",0,0.52,6,0],["SUN","Luke O'Nien",1,0.39,6,1],["FUL","César Palacios",0,0.39,6,0],["EVE","James Tarkowski",1,0.35,6,2],["FUL","Rodrigo Muniz",1,0.29,6,1],["FUL","Tom Cairney",0,0.28,6,0],["IPS","Florentino Luís",0,0.26,6,0],["CRY","Quinten Timber",2,null,6,2],["BHA","Malick Yalcouyé",0,null,6,2],["SUN","Nilson Angulo",1,null,6,1],["BRE","Kevin Schade",0,null,6,1],["EVE","Brennan Johnson",0,null,6,1],["MCI","Rúben Dias",0,1.02,5,0],["COV","Bobby Thomas",0,0.77,5,2],["MUN","Amad Diallo",0,0.53,5,1],["NFO","Ola Aina",0,0.52,5,0],["LEE","Tarik Muharemović",2,0.46,5,2],["CHE","Danny Welbeck",0,0.41,5,1],["AVL","João Gomes",1,0.39,5,1],["BOU","Lewis Cook",1,0.37,5,2],["FUL","Kenny Tete",0,0.36,5,0],["HUL","Elliot Stroud",1,0.32,5,1],["AVL","Taylor Harwood-Bellis",0,0.28,5,0],["MCI","Mateo Kovačić",1,0.26,5,1],["SUN","Chris Rigg",0,0.24,5,0],["CHE","Jorrel Hato",2,0.23,5,2],["COV","Yann Gboho",0,0.23,5,1],["NEW","Joelinton",0,0.22,5,0],["COV","Caleb Yirenkyi",0,0.19,5,0],["LIV","Ryan Gravenberch",1,0.17,5,0],["NFO","Igor Jesus",0,0.14,5,0],["MUN","Noussair Mazraoui",1,0.13,5,0],["CRY","Chris Richards",0,0.12,5,0],["COV","Taiwo Awoniyi",0,0.05,5,0],["NFO","Ryan Yates",0,0.04,5,1],["COV","Brandon Thomas-Asante",3,null,5,2],["NEW","Malick Thiaw",1,null,5,1],["EVE","Merlin Röhl",1,null,5,1],["NEW","Yoane Wissa",1,null,5,1],["HUL","Matt Crooks",0,null,5,0],["NEW","Sean Steur",0,null,5,0],["LEE","Nico Elvedi",1,0.93,4,4],["TOT","Destiny Udogie",0,0.83,4,0],["SUN","Thomas Meunier",1,0.69,4,1],["ARS","Myles Lewis-Skelly",0,0.65,4,0],["CRY","Eddie Nketiah",1,0.59,4,3],["BHA","Jack Hinshelwood",0,0.49,4,1],["FUL","Kevin",0,0.47,4,0],["NFO","Nikola Milenković",1,0.46,4,2],["COV","Matt Grimes",0,0.44,4,0],["MCI","Ayyoub Bouaddi",1,0.42,4,1],["LIV","Ronald Araújo",0,0.42,4,0],["ARS","Piero Hincapié",0,0.38,4,2],["ARS","Gabriel",1,0.37,4,0],["LEE","Lukas Nmecha",2,0.35,4,2],["MUN","Andrey Santos",0,0.35,4,0],["LEE","Ao Tanaka",1,0.34,4,1],["BRE","Callum Wilson",0,0.28,4,1],["AVL","Victor Lindelöf",0,0.25,4,0],["CRY","Jaydee Canvot",0,0.24,4,0],["NEW","Dan Burn",0,0.23,4,2],["HUL","John Egan",0,0.23,4,0],["NFO","Luca Netz",0,0.21,4,0],["TOT","Marcos Senesi",0,0.18,4,0],["AVL","Aaron Wan-Bissaka",0,0.14,4,0],["CHE","Josh Acheampong",1,0.1,4,1],["IPS","Zian Flemming",0,0.05,4,0],["CRY","Jørgen Strand Larsen",1,null,4,1],["MUN","Lisandro Martínez",0,0.83,3,0],["TOT","Luca Williams-Barnett",1,0.63,3,1],["FUL","Ryan Sessegnon",0,0.54,3,1],["SUN","Chemsdine Talbi",0,0.48,3,1],["BHA","Luka Vušković",0,0.48,3,0],["SUN","Jules Ahoka",0,0.4,3,0],["CHE","Valentín Barco",1,0.34,3,0],["NFO","Ibrahim Sangaré",1,0.3,3,1],["BOU","Ben Gannon-Doak",0,0.3,3,0],["BOU","David Brooks",0,0.26,3,0],["CRY","Axel Disasi",1,0.25,3,1],["TOT","Rodrigo Bentancur",0,0.25,3,0],["BRE","El Hadji Malick Diouf",0,0.24,3,0],["BHA","Mats Wieffer",0,0.23,3,0],["BHA","Lewis Dunk",0,0.2,3,0],["COV","Loum Tchaouna",0,0.18,3,0],["AVL","George Hemmings",0,0.16,3,1],["IPS","Jaden Philogene-Bidace",0,0.11,3,0],["FUL","Joachim Andersen",0,0.1,3,0],["HUL","Semi Ajayi",0,0.04,3,1],["CHE","Emiliano Martínez",0,0.04,3,1],["LEE","Brenden Aaronson",0,0.04,3,0],["IPS","Azor Matusiwa",1,0.03,3,0],["TOT","Antonín Kinský",0,0.03,3,0],["HUL","Lewie Coyle",0,null,3,0],["ARS","Mikel Merino",1,0.88,2,2],["BHA","Costinha",0,0.67,2,0],["BRE","Fabio Carvalho",1,0.58,2,1],["COV","Aurèle Amenda",0,0.44,2,0],["BOU","Eli Junior Kroupi",1,0.41,2,1],["LEE","Melvin Bard",0,0.39,2,1],["MCI","Abdukodir Khusanov",0,0.37,2,1],["CHE","Levi Colwill",0,0.35,2,0],["COV","Ethan Pinnock",0,0.32,2,1],["TOT","Conor Gallagher",0,0.32,2,0],["TOT","Lucas Bergvall",0,0.3,2,0],["NEW","Bazoumana Touré",0,0.28,2,1],["FUL","David Affengruber",0,0.25,2,0],["CHE","Reece James",0,0.25,2,0],["SUN","Wilson Isidor",0,0.22,2,0],["IPS","Issa Diop",0,0.18,2,0],["SUN","Daniel Ballard",0,0.16,2,0],["MUN","Shea Lacey",0,0.15,2,0],["BHA","Pascal Struijk",0,0.14,2,0],["ARS","Max Dowman",0,0.13,2,1],["CRY","Óscar Mingueza",0,0.13,2,0],["CHE","Wesley Fofana",0,0.12,2,0],["CRY","Ben Chilwell",0,0.11,2,1],["MUN","Matthijs de Ligt",0,0.11,2,0],["IPS","Jacob Greaves",0,0.09,2,0],["IPS","Marcelino Núñez",0,0.09,2,0],["NFO","Callum Hudson Odoi",0,0.09,2,0],["IPS","Daizen Maeda",0,0.08,2,0],["ARS","Ezri Konsa",0,0.07,2,1],["HUL","Brooke Norton-Cuffy",0,0.06,2,0],["MUN","Carlos Baleba",0,0.05,2,1],["IPS","Christian Walton",0,0.05,2,0],["HUL","Lucas Herrington",0,0.05,2,0],["BRE","Nathan Collins",0,0.05,2,0],["FUL","Jorge Cuenca",0,0.04,2,1],["CRY","Jean-Philippe Mateta",0,0.04,2,0],["NEW","Fabian Schär",0,0.04,2,0],["CRY","Will Hughes",0,0.04,2,0],["MCI","Allan",0,0.04,2,0],["COV","Carl Rushworth",1,0.03,2,1],["AVL","Matteo Ruggeri",0,0.02,2,0],["FUL","Emile Smith Rowe",0,0.02,2,0],["COV","Ellis Simms",0,0.01,2,0],["HUL","Hidemasa Morita",0,0.01,2,0],["HUL","Konstantinos Tzolakis",0,0,2,1],["CRY","Jefferson Lerma",1,null,2,1],["CHE","Emmanuel Emegha",0,null,2,0],["TOT","Dejan Kulusevski",0,null,2,0],["AVL","Brian Madjo",0,null,2,0],["LEE","Daniel James",1,0.71,1,1],["AVL","Pau Torres",1,0.55,1,1],["BRE","Jannik Schuster",1,0.52,1,1],["CRY","Evann Guessand",0,0.27,1,0],["AVL","Leon Goretzka",0,0.23,1,1],["COV","Frank Onyeka",0,0.22,1,0],["CHE","Maxence Lacroix",1,0.21,1,1],["BRE","Sepp van den Berg",0,0.2,1,0],["FUL","Macauley Zepa",0,0.18,1,0],["LIV","Kostas Tsimikas",0,0.17,1,0],["SUN","Habib Diarra",1,0.16,1,1],["CHE","Marco Palestra",0,0.16,1,1],["HUL","Tim Iroegbunam",0,0.15,1,0],["BHA","Ibrahim Osman",0,0.12,1,0],["EVE","Jake O'Brien",0,0.09,1,0],["BHA","Yankuba Minteh",0,0.07,1,0],["NFO","Matz Sels",0,0.06,1,1],["SUN","Robin Roefs",0,0.06,1,0],["LEE","Joe Rodon",0,0.06,1,0],["LIV","Joe Gomez",0,0.06,1,0],["EVE","Carlos Alcaraz",0,0.06,1,0],["MCI","Ryan McAidoo",0,0.06,1,0],["BHA","Jaouen Hadjam",0,0.05,1,0],["AVL","Alejandro Garnacho",0,0.05,1,0],["LIV","Lewis Koumas",0,0.04,1,0],["SUN","Timur Tuterov",1,0.03,1,0],["MUN","Senne Lammens",0,0.03,1,0],["AVL","Tyrone Mings",0,0.03,1,0],["CRY","Takehiro Tomiyasu",0,0.03,1,0],["CHE","Geovany Quenda",0,0.03,1,0],["SUN","Jocelin Ta Bi",0,0.03,1,0],["LEE","Jean-Mattéo Bahoya",0,0.03,1,0],["NFO","Chris Wood",0,0.02,1,0],["BRE","Gustavo Nunes",0,0.02,1,0],["NEW","Nick Woltemade",1,0.01,1,1],["LIV","Alisson",0,0.01,1,0],["HUL","Nobel Mendy",0,0.01,1,0],["CRY","Honest Ahanor",0,0.01,1,0],["HUL","Jens Hjertø-Dahl",0,0.01,1,0],["MUN","Benjamin Šeško",0,0.01,1,0],["HUL","Robinio Vaz",0,0.01,1,0],["BHA","Matt O'Riley",0,0.01,1,0],["NEW","Lukáš Horníček",0,0,1,0],["IPS","Cédric Kipré",0,0,1,0],["COV","Sidiki Cherif",0,null,1,0],["HUL","Joe Gelhardt",0,null,1,0]]};
+
+</script><script>
+const reports={
+ "ARS": {
+  "headline": "A thinner margin for error on both flanks",
+  "attack": "At Palace, Dowman cut inside to shoot and Ødegaard found Havertz running behind. Arsenal finished with 1.49 xG from only nine shots. Chance quality was respectable but volume was modest. With Saka limited to 598 league minutes, the key question is how often Arsenal can shift a defence to their right and leave Tzolis isolated on the left.",
+  "defence": "Seven league matches without a clean sheet deserve attention, but Palace produced just 0.44 xG. Saliba recovered behind the advanced Calafiori to stop Khalaili, then lost Disasi at a free kick. Those are different problems. Watch who covers the left channel when Rice pushes on, and track dead-ball chances separately before concluding the high line has failed.",
+  "test": "Against a compact opponent, count shots after switches to the left and counters down that same channel. If Arsenal create from both wings while keeping cover behind Calafiori, the case for blaming the left winger alone weakens.",
+  "players": [
+   [
+    "Martin Ødegaard",
+    "Driver",
+    "Two assists undersell 35 chances created, including seven big chances, worth 4.01 xA. His pass for the Palace opener shows the value of timing a run behind the defence as he turns."
+   ],
+   [
+    "Kai Havertz",
+    "Above xG",
+    "Seven goals from 5.27 xG. He scored at Palace and Henderson denied him one-on-one two minutes later. The repeat run is a stronger signal than focusing on the missed second goal."
+   ],
+   [
+    "Christos Tzolis",
+    "Watch",
+    "One goal in 13 appearances looks light. His 17 chances created, two assists and 1.70 xA suggest some value as a provider. Look for far-post runs when the opposite winger draws a second defender."
+   ],
+   [
+    "Viktor Gyökeres",
+    "Below xG",
+    "No goals from 1.94 xG, but 353 minutes amount to fewer than four full matches. At 0.49 xG per 90 he is getting opportunities. The harder question is how the team creates when he leads the line."
+   ]
+  ],
+  "sources": [
+   [
+    "Opta · Palace match analysis",
+    "https://theanalyst.com/articles/crystal-palace-vs-arsenal-stats-premier-league-12-2026"
+   ],
+   [
+    "Opta · Arsenal’s seven-game run",
+    "https://theanalyst.com/articles/arsenal-form-premier-league-title-race-man-city-brighton-liverpool"
+   ],
+   [
+    "The Guardian · Midfield and defensive cover",
+    "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta"
+   ],
+   [
+    "Timeline · Player goals and xG",
+    "https://www.timelinesoccer.com/epl/2026-27/players/expected-goals/"
+   ],
+   [
+    "Timeline · Chances and xA",
+    "https://www.timelinesoccer.com/epl/2026-27/players/creativity/"
+   ]
+  ]
+ },
+ "MCI": {
+  "headline": "Haaland stretches the line, but watch the pivot",
+  "attack": "Maresca’s 4-2-3-1 against Chelsea put Fernández behind Haaland and let Bouaddi drop between the centre-backs. That can draw a press, but City can also skip midfield. At Newcastle, Gvardiol released Haaland directly for the opener. If the back line retreats early, Doku has room to cut inside from the left, the route to the winner.",
+  "defence": "The team sheet can be misleading. When Bouaddi joins Fernández high up, Anderson can be left alone to stop counters. Keeping two midfielders behind the ball gives the first defender cover. Separate those structural risks from individual errors. At Newcastle, a misplaced throw gifted Murphy the equaliser, while a later save from Fernández-Pardo protected City’s lead.",
+  "test": "Against two fast outlets, freeze the picture when City lose the ball. If both holders are goal-side and the opponent is forced backwards, downgrade the counterattack concern. If Anderson faces two runners repeatedly, possession offers little protection.",
+  "players": [
+   [
+    "Erling Haaland",
+    "Above xG",
+    "Sixteen goals from 12.59 xG. Even removing the finishing surplus leaves 0.75 xG per 90 over 1,520 minutes. A high line that gives him a running start is an especially attractive matchup for City."
+   ],
+   [
+    "Jérémy Doku",
+    "Driver",
+    "Three assists from 3.12 xA and seven big chances created in 13 appearances. His winner at Newcastle was eye-catching, but the better weekly indicator is how often he gets a full-back isolated and can deliver."
+   ],
+   [
+    "Iliman Ndiaye",
+    "Below xG",
+    "One goal from 3.70 xG, alongside four assists from 2.19 xA. His scoring and supplying have moved in opposite directions. Track whether he arrives in the box when play develops on the other flank."
+   ],
+   [
+    "Gianluigi Donnarumma",
+    "Watch",
+    "Four errors leading directly to league goals, the most in the division through this round. Check the starter and distribution choices before assuming the same risk carries forward. A poor throw and a missed save need different fixes."
+   ]
+  ],
+  "sources": [
+   [
+    "Man City Core · Midfield structure",
+    "https://www.mancitycore.com/enzo-maresca-tactics-man-city-explained/"
+   ],
+   [
+    "Newcastle · Both City goals",
+    "https://www.newcastleunited.com/en/news/man-city-h-report-26-27"
+   ],
+   [
+    "Opta · Goalkeeper errors and late chances",
+    "https://theanalyst.com/articles/newcastle-vs-manchester-city-stats-premier-league-boxing-day-2026"
+   ],
+   [
+    "Timeline · Player goals and xG",
+    "https://www.timelinesoccer.com/epl/2026-27/players/expected-goals/"
+   ],
+   [
+    "Timeline · Chances and xA",
+    "https://www.timelinesoccer.com/epl/2026-27/players/creativity/"
+   ]
+  ]
+ },
+ "BHA": {
+  "headline": "Rotating wide players stretch defences, even without traditional wingers",
+  "attack": "Brighton can stretch a team without two conventional touchline wingers. When a wide player comes inside, a full-back can run beyond. Recycling through the keeper encourages opponents to step out before a change of direction. At Fulham, De Cuyper supplied Hinshelwood and centre-back Boscagli broke forward to cross for Kostoulas. Brighton won the count of shots inside the box 17–2.",
+  "defence": "Hürzeler’s compact midfield block can turn into man-to-man pressure on a backward pass. Midfielders jump, the wide players close down full-backs and centre-backs follow dropping forwards. Fulham went the entire first half without a shot. The potential escape route is a quick layoff and a run behind the stepping defender, before the rest of Brighton can squeeze up.",
+  "test": "Against a deep block that refuses to follow the rotations, track box shots before the first goal. Brighton went scoreless against Newcastle, Bournemouth and Forest in succession. If the press creates few chances, who beats a defender from a standing start?",
+  "players": [
+   [
+    "Pascal Groß",
+    "Above xG",
+    "Six goals from 4.70 xG complement 48 chances created and 12 big chances supplied. Even if the goals slow, his ability to pick the final pass makes him central to how Brighton turn possession into shots."
+   ],
+   [
+    "Maxim De Cuyper",
+    "Below xG",
+    "Two goals from 3.89 xG hide 43 chances created and six assists from 4.52 xA. His pass for Hinshelwood at Fulham illustrated why judging the left side by its own scoring misses so much."
+   ],
+   [
+    "Jack Hinshelwood",
+    "Watch",
+    "Five goals from 4.57 xG in just 509 minutes. His brace at Fulham came from 0.65 xG, yet the bigger season question is whether he can sustain 0.81 xG per 90 as his minutes increase."
+   ],
+   [
+    "Charalampos Kostoulas",
+    "Driver",
+    "Five goals from 4.27 xG in 1,075 minutes. He can lead the press with Ayari and provide a target when others break forward. Watch whether his first pressure forces predictable passes towards the touchline."
+   ]
+  ],
+  "sources": [
+   [
+    "Squawka · Hürzeler’s rotations and press",
+    "https://www.squawka.com/en/features/tactical-analysis-fabian-hurzeler-brighton-ucl-contenders/"
+   ],
+   [
+    "Sofascore · Fulham shot map and game state",
+    "https://www.sofascore.com/news/hinshelwood-scores-twice-as-brighton-beat-fulham-4-0"
+   ],
+   [
+    "Opta · December scoring drought",
+    "https://theanalyst.com/articles/arsenal-form-premier-league-title-race-man-city-brighton-liverpool"
+   ],
+   [
+    "Timeline · Player goals and xG",
+    "https://www.timelinesoccer.com/epl/2026-27/players/expected-goals/"
+   ],
+   [
+    "Timeline · Chances and xA",
+    "https://www.timelinesoccer.com/epl/2026-27/players/creativity/"
+   ]
+  ]
+ },
+ "LIV": {
+  "headline": "Isak is missing chances, but so is his support",
+  "attack": "Iraola’s 4-2-3-1 puts Isak between the centre-backs. Liverpool can play early to a winger for a one-on-one, or go long and let Wirtz gather the second ball. Against deeper blocks, Gakpo comes inside to free an advancing full-back. At Hull, 1.93 xG before half-time fell to 0.70 after it. The supply faded as well as the finishing.",
+  "defence": "Wirtz steps up alongside the striker to steer play wide. A centre-back can then follow a dropping forward into midfield. That closes the central route at the cost of space behind. Van Dijk missed a third straight league match at Hull, and Gomez was temporarily off when Egan escaped Jacquet. Hull’s xG jumped from 0.23 to 1.09 after the break.",
+  "test": "Against a team willing to go long, track who wins the second ball after half-time. If the press still works and Isak keeps getting central shots, the finishing diagnosis holds. If both deteriorate, inspect midfield distances and substitutions.",
+  "players": [
+   [
+    "Florian Wirtz",
+    "Driver",
+    "His 53 chances created include 11 big chances. Six assists exceed his 4.14 xA, but the volume gives him a strong foundation. Watch whether he can still get close to Isak after dropping deep to build."
+   ],
+   [
+    "Alexander Isak",
+    "Below xG",
+    "Seven goals from 8.89 xG in Timeline’s model. This Is Anfield puts him at 9.8 xG with 12 big chances missed. Both point to waste, yet neither explains the entire team deficit. Check shot locations before blaming his movement."
+   ],
+   [
+    "Bradley Barcola",
+    "Below xG",
+    "One goal from 2.88 xG in 905 minutes. His shortfall is almost as large as Isak’s in the same model, on much lower volume. Track his far-post arrivals when Liverpool attack from the opposite side."
+   ],
+   [
+    "Cody Gakpo",
+    "Above xG",
+    "Three goals from 2.07 xG and three assists from 2.12 xA. Modest surpluses over 782 minutes. His inward runs can open the flank, so include the overlapping full-back’s deliveries when assessing his impact."
+   ]
+  ],
+  "sources": [
+   [
+    "Coaches’ Voice · Iraola’s evolving press",
+    "https://learning.coachesvoice.com/cv/andoni-iraola-liverpool-tactics-style-of-play/"
+   ],
+   [
+    "Opta · Hull first and second halves",
+    "https://theanalyst.com/articles/hull-city-vs-liverpool-stats-premier-league-boxing-day-2026"
+   ],
+   [
+    "This Is Anfield · Isak and big chances",
+    "https://www.thisisanfield.com/2026/12/liverpool-have-1-more-goal-than-hull-but-stats-blame-players-not-iraola/"
+   ],
+   [
+    "Timeline · Player goals and xG",
+    "https://www.timelinesoccer.com/epl/2026-27/players/expected-goals/"
+   ],
+   [
+    "Timeline · Chances and xA",
+    "https://www.timelinesoccer.com/epl/2026-27/players/creativity/"
+   ]
+  ]
+ },
+ "AVL": {
+  "headline": "Villa’s finishing outpaces even a productive left flank",
+  "attack": "Emery’s side can form a back three with a midfield box. Maatsen holds width as Manzambi moves inside, leaving Alysson isolated on the opposite wing. There is also a faster route. Against Leeds, Kamara switched left after a blocked cross and Manzambi released Jackson in behind. Four of Manzambi’s eight league assists have gone to Jackson.",
+  "defence": "Two central midfielders stay close enough to contest loose balls and launch counters. Three straight clean sheets make the improvement worth tracking. Villa held Leeds to nine shots and 0.74 xG, but an own goal made it 2–0 after 28 minutes. Protecting that lead gave Villa a different task from defending open space when Maatsen advances at 0–0.",
+  "test": "Face Villa with a disciplined right-back and a holding midfielder who screens the inside pass to Jackson. If Villa still create central chances via switches to the right, their attack has an answer when the primary connection is closed.",
+  "players": [
+   [
+    "Johan Manzambi",
+    "Driver",
+    "Eight assists from 2.89 xA, despite just 19 chances created. Seven were big chances, so the quality matters. His relationship with Jackson is repeatable, but converting that many of his passes into goals is a demanding pace."
+   ],
+   [
+    "Nicolas Jackson",
+    "Above xG",
+    "Ten goals from 6.84 xG in 1,272 minutes. Running behind remains a useful route at 0.48 xG per 90. Monitor how often he gets a second chance when the first one stays out."
+   ],
+   [
+    "Alysson",
+    "Above xG",
+    "Eight goals from 2.11 xG and just 19 shots in 675 minutes. That is a 42% conversion rate. The isolation on the right is worth seeking, but projecting that scoring rate forward would be aggressive."
+   ],
+   [
+    "John McGinn",
+    "Below xG",
+    "Two goals from 3.58 xG, alongside 39 chances created and five assists from 2.32 xA. His ability to carry and create from different positions matters especially when opponents block the direct pass into Jackson."
+   ]
+  ],
+  "sources": [
+   [
+    "Premier League · Emery’s midfield box",
+    "https://www.premierleague.com/en/news/4750680/cottage-tactico-new-faces-same-villa"
+   ],
+   [
+    "Aston Villa · Unbeaten run and clean sheets",
+    "https://www.avfc.co.uk/news/2026/december/26/report-villa-v-leeds"
+   ],
+   [
+    "Opta · Leeds analysis and assist combinations",
+    "https://theanalyst.com/articles/aston-villa-vs-leeds-stats-premier-league-boxing-day-2026"
+   ],
+   [
+    "Timeline · Player goals and xG",
+    "https://www.timelinesoccer.com/epl/2026-27/players/expected-goals/"
+   ],
+   [
+    "Timeline · Chances and xA",
+    "https://www.timelinesoccer.com/epl/2026-27/players/creativity/"
+   ],
+   [
+    "StatCaddie · Alysson shot volume",
+    "https://statcaddie.co.uk/players/alysson"
+   ]
+  ]
+ },
+ "HUL": {
+  "headline": "Hard to beat at home, easy to outshoot",
+  "attack": "Watch where the first long ball lands. McBurnie can drift onto a smaller full-back, with runners closing around the second ball. A clearance into touch still earns Hull a chance to load the box. Belloumi can then cut inside as the wing-back stretches the pitch. That route gives Hull a threat on 31.1% possession, but 26 big chances is the lowest total in the league.",
+  "defence": "Jakirović’s 5-4-1 pulls the wingers back alongside the central pair. The numbers inside help against crosses, yet opponents have put 95 shots on target. Hull have conceded 10.2 fewer goals than expected. That gap mixes saves, opposing finishing and model error. Against Liverpool, Opta had Hull down 0.23–1.93 on first-half xG, then ahead 1.09–0.70 after the break. They can change a game.",
+  "test": "Against a side that wins the first header, watch who collects the second ball. If Hull cannot sustain attacks, the unbeaten home record becomes less persuasive. Six of those nine home matches were draws. Separate resilience from the ability to force a win.",
+  "players": [
+   [
+    "Oli McBurnie",
+    "Above xG",
+    "Seven goals from 4.94 xG and three assists in 14 games. His first contact gives Hull a route out even when he never shoots. If he misses out, track retained clearances and territory as well as chances."
+   ],
+   [
+    "Mohamed Belloumi",
+    "Driver",
+    "Four goals from 3.26 xG and 17 chances created. With three assists too, he gives Hull both the inside run and the final ball. A full-back drawn to McBurnie can leave him facing a recovering midfielder."
+   ],
+   [
+    "Konstantinos Tzolakis",
+    "Watch",
+    "His 74 saves in 17 matches show the workload behind six clean sheets. To isolate his contribution, check the placement of shots faced and post-shot xG. The team’s entire defensive gap cannot be credited to him."
+   ],
+   [
+    "Tarik Muharemović",
+    "Below xG",
+    "No goals from 1.14 xG across 1,530 minutes. His attacking sample is tiny. On restarts watch whether he gets the first header or draws a marker away from Ajayi and Egan."
+   ]
+  ],
+  "sources": [
+   [
+    "Premier League · Wide targets and the 5-4-1",
+    "https://www.premierleague.com/en/news/4737557/cottage-tactico-jakirovics-tactical-impact"
+   ],
+   [
+    "Opta · Hull’s second-half response",
+    "https://theanalyst.com/articles/hull-city-vs-liverpool-stats-premier-league-boxing-day-2026"
+   ]
+  ]
+ },
+ "LEE": {
+  "headline": "The back five protects a dangerous right side",
+  "attack": "Trafford can split the centre-backs and play over a man press. Given time, Tanaka drops into the first line to let Justin and Bogle advance on the right. Gudmundsson can arrive later on the far side. That extra runner matters. Leeds have made 50 big chances despite ranking only 13th for total shots. Calvert-Lewin is the obvious target, but watch the space his marker vacates.",
+  "defence": "Farke’s front line can force a long pass from goal kicks. A 5-2-3 then becomes a deeper five with extra midfield cover, as the wing-backs close the crossing lanes. Just 30 big chances conceded supports that compactness. The danger comes when a midfielder jumps forward and the outside centre-back follows. A quick third-man run can take both out.",
+  "test": "A direct side may bypass the first press entirely. Check whether the outside centre-back can contest the header while Bogle recovers. Leeds’ last five include City, Liverpool and Villa. Be careful extrapolating that run to weaker opponents.",
+  "players": [
+   [
+    "Dominic Calvert-Lewin",
+    "Driver",
+    "Ten goals from 9.88 xG is almost exactly in line with the supply. His volume is the attraction. If opponents force low-percentage crosses from deep, check how many times he still reaches the six-yard area."
+   ],
+   [
+    "Jayden Bogle",
+    "Below xG",
+    "One goal from 2.87 xG, plus four big chances created without an assist. The high starting position offers two ways to contribute. Watch his far-post arrivals when Leeds build down the opposite side."
+   ],
+   [
+    "Noah Okafor",
+    "Above xG",
+    "Four goals from 1.53 xG across 772 minutes. He offers a second target when defenders overcommit centrally. The goal pace is vulnerable if his shot volume stays this low."
+   ],
+   [
+    "James Trafford",
+    "Watch",
+    "56 saves in 17 games help explain why a strong underlying defence looks even stronger on the scoreboard. His distribution also determines whether Leeds can escape a high press without losing the next duel."
+   ]
+  ],
+  "sources": [
+   [
+    "Squawka · Farke’s build-up and defensive block",
+    "https://www.squawka.com/en/features/tactical-analysis-daniel-farke-leeds-united-european-contenders/"
+   ],
+   [
+    "Reuters · Villa and the back-pass error",
+    "https://www.reuters.com/sports/soccer/brighton-go-second-with-thrashing-fulham-2026-12-26/"
+   ]
+  ]
+ },
+ "BRE": {
+  "headline": "The box holds up better than the shot count",
+  "attack": "Andrews wants a quick pass through the first line after a regain. Thiago can turn provider, Damsgaard takes the next pass and Lewis-Potter can recycle a blocked delivery. That sequence produced a Janelt effort at Ipswich. When opponents close the middle, dead balls offer a second route. Check whether Brentford can reach the byline before settling for early crosses.",
+  "defence": "Brentford have allowed 271 shots but only 35 big chances. There is evidence of a side protecting the most valuable space, although 85 shots on target still test the keeper. At Ipswich, Clarke beat his man and cut back for a sequence ending with an unmarked Fatawu. A goalless draw disguised how readily that first wide duel opened the box.",
+  "test": "For a repeat of the Ipswich matchup, look for chances created against a settled block. Brentford drew eight of 17. Against another side willing to sit off, check how often Thiago receives facing goal before treating territorial pressure as dominance.",
+  "players": [
+   [
+    "Igor Thiago",
+    "Below xG",
+    "Three goals from 6.04 xG in 1,177 minutes. He is still finding chances, but a counter that requires him to release Damsgaard early can leave him outside the area for the next ball."
+   ],
+   [
+    "Keane Lewis-Potter",
+    "Above xG",
+    "Five goals from 2.76 xG. His 23 chances created add a more durable reason to follow him. Watch whether he can get beyond the first defender or has to cross from a standing start."
+   ],
+   [
+    "Mikkel Damsgaard",
+    "Driver",
+    "No assists despite 25 chances created and 2.62 xA. Separate the last pass from the finish. A run of better conversion could change his headline numbers without a change in his role."
+   ],
+   [
+    "Caoimhín Kelleher",
+    "Watch",
+    "56 saves in 16 appearances before suspension at Ipswich. Ellery Balcombe helped preserve that clean sheet on debut. Check who starts and the quality of shots faced before assuming the same defensive return."
+   ]
+  ],
+  "sources": [
+   [
+    "Brentford · Ipswich match report",
+    "https://www.brentfordfc.com/en/news/match-reports-ipswich-town-0-brentford-0-premier-league-26-12-2026"
+   ],
+   [
+    "Fulham · Brentford’s transitions and restarts",
+    "https://www.fulhamfc.com/news/2026/december/10/cottage-tactico-brentfords-set-piece-prowess/"
+   ]
+  ]
+ },
+ "CHE": {
+  "headline": "Pedro sharpens the attack. The cover still matters.",
+  "attack": "At Coventry, Gusto held the width on the right while Chavarría stepped inside on the left. That gave Palmer and Rogers room between the lines and Caicedo a forward pass. Pedro’s movement then turned access into close finishes. Chelsea rank third for shots on target but only 12th for big chances. The identity of the player making the final run matters here.",
+  "defence": "Conceding 206 shots ranks seventh best. Allowing 53 big chances ranks 16th. That split points to the quality of openings when the first challenge fails. Watch the relationship between Caicedo and the tucked-in full-back. If both step towards the ball while Gusto is high, opponents have a pass into the space beside the centre-back. Coventry still found two big chances with 28% possession.",
+  "test": "Against fast wide forwards, count the times the nearest midfielder delays the break long enough for the full-back to recover. Pedro can improve the attack without solving that problem. A convincing win and a comfortable two-goal cushion are different propositions.",
+  "players": [
+   [
+    "João Pedro",
+    "Above xG",
+    "Eight goals from 4.15 xG in 615 minutes, including three at Coventry. The rate is exceptional even with good service. Track starts and central touches as he returns, since a single hat-trick accounts for three of eight."
+   ],
+   [
+    "Cole Palmer",
+    "Driver",
+    "33 chances created, eight big chances supplied and four assists from 2.42 xA. Check whether he can receive on the turn behind midfield. Gusto staying wide can stop a full-back following him inside."
+   ],
+   [
+    "Morgan Rogers",
+    "Above xG",
+    "Six goals from 3.99 xG plus 31 chances created. His ability to receive in a different pocket from Palmer makes it harder for one holding midfielder to screen both routes."
+   ],
+   [
+    "Danny Welbeck",
+    "Below xG",
+    "No goals from 1.00 xG across 467 minutes. The small deficit is less concerning than the limited supply. Compare box touches by role before treating him as a direct substitute for Pedro."
+   ]
+  ],
+  "sources": [
+   [
+    "Sports Illustrated · Alonso’s full-backs and midfield",
+    "https://www.si.com/soccer/chelsea-player-ratings-vs-coventry-12-27-26"
+   ],
+   [
+    "Chelsea · Coventry team selection",
+    "https://www.chelseafc.com/en/news/article/confirmed-chelsea-line-up-vs-coventry-city-271226"
+   ],
+   [
+    "PL Stats · Coventry’s left side",
+    "https://plstats.uk/teams/coventry/stats/"
+   ]
+  ]
+ },
+ "NEW": {
+  "headline": "Barnes gives a streaky attack its edge",
+  "attack": "Five of Newcastle’s seven wins came away. That fits a side dangerous when opponents leave room to run. Hall can advance outside Barnes, freeing him to attack the gap between right-back and centre-back. Against Manchester City, Fernández-Pardo led the line and attacked through balls and crosses. Several high recoveries fizzled when the next pass took too long. Their 26 goals came from only 21.0 xG.",
+  "defence": "Jaissle’s early 4-4-2 press used the pass to a full-back as a cue for the winger to jump. Against City, the starting shape was a 4-1-4-1 with Miley at right-back. A winger breaking the first challenge can force the nearest centre-back wide and leave the high line racing towards its own goal. Both sides took 12 shots, yet City won the xG battle 2.16 to 0.97.",
+  "test": "Against a deep, narrow block, count Barnes’s penalty-area receptions before the defence is set. If Hall stays inside and Barnes receives on the touchline against two defenders, the attractive left-wing matchup may never materialise.",
+  "players": [
+   [
+    "Harvey Barnes",
+    "Above xG",
+    "Eight goals from 5.3 xG make finishing a big part of the surge. Three assists from 2.7 expected assists (xA) show a second route to value when opponents block his inside shot."
+   ],
+   [
+    "Lewis Hall",
+    "Driver",
+    "Two assists from 1.6 xA. Track where he receives relative to Barnes. A run outside can drag the full-back away even when Hall never plays the final pass."
+   ],
+   [
+    "Matias Fernández-Pardo",
+    "Watch",
+    "Three goals from 2.1 xG. His runs as the central striker against City gave the midfield a direct option. Check whether he keeps that role and continues to receive inside the box."
+   ],
+   [
+    "Yoane Wissa",
+    "Below xG",
+    "One goal from 3.5 xG marks him out as the counterexample to Barnes. A return to the starting XI could change the front line’s pressing and movement. Check minutes before projecting extra goals."
+   ]
+  ],
+  "sources": [
+   [
+    "FotMob · Player goals and xG",
+    "https://www.fotmob.com/en-GB/leagues/47/stats/season/36781/players/expected_goals/team/10261/newcastle-united"
+   ],
+   [
+    "FotMob · Assists and xA",
+    "https://www.fotmob.com/leagues/47/stats/season/36781/players/expected_assists/team/10261/newcastle-united"
+   ],
+   [
+    "Coaches’ Voice · Jaissle’s press and full-backs",
+    "https://learning.coachesvoice.com/cv/matthias-jaissle-newcastle-tactics-style-of-play/"
+   ],
+   [
+    "Tactical Football Analysis · City transitions",
+    "https://tacticalfootballanalysis.com/newcastle-united-manchester-city-premier-league-2026-2027-tactical-analysis/"
+   ],
+   [
+    "Opta · Newcastle’s away record",
+    "https://theanalyst.com/articles/newcastle-vs-manchester-city-stats-premier-league-boxing-day-2026"
+   ],
+   [
+    "Sky Sports · Shot quality against City",
+    "https://www.skysports.com/football/newcastle-vs-man-city/stats/8399565158750403232"
+   ]
+  ]
+ },
+ "TOT": {
+  "headline": "A compact block buys time for Maddison",
+  "attack": "De Zerbi invites pressure with a deep midfield pair, then looks for Maddison behind the opposing midfield. Against Arsenal, Robertson ran beyond him on the left and Porro stepped inside on the right. When Bournemouth followed Spurs man for man, longer passes into Solanke gave them a second exit. The recurring problem is the choice of final pass once that pressure breaks.",
+  "defence": "Spurs conceded 17 goals from 19.0 xGA. Only Arsenal allowed less xGA in this model. Their compact midfield kept Arsenal circulating outside for long periods, while Van Hecke and Van de Ven protected the box against Bournemouth. Arsenal still equalised from a corner. Set plays give opponents a way around the midfield, even when open-play access is poor.",
+  "test": "If opponents refuse to press the centre-backs, look for a runner beyond Maddison. If both full-backs stay behind him and Solanke has to drop for every pass, long spells of possession can produce very few clear chances.",
+  "players": [
+   [
+    "James Maddison",
+    "Above xG",
+    "Five goals from 2.6 xG, including the winner against Bournemouth. His blind-side movement unsettles midfield markers, but relying on him to finish as well as link play leaves Spurs exposed when opponents deny him room."
+   ],
+   [
+    "Dominic Solanke",
+    "Below xG",
+    "Two goals from a team-leading 4.6 xG. His ability to shield direct passes against Bournemouth helped Spurs avoid turnovers. Separate the value of those possessions from his struggles finishing them."
+   ],
+   [
+    "Andrew Robertson",
+    "Driver",
+    "Four assists from a team-high 2.5 xA. His run beyond Arsenal’s back line supplied Kudus. The timing matters most when the opposing right-back steps inside to follow Maddison."
+   ],
+   [
+    "Mohammed Kudus",
+    "Watch",
+    "Four assists from 1.5 xA and one goal from 1.8 xG. His overhead kick against Arsenal stands out, but the assist tally gives a stronger impression of his supply than the underlying passes support."
+   ]
+  ],
+  "sources": [
+   [
+    "FotMob · Player goals and xG",
+    "https://www.fotmob.com/leagues/47/stats/season/36781/players/expected_goals/team/8586/tottenham-hotspur"
+   ],
+   [
+    "FotMob · Assists and xA",
+    "https://www.fotmob.com/en-GB/leagues/47/stats/season/36781/players/expected_assists/team/8586/tottenham-hotspur"
+   ],
+   [
+    "Coaches’ Voice · North London derby",
+    "https://learning.coachesvoice.com/cv/tottenham-arsenal-tactics-december-2026/"
+   ],
+   [
+    "My Tactic · Solanke against man marking",
+    "https://mytacticsite.com/stories/tactics-2026-12-27-1600-b-tottenham-solanke-bournemouth-press"
+   ],
+   [
+    "The Guardian · Spurs vs Bournemouth",
+    "https://www.theguardian.com/football/2026/dec/26/tottenham-bournemouth-premier-league-match-report"
+   ],
+   [
+    "GOAL · De Zerbi’s build-up",
+    "https://www.goal.com/en-gb/news/tottenham-vs-bournemouth-tactics-board-roberto-de-zerbi-james-maddison/blt5637a2fecb5f5e01"
+   ]
+  ]
+ },
+ "BOU": {
+  "headline": "Evanilson connects an attack short of goals",
+  "attack": "Marco Rose uses the wings in build-up, then accelerates through the middle. Evanilson drops to link play and creates room for runners beyond him. Leaving him out of the starting XI at Spurs tested the alternative. Kroupi and Rayan struggled to connect centrally. Across 11 shots Bournemouth produced 1.22 xG and only 0.68 expected goals on target. Both creation and finishing warrant scrutiny after five winless league games.",
+  "defence": "Rose keeps the lines close to deny central passes. A more aggressive man-marking press can recover possession near goal, but Spurs found the escape by playing into Solanke and supporting his first touch. Bournemouth have conceded 23 from 23.2 xGA. Most of the gap between their negative goal difference and positive xG difference is in attack.",
+  "test": "Against teams with a strong target forward, watch who wins the second ball after Bournemouth commit to the press. If the opponent can turn and find a runner, the centre-backs lose much of their usual midfield protection.",
+  "players": [
+   [
+    "Evanilson",
+    "Driver",
+    "Six goals from 6.3 xG look sustainable at the same shot volume. Five assists from 1.4 xA deserve more caution. His deeper receptions can still create space well before the decisive pass."
+   ],
+   [
+    "Marcus Tavernier",
+    "Above xG",
+    "Six goals from 4.9 xG, yet only one assist from a team-high 3.4 xA. The finishing surplus is modest. His chance creation gives him a route to influence games even when the goals slow."
+   ],
+   [
+    "Rayan",
+    "Below xG",
+    "One goal from 3.8 xG. Playing centrally alongside Kroupi at Spurs produced little threat. Compare the quality of his shots when arriving behind Evanilson with those he takes while leading the line."
+   ],
+   [
+    "Junior Kroupi",
+    "Watch",
+    "No goals from 1.9 xG. Losing a duel to Fernandes started the move for Tottenham’s winner. How well he protects the first pass matters when he replaces the main outlet."
+   ]
+  ],
+  "sources": [
+   [
+    "FotMob · Player goals and xG",
+    "https://www.fotmob.com/leagues/47/stats/season/36781/players/expected_goals/team/8678/afc-bournemouth"
+   ],
+   [
+    "FotMob · Assists and xA",
+    "https://www.fotmob.com/leagues/47/stats/season/36781/players/expected_assists/team/8678/afc-bournemouth"
+   ],
+   [
+    "Sports Mole · Rose’s attacking structure",
+    "https://www.sportsmole.co.uk/football/bournemouth/feature/from-relegation-zone-to-club-record-winning-run-how-rose-turned-bournemouth-season-around_610276.html"
+   ],
+   [
+    "The Guardian · Selection against Spurs",
+    "https://www.theguardian.com/football/2026/dec/26/tottenham-bournemouth-premier-league-match-report"
+   ],
+   [
+    "My Tactic · Breaking the press",
+    "https://mytacticsite.com/stories/tactics-2026-12-27-1600-b-tottenham-solanke-bournemouth-press"
+   ],
+   [
+    "Sky Sports · Chance quality at Spurs",
+    "https://www.skysports.com/football/spurs-vs-b%27mouth/stats/8805693597095643232"
+   ]
+  ]
+ },
+ "NFO": {
+  "headline": "Forest’s finishing deficit runs deeper than Delap",
+  "attack": "Glasner’s wing-backs stretch the field, letting Delap drift wide or drop to release Ndoye. At Sunderland the striker supplied the cross for one goal, then sent a pass over the defence and sprinted to finish the return. Delap and Ndoye have nine goals from 9.3 xG between them. Look beyond that pair for the source of the team’s 10.7-goal shortfall.",
+  "defence": "Forest’s back five can limit shot quality. At Old Trafford, United took 16 shots for just 0.58 xG by Sky’s count, yet scored twice in four minutes. Sitting so deep made the comeback harder. Sunderland exposed a different weakness, rotating Hume and Mukiele on the right and later winning a second ball from a long throw.",
+  "test": "When opponents sit off, check whether the wing-backs can get behind them. Forest mustered only 0.67 open-play xG at United. Repeated low totals against vulnerable defences would weaken the case that finishing alone is holding them back.",
+  "players": [
+   [
+    "Morgan Gibbs-White",
+    "Below xG",
+    "Three goals from 5.9 xG alongside four assists from 3.9 xA. His supply has translated into goals for others. Watch how often he reaches shooting positions when Delap drifts away from the centre."
+   ],
+   [
+    "Liam Delap",
+    "Driver",
+    "Five goals from 5.1 xG. His two contributions at Sunderland illustrate why his position matters. Leaving the centre works when Ndoye can run beyond and Delap has time to get back in."
+   ],
+   [
+    "Dan Ndoye",
+    "Driver",
+    "Four goals from 4.2 xG and one assist from 1.6 xA. The lob that Delap finished at Sunderland showed the value of his runs beyond the defence when a wing-back draws attention."
+   ],
+   [
+    "James McAtee",
+    "Watch",
+    "No goals from 1.4 xG and no assists from 2.0 xA. The passing numbers are worth following if he gets more minutes alongside Gibbs-White. Small totals make individual misses particularly influential."
+   ]
+  ],
+  "sources": [
+   [
+    "FotMob · Player goals and xG",
+    "https://www.fotmob.com/leagues/47/stats/season/36781/players/expected_goals/team/10203/nottingham-forest"
+   ],
+   [
+    "FotMob · Assists and xA",
+    "https://www.fotmob.com/en-GB/leagues/47/stats/season/36781/players/expected_assists/team/10203/nottingham-forest"
+   ],
+   [
+    "The Guardian · Forest at Sunderland",
+    "https://www.theguardian.com/football/2026/dec/13/sunderland-nottingham-forest-premier-league-match-report"
+   ],
+   [
+    "BBC Sport via Yahoo · Glasner at Old Trafford",
+    "https://sports.yahoo.com/soccer/articles/glasners-gameplan-backfires-190445003.html"
+   ],
+   [
+    "Sky Sports · United vs Forest shot quality",
+    "https://www.skysports.com/football/man-utd-vs-n-forest/stats/6687971766930714232"
+   ]
+  ]
+ },
+ "EVE": {
+  "headline": "Barry’s service depends on a vulnerable midfield",
+  "attack": "Moyes’s 4-2-3-1 can tilt heavily left. Grealish slows play, Dewsbury-Hall drifts across and Mykolenko gives them a third option. The combination draws opponents towards the ball, but Barry needs someone to deliver before the box fills. He accounts for 10.0 xG, more than three times the total of the next Everton player. Denying him service removes their clearest threat.",
+  "defence": "Everton can settle into a compact 4-4-1-1. The danger comes before they get there. Armstrong and Hackney like to move ahead of the ball, and Sunderland repeatedly ran through that pairing with Garner suspended. A long throw and an uncontested shot from 25 yards cost them the game. Seven league matches without a win now make early midfield pressure a priority.",
+  "test": "Check who stays behind Dewsbury-Hall and whether the opponent can switch quickly towards Everton’s right. If Garner returns and prevents those first forward passes, the Sunderland performance may overstate the risk with the usual midfield.",
+  "players": [
+   [
+    "Thierno Barry",
+    "Below xG",
+    "Seven goals from 10.0 xG. He has missed chances but keeps finding them. If his close-range shot count drops, the attack has a supply problem as well as a conversion problem."
+   ],
+   [
+    "Kiernan Dewsbury-Hall",
+    "Above xG",
+    "Four goals from 3.3 xG is a small surplus. His one assist from a team-leading 2.6 xA understates how often he supplies the attack. Watch his positioning when Grealish moves inside."
+   ],
+   [
+    "Jack Grealish",
+    "Watch",
+    "No assists from 2.0 xA. His combination play on the left can draw a second defender. Look for a quick switch or a pass into Barry to judge whether that attention creates an advantage."
+   ],
+   [
+    "James Garner",
+    "Driver",
+    "One assist from 1.9 xA only captures the passing side. His absence against Sunderland left two forward-minded midfielders covering transitions. Check the distance between him and the centre-backs when Everton overload the left."
+   ]
+  ],
+  "sources": [
+   [
+    "FotMob · Player goals and xG",
+    "https://www.fotmob.com/en-GB/leagues/47/stats/season/36781/players/expected_goals/team/8668/everton"
+   ],
+   [
+    "FotMob · Assists and xA",
+    "https://www.fotmob.com/en-GB/leagues/47/stats/season/36781/players/expected_assists/team/8668/everton"
+   ],
+   [
+    "Fulham tactical report · Everton’s left flank",
+    "https://www.premierleague.com/ar/news/4783503/cottage-tactico-toffees-left-flank-threat"
+   ],
+   [
+    "The Guardian · Midfield against Sunderland",
+    "https://www.theguardian.com/football/2026/dec/26/everton-sunderland-premier-league-match-report"
+   ],
+   [
+    "Sky Sports · Everton’s seven-game run",
+    "https://www.skysports.com/football/everton-vs-sunderland/report/5870779451477524232"
+   ]
+  ]
+ },
+ "SUN": {
+  "headline": "A back five gives Sunderland a new outlet",
+  "attack": "Hume can push high from wing-back because Mukiele covers or trades places with him. Their rotations produced Hume’s cross for Isidor against Forest. Long throws provide a second route. Danso’s deliveries led to goals against Forest and Everton, with different players collecting the loose ball each time. The aerial contest and the free player just outside it are equally important.",
+  "defence": "With midfield injuries, Le Bris extended a 5-4-1 previously used deep into the middle third, with the option to push into a 3-4-3. The extra defender helps the centre-backs stay connected. Sunderland won at Newcastle and Everton without conceding, though Delap still found space behind them at home. Their 27.2 xGA suggests caution about projecting those clean sheets forward.",
+  "test": "Watch the space behind Hume when the ball changes sides. If Mukiele has already moved forward, a quick left winger can attack the gap. If both stay deep, check whether Sunderland can still carry the ball out.",
+  "players": [
+   [
+    "Trai Hume",
+    "Driver",
+    "Four assists from 1.9 xA. The wing-back role gives him genuine crossing opportunities, as Isidor showed against Forest. Expecting teammates to keep converting at that rate would overstate his creative output."
+   ],
+   [
+    "Nilson Angulo",
+    "Above xG",
+    "Two goals from 1.0 xG. His timing on the loose ball at Everton was excellent. With such a small shot sample, repeated arrivals around the penalty area would be stronger evidence than the finish alone."
+   ],
+   [
+    "Brian Brobbey",
+    "Below xG",
+    "Three goals from a team-high 4.2 xG. He missed Everton through injury. Check whether his return gives Sunderland a reliable central target when opponents clear the first cross and force them to rebuild."
+   ],
+   [
+    "Enzo Le Fée",
+    "Watch",
+    "Three goals from 4.0 xG and one assist from 1.9 xA. He missed the Everton win. His availability matters most against teams that defend long throws well and force Sunderland to create through midfield."
+   ]
+  ],
+  "sources": [
+   [
+    "FotMob · Player goals and xG",
+    "https://www.fotmob.com/en-GB/leagues/47/stats/season/36781/players/expected_goals/team/8472/sunderland"
+   ],
+   [
+    "FotMob · Assists and xA",
+    "https://www.fotmob.com/leagues/47/stats/season/36781/players/expected_assists/team/8472/sunderland"
+   ],
+   [
+    "Sunderland Echo · Le Bris on the back five",
+    "https://www.sunderlandecho.com/sport/football/sunderland-afc/sunderland-news-regis-le-bris-premier-league-crystal-palace-9514132"
+   ],
+   [
+    "The Guardian · Hume and Mukiele against Forest",
+    "https://www.theguardian.com/football/2026/dec/13/sunderland-nottingham-forest-premier-league-match-report"
+   ],
+   [
+    "The Guardian · Everton away",
+    "https://www.theguardian.com/football/2026/dec/26/everton-sunderland-premier-league-match-report"
+   ],
+   [
+    "Opta · Away clean sheets",
+    "https://theanalyst.com/articles/man-utd-vs-sunderland-prediction-premier-league-preview-12-26"
+   ]
+  ]
+ },
+ "COV": {
+  "headline": "Rudoni connects the attack. The flanks can unravel.",
+  "attack": "Lampard’s 4-4-2 can become a front five as a midfielder drops alongside the centre-backs. On the left, Jay Dasilva pushes up so the winger can join Rudoni close to the striker. On the right, Sakamoto can stay wider until Van Ewijk arrives. At 39.9% possession, they get few chances to settle into that shape. They have scored just five times in eight away games.",
+  "defence": "The two holding midfielders have to cover both full-backs while the centre-backs defend crosses. Chelsea showed how to bypass that protection. Palmer turned into space and released Gusto down Coventry’s left for the opener, then supplied another close finish himself. With 292 shots faced, second most in the league, even a strong aerial pairing spends too much time defending its own box.",
+  "test": "Against an opponent with quick wide runners, watch the first pass after a turnover. If the nearest midfielder forces play backwards before the full-back recovers, Coventry can keep their attacking width without exposing a centre-back to a footrace.",
+  "players": [
+   [
+    "Jack Rudoni",
+    "Driver",
+    "Four goals, three assists and 32 key passes in 16 appearances. The next Coventry player has 14 key passes. Following his late box runs can draw a holding midfielder out of the very space he wants to create for teammates."
+   ],
+   [
+    "Tatsuhiro Sakamoto",
+    "Above xG",
+    "Three goals in 13 appearances, or 0.29 per 90 from just 0.10 xG per 90. Check whether Van Ewijk’s overlaps are regularly freeing him to attack the back post before projecting that scoring rate."
+   ],
+   [
+    "Taiwo Awoniyi",
+    "Below xG",
+    "He leads Coventry’s listed players at 0.53 xG per 90, with 0.37 goals per 90. Two goals in nine appearances make this a small sample. His minutes as the central target matter more than the raw appearance count."
+   ],
+   [
+    "Brandon Thomas-Asante",
+    "Below xG",
+    "Moving inside from the left gives Coventry an extra runner. His 0.20 goals per 90 trail 0.39 xG per 90, but his three assists tie Rudoni. Look for him combining with the striker when the full-back holds width."
+   ]
+  ],
+  "sources": [
+   [
+    "PL Stats · team and player totals",
+    "https://plstats.uk/teams/coventry/stats/"
+   ],
+   [
+    "FotMob · goals and xG per 90",
+    "https://www.fotmob.com/leagues/47/stats/season/36781/players/expected_goals_per_90/team/8669/coventry-city"
+   ],
+   [
+    "Premier League · Lampard’s rotations and Rudoni",
+    "https://www.premierleague.com/en/news/4744654/cottage-tactico-rudonis-lampard-esque-role"
+   ],
+   [
+    "Sky Sports · Coventry v Chelsea",
+    "https://www.skysports.com/football/coventry-vs-chelsea/report/559605"
+   ]
+  ]
+ },
+ "MUN": {
+  "headline": "Better against Forest, still vulnerable to clear chances",
+  "attack": "Pochettino used Mount drifting inside from the left against Forest, leaving Dorgu room to advance and giving Tielemans another short passing option. The corners mattered more than the ball circulation. Both goals followed routines and Sky recorded only 0.31 open-play xG from United. Across the season they lead the league with 322 shots but rank seventh with 45 big chances.",
+  "defence": "There is a real distinction between limiting shots and protecting the middle. United have conceded the eighth fewest attempts, yet only Ipswich have allowed more than their 61 big chances. Forest still missed two in United’s first clean sheet. The 1.01 xG conceded is encouraging. Away from Old Trafford they remain winless in nine with 19 goals conceded.",
+  "test": "Look for the midfielder protecting Dorgu’s side when Mount drifts inside. Upgrade the defence if opponents repeatedly get pushed into long shots after turnovers, particularly away. A second clean sheet would mean less if opponents still reach the six-yard area.",
+  "players": [
+   [
+    "Bruno Fernandes",
+    "Driver",
+    "Seven goals and five assists mean direct involvement in 12 of United’s 23 goals. His 56 key passes are nearly double Mbeumo’s 29. Track whether opponents can deny the second delivery after a corner is only partly cleared."
+   ],
+   [
+    "Mason Mount",
+    "Below xG",
+    "Still scoreless at 0.33 xG per 90. His disallowed finish against Forest illustrated the value of arriving centrally as Dorgu crosses. His movement can help United even when somebody else takes the shot."
+   ],
+   [
+    "Bryan Mbeumo",
+    "Below xG",
+    "Five in 17 appearances, with 0.34 goals against a team-leading 0.46 xG per 90 on FotMob’s list. His 29 key passes make him a second creator too. Check whether he gets into the box when attacks start on the left."
+   ],
+   [
+    "Marcus Rashford",
+    "Watch",
+    "The Forest strike ended a two-year wait for a United goal. His season rate remains 0.16 goals against 0.23 xG per 90. A stronger indicator of revival would be repeated runs behind the line ending in close shots."
+   ]
+  ],
+  "sources": [
+   [
+    "PL Stats · shots, chances and venue splits",
+    "https://plstats.uk/teams/manchester-united/stats/"
+   ],
+   [
+    "FotMob · goals and xG per 90",
+    "https://www.fotmob.com/en-GB/leagues/47/stats/season/36781/players/expected_goals_per_90/team/10260/manchester-united"
+   ],
+   [
+    "Premier League · Mount, Dorgu and corner routines",
+    "https://www.premierleague.com/en/news/4805003/key-talking-points-from-sunday-27-december-matches-in-premier-league/"
+   ],
+   [
+    "Sky Sports · United v Forest xG splits",
+    "https://www.skysports.com/football/man-utd-vs-n-forest/stats/6687971766930714232"
+   ],
+   [
+    "Premier League · Forest match report",
+    "https://www.premierleague.com/en/match/2645362/manchester-united-vs-nottingham-forest/overview"
+   ]
+  ]
+ },
+ "FUL": {
+  "headline": "Plenty of possession, too few clear chances",
+  "attack": "Arbeloa’s side average 53.8% possession, eighth in the division, but rank 18th for big chances with 31. The problem goes beyond finishing. Iwobi and Bobb supply passes for shots, yet without an available receiver between the lines those moves can stall. With Josh King missing against Brighton, Fulham went the entire first half without a shot and managed only four all game.",
+  "defence": "Brighton’s opener exposed two separate problems. A long goalkeeper pass and a flick took Fulham’s midfield out of the play. When the cross arrived nobody had tracked Hinshelwood. Fulham have allowed 56 big chances, third most in the league. The home split is especially concerning, with 16 goals conceded in eight games compared with 11 in nine away.",
+  "test": "Against another aggressive press, watch who receives the pass after Fulham escape the first challenge. A midfielder turning towards goal with a runner already beyond him would be a stronger recovery signal than a return to majority possession.",
+  "players": [
+   [
+    "Alex Iwobi",
+    "Driver",
+    "His 29 key passes lead the side. FotMob puts him at 0.35 expected goals plus expected assists per 90 against 0.07 actual contributions. Check where teammates shoot from before attributing that gap entirely to their finishing."
+   ],
+   [
+    "Rodrigo Muniz",
+    "Above xG",
+    "Four goals in 15 appearances make him the top scorer, with 0.53 goals per 90 from 0.38 xG. He has converted better than García so far. Compare their minutes and service before treating the difference as permanent."
+   ],
+   [
+    "Gonzalo García",
+    "Below xG",
+    "The sharpest finishing concern. His 0.42 xG per 90 leads FotMob’s Fulham list, yet he scores just 0.09 per 90. A switch to Muniz could improve conversion while sacrificing some of the chance volume García finds."
+   ],
+   [
+    "Oscar Bobb",
+    "Watch",
+    "Eighteen key passes in 11 appearances and one assist. His 0.43 combined xG and xA per 90 matches Muniz’s rate. If King is missing, track whether Bobb receives centrally enough to find the striker early."
+   ]
+  ],
+  "sources": [
+   [
+    "PL Stats · chance quality and venue splits",
+    "https://plstats.uk/teams/fulham/stats/"
+   ],
+   [
+    "FotMob · goals and xG per 90",
+    "https://www.fotmob.com/en-GB/leagues/47/stats/season/36781/players/expected_goals_per_90/team/9879/fulham"
+   ],
+   [
+    "FotMob · combined xG and xA per 90",
+    "https://www.fotmob.com/en-GB/leagues/47/stats/season/36781/players/_expected_goals_and_expected_assists_per_90/team/9879/fulham"
+   ],
+   [
+    "The Guardian · Fulham v Brighton",
+    "https://www.theguardian.com/football/2026/dec/26/fulham-brighton-premier-league-match-report"
+   ],
+   [
+    "Premier League · Fulham v Brighton statistics",
+    "https://www.premierleague.com/en/match/2645359/fulham-vs-brighton-and-hove-albion/stats"
+   ]
+  ]
+ },
+ "CRY": {
+  "headline": "A stubborn first half can hide a fragile second",
+  "attack": "Palace take the fewest shots in the league, 168, yet rank fifth for big chances with 48. Their best attacks can skip midfield through a direct carry. Against Arsenal, Pino beat two men and Osorio drove through the middle to find Nketiah. Without the injured Mateta, six shots yielded only 0.44 xG. The equaliser came from Kamada’s free-kick and Disasi’s header.",
+  "defence": "Frank’s low block kept Arsenal outside the box for every first-half shot. Later Ødegaard found Havertz behind the line and Henderson had to stop a second. That split matters. Through 27 December Palace had conceded zero first-half league goals in December and nine after half-time. Across the season they have allowed 307 shots, the league’s highest total.",
+  "test": "Against a patient favourite, watch the distance between the back line and midfield after the hour. If Palace can still press the passer while the centre-backs track runners behind, the early resistance has a better chance of lasting.",
+  "players": [
+   [
+    "Jean-Philippe Mateta",
+    "Driver",
+    "Five goals in just eight appearances. His 0.91 goals per 90 almost exactly match 0.90 xG. The attraction is his access to good chances. Check his availability and likely minutes before projecting that short sample across a full game."
+   ],
+   [
+    "Eddie Nketiah",
+    "Below xG",
+    "At 0.55 xG and 0.23 goals per 90, he has had opportunities despite the low scoring return. Against Arsenal, Osorio’s run found him in position for a shot but Saliba blocked it. Look for earlier service."
+   ],
+   [
+    "Darío Osorio",
+    "Above xG",
+    "His 0.49 goals per 90 are more than double his 0.23 xG. Three assists in ten appearances give him another route to influence matches, particularly when he can carry the ball through a stretched midfield."
+   ],
+   [
+    "Yéremy Pino",
+    "Watch",
+    "Three goals, three assists and a team-high 20 key passes in 16 appearances. When Mateta is missing, his ability to beat a defender may be especially important. Watch whether the next action is a central pass or a difficult shot."
+   ]
+  ],
+  "sources": [
+   [
+    "PL Stats · shots, big chances and players",
+    "https://plstats.uk/teams/crystal-palace/stats/"
+   ],
+   [
+    "FotMob · goals and xG per 90",
+    "https://www.fotmob.com/leagues/47/stats/season/36781/players/expected_goals_per_90/team/9826/crystal-palace"
+   ],
+   [
+    "Opta Analyst · Arsenal match and December split",
+    "https://theanalyst.com/articles/crystal-palace-vs-arsenal-stats-premier-league-12-2026"
+   ],
+   [
+    "Crystal Palace · carries and set pieces",
+    "https://www.cpfc.co.uk/news/match-reports/report-highlights-crystal-palace-arsenal-december-2026/"
+   ],
+   [
+    "Premier League · Frank’s low block",
+    "https://www.premierleague.com/en/news/4805003/key-talking-points-from-sunday-27-december-matches-in-premier-league/"
+   ]
+  ]
+ },
+ "IPS": {
+  "headline": "A midfield reshuffle earned breathing room against Brentford",
+  "attack": "In his first game as caretaker, Sone Aluko picked Florentino at No. 10 ahead of Enciso to compete for second balls alongside Matusiwa and Lukić. The idea was to stay close, then bring on Enciso, Akpom and Maeda to chase the win. Ipswich produced 1.22 open-play xG on 40.8% possession against Brentford but put just one of 11 shots on target.",
+  "defence": "The clean sheet ended four consecutive defeats. Holding Brentford to 0.99 xG and one shot on target suggests the extra midfielder did help. That was one home game against a side Aluko specifically wanted to match in duels. Ipswich have allowed a league-high 63 big chances while creating 29 and have conceded 23 goals in nine away games.",
+  "test": "Try the same midfield against an opponent that switches play quickly instead of contesting central duels. If the wingers have to drop alongside the full-backs, check whether Ipswich can still find a forward early enough to escape.",
+  "players": [
+   [
+    "Julio Enciso",
+    "Driver",
+    "His 23 chances created and three assists lead the team. Brentford was his first league game this season starting on the bench. The selection trades early creativity for midfield duels, so check who supplies the first pass into the box."
+   ],
+   [
+    "Chuba Akpom",
+    "Below xG",
+    "FotMob lists 0.72 xG per 90 against 0.52 goals. The rate is promising but sensitive to short appearances. He was a late option against Brentford. Separate his chances against tiring defenders from his production as a starter."
+   ],
+   [
+    "Jack Clarke",
+    "Above xG",
+    "He scores 0.31 goals per 90 from 0.20 xG, a modest positive gap. His 16 chances created and two assists also make him a candidate to supply the final pass when Enciso starts on the bench."
+   ],
+   [
+    "Florentino",
+    "Watch",
+    "His 0.23 goals per 90 exceed 0.08 xG, but the purpose of the advanced role against Brentford was to help win duels. Judge its value by where Ipswich regain possession and whether those regains lead to shots."
+   ]
+  ],
+  "sources": [
+   [
+    "PL Stats · big chances and away record",
+    "https://plstats.uk/teams/ipswich/stats/"
+   ],
+   [
+    "FotMob · goals and xG per 90",
+    "https://www.fotmob.com/en-GB/leagues/47/stats/season/36781/players/expected_goals_per_90/team/9902/ipswich-town"
+   ],
+   [
+    "FotMob · chance creation",
+    "https://www.fotmob.com/en-GB/leagues/47/stats/season/36781/players/total_att_assist/team/9902/ipswich-town"
+   ],
+   [
+    "TWTD · Aluko explains the selection",
+    "https://t.twtd.co.uk/ipswich-town-news/53488/aluko-a-lot-to-be-proud-about-today"
+   ],
+   [
+    "Sky Sports · Ipswich v Brentford xG splits",
+    "https://www.skysports.com/football/ipswich-vs-brentford/stats/6317243924337234232"
+   ],
+   [
+    "Premier League · Brentford match report",
+    "https://www.premierleague.com/en/match/2645361/ipswich-town-vs-brentford/overview"
+   ]
+  ]
+ }
+};
+
+</script><script>
+const previews={
+ "HUL": {
+  "title": "Leeds can pin Hull back on both flanks",
+  "verdict": "Leeds have the edge if they can keep Bogle high and still win the next ball. Hull’s way out is to release Cho early into the space Bogle leaves. A few successful breaks could force Leeds to hold a defender back and ease the pressure.",
+  "teams": [
+   {
+    "xi": [
+     [
+      "Tzolakis"
+     ],
+     [
+      "Egan",
+      "Ajayi",
+      "Herrington"
+     ],
+     [
+      "Thomas",
+      "Crooks",
+      "Slater",
+      "Hjertø-Dahl",
+      "Belloumi"
+     ],
+     [
+      "Cho",
+      "Ansah"
+     ]
+    ],
+    "selection": "Norton-Cuffy and Gourna-Douath are suspended. McBurnie is out and Coyle looks unlikely. The wide roles are the least certain. Giles returning on the left would free Belloumi to move up front, potentially at Cho’s expense. Mendy also faces a fitness check."
+   },
+   {
+    "xi": [
+     [
+      "Trafford"
+     ],
+     [
+      "Justin",
+      "Muharemović",
+      "Elvedi"
+     ],
+     [
+      "Bogle",
+      "Ampadu",
+      "Tanaka",
+      "Bard"
+     ],
+     [
+      "Wilson",
+      "Okafor"
+     ],
+     [
+      "Calvert-Lewin"
+     ]
+    ],
+    "selection": "Ampadu is back from suspension, which should give Bogle more licence to advance. Okafor played substitute minutes at Villa and may need managing. Stach and Gudmundsson are late calls. A fit Gudmundsson could replace Bard on the left."
+   }
+  ],
+  "battles": [
+   [
+    "Bogle outside, Wilson inside",
+    "Watch the choice facing Hull’s left wing-back. Following Bogle towards the line opens a passing lane into Wilson, who can turn and slide the ball behind Herrington. Hull can send their nearest midfielder across instead, but that leaves Ampadu time to switch to the other side."
+   ],
+   [
+    "The first pass after a clearance",
+    "Without McBurnie, an aimless high ball gives Leeds’ back three another attack. Hull have a better route if Ansah occupies the middle centre-back and Cho starts wide of Justin. An early angled pass towards the touchline can force Justin out and buy Slater time to join the break."
+   ],
+   [
+    "Cutbacks or a crowded six-yard box",
+    "Ajayi and Egan should welcome early crosses with the defence set. Leeds can change the angle by running beyond Bogle before pulling the ball back. If Calvert-Lewin takes the nearest defender towards goal, the danger is Okafor arriving behind him as Hull’s midfield drops too deep."
+   ]
+  ],
+  "watch": [
+   "On Leeds’ first three attacks down the right, check whether Wilson can turn inside. Backward passes mean Hull are keeping the two threats apart.",
+   "After a Hull clearance, watch the next touch. If Ampadu keeps collecting it uncontested, Hull’s front two will spend long stretches isolated.",
+   "Look at where Leeds cross from. Deliveries near the byline with a runner arriving late are a stronger sign of control than a high corner count."
+  ],
+  "ahead": [
+   "Leeds may send both wing-backs forward. Watch for Ampadu staying between the centre-backs. If he also steps up, Cho has a bigger channel to run into.",
+   "Hull will need the wide players higher. A switch of play towards Bogle then becomes more dangerous. Look for Belloumi moving closer to Ansah if Hull can reshuffle the left side."
+  ],
+  "sources": [
+   [
+    "Hull City · Starting XI against Liverpool",
+    "https://www.wearehullcity.co.uk/news/2026/december/26/team-news-liverpool-h-/"
+   ],
+   [
+    "Leeds United · Farke on Ampadu and fitness checks",
+    "https://www.leedsunited.com/en/news/farke-gives-updates-on-ampadu-okafor-and-gudmundsson-ahead-of-hull-trip"
+   ],
+   [
+    "Sports Mole · Availability and predicted teams",
+    "https://www.sportsmole.co.uk/football/hull-city/injury-news/team-news/hull-vs-leeds-injury-suspension-list-predicted-xis_611881.html"
+   ],
+   [
+    "Yahoo Sports · Holden on Hull’s defensive options",
+    "https://sports.yahoo.com/soccer/articles/hull-city-facing-major-shortage-140300868.html"
+   ],
+   [
+    "Squawka · Leeds’ wide rotations",
+    "https://www.squawka.com/en/features/tactical-analysis-daniel-farke-leeds-united-european-contenders/"
+   ]
+  ]
+ },
+ "FUL": {
+  "title": "Can Robinson close Arsenal’s right and still escape?",
+  "verdict": "Arsenal should control territory against a Fulham side winless in nine league matches. The Brighton rout is an imperfect guide, though. Robinson and Charles return together, giving Fulham a better chance of defending the right-sided combinations that Ødegaard uses to free Havertz.",
+  "teams": [
+   {
+    "xi": [
+     [
+      "Leno"
+     ],
+     [
+      "Tete",
+      "Affengruber",
+      "Bassey",
+      "Robinson"
+     ],
+     [
+      "Berge",
+      "Charles",
+      "Cairney"
+     ],
+     [
+      "Palacios",
+      "Muniz",
+      "Iwobi"
+     ]
+    ],
+    "selection": "Robinson and Charles return from suspension for Castagne and Reed. Cairney and Palacios could replace Ángel and Zepa after both came off the bench against Brighton. Bobb, King, Sessegnon and Lecomte remain out. Kevin offers a more direct dribbling option."
+   },
+   {
+    "xi": [
+     [
+      "Raya"
+     ],
+     [
+      "Timber",
+      "Saliba",
+      "Gabriel",
+      "Hincapié"
+     ],
+     [
+      "Guimarães",
+      "Rice"
+     ],
+     [
+      "Madueke",
+      "Ødegaard",
+      "Tzolis"
+     ],
+     [
+      "Havertz"
+     ]
+    ],
+    "selection": "Timber and Hincapié could replace White and Calafiori after both full-backs came off at Palace. Guimarães offers another forward passer in Merino’s place. Madueke gets the nod over Dowman for width. Saka faces a thigh assessment, so a start looks optimistic."
+   }
+  ],
+  "battles": [
+   [
+    "Robinson’s choice",
+    "Madueke can hold the touchline while Ødegaard drifts into the space behind Cairney. If Robinson steps outside, Timber can run through the gap between him and Bassey. Fulham need Iwobi to follow Timber, but every recovery run leaves him farther from Muniz when possession changes."
+   ],
+   [
+    "Havertz pulls Charles away",
+    "A short movement from Havertz gives Charles a decision. Follow him too far and Ødegaard can release Tzolis diagonally behind Tete. If Charles stays central and Affengruber steps out instead, Havertz can bounce the ball to Guimarães and spin back towards the space the defender vacated."
+   ],
+   [
+    "The first ball out",
+    "Muniz can drift towards Timber and contest Leno’s longer passes away from Gabriel. If Iwobi collects the loose ball, Robinson can run beyond him before Arsenal recover. Saliba can move across early to compete with Muniz, provided Rice tracks Cairney arriving for the second pass."
+   ]
+  ],
+  "watch": [
+   "Check Robinson’s first three duels with Madueke. If Iwobi has to double up every time, Fulham lose their best left-sided outlet.",
+   "Watch Tzolis when Ødegaard turns. Runs inside Tete give Arsenal a second target, while stationary width leaves Havertz surrounded.",
+   "Count controlled Fulham touches after Leno kicks long. Two clean escapes through Muniz would justify taking their counterattack seriously."
+  ],
+  "ahead": [
+   "Fulham can keep Robinson deeper and ask Iwobi to carry the break alone. Arsenal may add Eze between the lines, but a stream of high crosses would suit Bassey.",
+   "Arsenal can hold Timber back and let Madueke attack the space Robinson leaves. Fulham may introduce Kevin to beat the first defender, increasing the importance of Rice’s cover."
+  ],
+  "sources": [
+   [
+    "Sports Mole · Both projected teams",
+    "https://www.sportsmole.co.uk/football/arsenal/preview/fulham-vs-arsenal-prediction-team-news-lineups_611947.html"
+   ],
+   [
+    "Opta · Suspensions, Saka and recent form",
+    "https://theanalyst.com/articles/fulham-vs-arsenal-prediction-premier-league-preview-12-2026"
+   ],
+   [
+    "Sky Sports · Fulham against Brighton",
+    "https://www.skysports.com/football/fulham-vs-brighton/teams/6528898058633215232"
+   ],
+   [
+    "Sky Sports · Arsenal at Palace",
+    "https://www.skysports.com/football/crystal-palace-vs-arsenal/teams/7008379296317574232"
+   ]
+  ]
+ },
+ "AVL": {
+  "title": "Frimpong’s forward runs open a lane for Manzambi",
+  "verdict": "Liverpool have a slight edge if Wirtz can press and create from the start against a depleted Villa midfield. Villa’s 13-match unbeaten run has a credible route to continuing. Manzambi has supplied Jackson four times in the league and can target the space Frimpong leaves.",
+  "teams": [
+   {
+    "xi": [
+     [
+      "Suzuki"
+     ],
+     [
+      "Cash",
+      "Harwood-Bellis",
+      "Pau Torres",
+      "Maatsen"
+     ],
+     [
+      "Kamara",
+      "Barkley"
+     ],
+     [
+      "McGinn",
+      "Buendía",
+      "Manzambi"
+     ],
+     [
+      "Jackson"
+     ]
+    ],
+    "selection": "Gomes serves his second game out, while Goretzka and Onana are injured. Barkley should continue beside Kamara. Torres could replace Mings to pass through the press. Alysson’s availability remains uncertain after a personal absence. His return would add width outside Tsimikas."
+   },
+   {
+    "xi": [
+     [
+      "Alisson"
+     ],
+     [
+      "Frimpong",
+      "Araújo",
+      "Jacquet",
+      "Tsimikas"
+     ],
+     [
+      "Szoboszlai",
+      "Mac Allister"
+     ],
+     [
+      "Muñoz",
+      "Wirtz",
+      "Barcola"
+     ],
+     [
+      "Isak"
+     ]
+    ],
+    "selection": "Tsimikas deputises for suspended Kerkez. Araújo returns from a ban, with Van Dijk and Gravenberch doubtful. Wirtz could start after illness. Barcola and Gakpo both missed Hull, so Ngumoha could retain the left if neither is ready. Ekitike remains out."
+   }
+  ],
+  "battles": [
+   [
+    "The space behind Frimpong",
+    "If Frimpong overlaps Muñoz, Kamara can send Manzambi directly into the right-back’s vacated channel. Jackson should angle away from Araújo before cutting across Jacquet. Liverpool can protect that route by keeping Szoboszlai behind the ball on the right and asking Muñoz to hold the width himself."
+   ],
+   [
+    "Isak screens Kamara",
+    "Isak can bend his press towards Pau Torres to block the pass into Kamara while Wirtz closes Barkley. That invites a risky central pass. Villa can escape if Buendía drops a few yards outside Wirtz’s view, receives a first-time layoff from Barkley and immediately turns towards Jackson."
+   ],
+   [
+    "Cash against the switch",
+    "McGinn moving inside to help Barkley can leave Cash alone against Barcola. A quick switch from Mac Allister gives Barcola a chance to drive at Cash before McGinn recovers. If Cash shows him outside and Harwood-Bellis protects the near post, Wirtz’s late arrival becomes the danger."
+   ]
+  ],
+  "watch": [
+   "Watch Kamara’s first pass after recoveries. If Manzambi receives facing goal behind Frimpong, Villa have found the quickest route through.",
+   "Check whether Wirtz can sprint forward again after pressing Barkley. A big gap back to Isak would reduce Liverpool’s threat from turnovers.",
+   "Look at Tsimikas when Cash advances. If McGinn drags him inside, Villa can create an uncontested cross from the right."
+  ],
+  "ahead": [
+   "Villa can leave Manzambi high for the counter and bring McGinn closer to Kamara. Liverpool need a second runner beyond Isak without committing both full-backs at once.",
+   "Maatsen should advance earlier to free Manzambi inside. That gives Liverpool an exit through Muñoz, particularly if Barkley has already moved beyond Wirtz to chase an equaliser."
+  ],
+  "sources": [
+   [
+    "Sports Mole · Projected teams and absences",
+    "https://www.sportsmole.co.uk/football/aston-villa/top-four-race/preview/aston-villa-vs-liverpool-prediction-team-news-lineups_611993.html"
+   ],
+   [
+    "Opta · Kerkez ban and attacking partnership",
+    "https://theanalyst.com/articles/aston-villa-vs-liverpool-prediction-premier-league-preview-12-2026"
+   ],
+   [
+    "Liverpool FC · Iraola on illness and injuries",
+    "https://www.liverpoolfc.com/news/andoni-iraola-explains-barcola-gakpo-and-van-dijk-absences-at-hull-city"
+   ],
+   [
+    "Sky Sports · Villa against Leeds",
+    "https://www.skysports.com/football/aston-villa-vs-leeds-united/teams/5619626684301403232"
+   ],
+   [
+    "Sky Sports · Liverpool at Hull",
+    "https://www.skysports.com/football/hull-city-vs-liverpool/teams/8435814897537915232"
+   ],
+   [
+    "Liverpool FC · Araújo’s one-match ban",
+    "https://www.liverpoolfc.com/en-us/news/ronald-araujo-suspended-for-hull-city-v-liverpool"
+   ]
+  ]
+ },
+ "EVE": {
+  "title": "Can Everton protect Röhl without isolating Barry?",
+  "verdict": "City have the stronger route to sustained pressure. Everton have conceded twice in each of their last five league games and lose Grealish’s ability to keep the ball. Garner’s return matters if he can find Dewsbury-Hall quickly enough to get support around Barry before City reset.",
+  "teams": [
+   {
+    "xi": [
+     [
+      "Pickford"
+     ],
+     [
+      "Röhl",
+      "Tarkowski",
+      "Branthwaite",
+      "Mykolenko"
+     ],
+     [
+      "Garner",
+      "Hackney"
+     ],
+     [
+      "Dibling",
+      "Dewsbury-Hall",
+      "George"
+     ],
+     [
+      "Barry"
+     ]
+    ],
+    "selection": "Grealish cannot face his parent club, opening a place for George to run behind City’s right-back. Garner returns from suspension and can replace Armstrong. Nørgaard remains out with an Achilles injury. O’Brien would add height if Moyes changes the right side."
+   },
+   {
+    "xi": [
+     [
+      "Rulli"
+     ],
+     [
+      "Khusanov",
+      "Dias",
+      "Guéhi",
+      "Gvardiol"
+     ],
+     [
+      "Bouaddi",
+      "Anderson"
+     ],
+     [
+      "Ndiaye",
+      "Cherki",
+      "Doku"
+     ],
+     [
+      "Haaland"
+     ]
+    ],
+    "selection": "Rulli could make his league debut after Donnarumma’s fourth error leading to a goal. Kovačić remains injured. Cherki and Ndiaye came off the bench at Newcastle. Keeping Fernández and Semenyo instead would add a late midfield runner and a more direct wing threat."
+   }
+  ],
+  "battles": [
+   [
+    "Röhl needs a second defender",
+    "Doku can draw Röhl towards the touchline while Cherki moves into the gap outside Tarkowski. Dibling following Doku would let Röhl protect that gap, but it also leaves Gvardiol free to advance. Garner needs to slide across towards the ball without letting Haaland attack the cutback unchallenged."
+   ],
+   [
+    "Barry’s second contact",
+    "Pickford can aim at Barry on Guéhi’s side and ask Dewsbury-Hall to run beyond as the first header drops. If Anderson beats him to the loose ball, Everton are immediately defending again. George coming inside early gives Barry a shorter layoff and forces Khusanov to choose whether to follow."
+   ],
+   [
+    "The pressure on Rulli",
+    "If Rulli starts, Barry can close Dias on a curved run while Dewsbury-Hall screens Bouaddi. The target is a hurried pass towards the touchline for George to attack. City can turn that pressure against Everton if Anderson drops beside Guéhi and switches early to Doku."
+   ]
+  ],
+  "watch": [
+   "Note where Dibling receives after a regain. Starting beside his own corner flag leaves Everton too far from Barry to counter.",
+   "Watch Haaland’s first three box entries. If he can peel away from Tarkowski to meet low passes, City have moved Everton’s centre-backs apart.",
+   "Check who wins the loose balls from Pickford’s longer deliveries. Repeated Garner recoveries would give Everton a platform for sustained attacks."
+  ],
+  "ahead": [
+   "Everton can bring O’Brien on to defend crosses and leave George high. City should look for Cherki behind Garner, since lofted deliveries alone would play to Tarkowski and Branthwaite.",
+   "If Garner starts joining attacks, space opens around Hackney. City can leave Haaland between the centre-backs and break through the weaker side as soon as an Everton cross is cleared."
+  ],
+  "sources": [
+   [
+    "Sports Mole · Both projected teams and form",
+    "https://www.sportsmole.co.uk/football/everton/title-race/preview/everton-vs-man-city-prediction-team-news-lineups_611903.html"
+   ],
+   [
+    "The Standard · Goalkeeper decision and alternatives",
+    "https://www.standard.co.uk/sport/football/man-city-xi-vs-everton-confirmed-team-news-predicted-lineup-injury-latest-b1310326.html"
+   ],
+   [
+    "Sky Sports · Everton against Sunderland",
+    "https://www.skysports.com/football/everton-vs-sunderland/teams/5870779451477524232"
+   ],
+   [
+    "Sky Sports · City at Newcastle",
+    "https://www.skysports.com/football/newcastle-united-vs-manchester-city/teams/8399565158750403232"
+   ]
+  ]
+ },
+ "TOT": {
+  "title": "Can Spurs track Hinshelwood without freeing Groß?",
+  "verdict": "Brighton have the better attack, with consecutive 4–0 wins and Hinshelwood arriving late enough to evade centre-backs. The case for Spurs rests on their compact midfield and a six-match unbeaten home league run. If Solanke can hold direct passes under pressure, Brighton’s full-backs could spend the night running backwards.",
+  "teams": [
+   {
+    "xi": [
+     [
+      "Kinský"
+     ],
+     [
+      "Porro",
+      "Van Hecke",
+      "Van de Ven",
+      "Udogie"
+     ],
+     [
+      "Tonali",
+      "M. Fernandes"
+     ],
+     [
+      "Kudus",
+      "Bergvall",
+      "Williams-Barnett"
+     ],
+     [
+      "Solanke"
+     ]
+    ],
+    "selection": "Bergvall for Maddison is the one projected change from Bournemouth. Managing Maddison’s knee workload would cost Spurs a first-time passer between the lines. De Zerbi confirmed Marmoush returns to the squad, giving him a runner to introduce against tired defenders. Simons and Sávio remain out."
+   },
+   {
+    "xi": [
+     [
+      "Verbruggen"
+     ],
+     [
+      "Kadıoğlu",
+      "Vušković",
+      "Struijk",
+      "Boscagli"
+     ],
+     [
+      "Chema Andrés",
+      "Groß"
+     ],
+     [
+      "Gómez",
+      "Hinshelwood",
+      "De Cuyper"
+     ],
+     [
+      "Kostoulas"
+     ]
+    ],
+    "selection": "I’d keep the Fulham starters together. Dunk and Mitoma remain unavailable and Tzimas is doubtful. Hinshelwood’s two goals reward his freedom behind Kostoulas. Minteh offers a different right-wing threat if Gómez’s movement inside lets Udogie defend too narrowly."
+   }
+  ],
+  "battles": [
+   [
+    "Who picks up the late run?",
+    "Kostoulas can occupy Van Hecke while Hinshelwood starts on Tonali’s blind side. If Tonali steps up to stop Groß dictating the pass, Hinshelwood can burst into the gap. Spurs can have Bergvall screen Groß instead, leaving Tonali close enough to follow the runner into the penalty area."
+   ],
+   [
+    "The pass over Brighton’s press",
+    "Kinský can invite Gómez and Hinshelwood forward before going straight to Solanke against Struijk. A layoff to Bergvall brings Kudus into a race with Boscagli. Brighton can counter by holding Chema Andrés close to Solanke and letting the centre-back compete without stepping too far out."
+   ],
+   [
+    "Porro’s choice on the right",
+    "When Porro moves inside, De Cuyper can stay wide for a quick switch from Groß. That leaves Van Hecke deciding whether to defend the channel or protect the box. Spurs can pin De Cuyper deeper by keeping Kudus high and sending Porro outside him on the next attack."
+   ]
+  ],
+  "watch": [
+   "If Hinshelwood reaches the penalty spot untracked twice early, Tonali is being pulled too high.",
+   "Watch Solanke’s first three layoffs. Clean returns to Bergvall mean Spurs can bypass the press.",
+   "If De Cuyper receives facing goal while Porro recovers, Brighton have a repeatable route to the byline."
+  ],
+  "ahead": [
+   "Spurs can narrow the midfield and leave Solanke as an outlet. Brighton may turn to Minteh to stretch Udogie, which creates space for Williams-Barnett behind Kadıoğlu on turnovers.",
+   "Spurs may need Maddison to unlock a deeper block. If both full-backs advance, Groß can send the first pass into the channels and force a footrace with the centre-backs."
+  ],
+  "sources": [
+   [
+    "Sports Mole · Both projected teams and injuries",
+    "https://www.sportsmole.co.uk/football/spurs/preview/spurs-vs-brighton-prediction-team-news-lineups_611902.html"
+   ],
+   [
+    "Spurs · Marmoush confirmed in squad",
+    "https://www.tottenhamhotspur.com/news/1272279/team-news-roberto-confirms-marmoush-back-in-squad-for-brighton-clash"
+   ],
+   [
+    "Sky Sports · Spurs starters against Bournemouth",
+    "https://www.skysports.com/football/tottenham-hotspur-vs-bournemouth/teams/8805693597095643232"
+   ],
+   [
+    "Sky Sports · Brighton starters at Fulham",
+    "https://www.skysports.com/football/fulham-vs-brighton/teams/6528898058633215232"
+   ],
+   [
+    "Opta · Home form and preview",
+    "https://theanalyst.com/articles/tottenham-vs-brighton-prediction-premier-league-preview-12-2026"
+   ]
+  ]
+ },
+ "NEW": {
+  "title": "Barnes and Hall test Muñoz’s recovery runs",
+  "verdict": "Newcastle have the fresher legs and the better recent results, but Forest’s season chance balance is stronger. Forest have won once in nine away league games. I’d give Newcastle a narrow edge if they can turn Muñoz around, with Delap the obvious outlet against their high line.",
+  "teams": [
+   {
+    "xi": [
+     [
+      "Horníček"
+     ],
+     [
+      "Miley",
+      "Thiaw",
+      "Burn",
+      "Hall"
+     ],
+     [
+      "Joelinton",
+      "González",
+      "Ramsey"
+     ],
+     [
+      "Murphy",
+      "Fernández-Pardo",
+      "Barnes"
+     ]
+    ],
+    "selection": "Jaissle kept the same starters for three games. This projection needs Thiaw to recover from his head cut. Schär can replace him and play early diagonals. Livramento remains out, Wissa returns from suspension and Elanga offers more pace than Murphy in transition."
+   },
+   {
+    "xi": [
+     [
+      "Sels"
+     ],
+     [
+      "Jair Cunha",
+      "Milenković",
+      "Murillo"
+     ],
+     [
+      "Muñoz",
+      "Schlager",
+      "Sangaré",
+      "Williams"
+     ],
+     [
+      "Gibbs-White",
+      "Igor Jesus"
+     ],
+     [
+      "Delap"
+     ]
+    ],
+    "selection": "A shorter turnaround makes rotation plausible. Milenković replaces Diomande for aerial cover and Williams edges Netz on the left. Muñoz came off at half-time in Manchester. Ndoye could retain his spot over Igor Jesus if Glasner prioritises runs beyond Delap. Wood remains out."
+   }
+  ],
+  "battles": [
+   [
+    "Hall outside Barnes",
+    "If Muñoz jumps towards Hall, Barnes can receive between the wing-back and Jair Cunha. Fernández-Pardo’s near-post run can keep Milenković from helping. Forest can drop Gibbs-White towards Hall to keep Muñoz inside, but doing so removes their best passer from the first wave of a counterattack."
+   ],
+   [
+    "Delap drags a centre-back out",
+    "Delap can drop towards González to draw Thiaw forward, then set the ball back to Gibbs-White. Igor Jesus can attack the gap beside Burn before Miley tucks inside. Newcastle can leave Delap to González and protect depth, provided Joelinton closes the return pass quickly enough."
+   ],
+   [
+    "Murphy against the far wing-back",
+    "When Forest’s back five slides towards Barnes, a quick switch gives Murphy room to cross before Williams arrives. Ramsey can then attack the gap behind Sangaré. Forest’s best answer is to press the switch at source and leave Murillo close enough to block Murphy if Williams is caught high."
+   ]
+  ],
+  "watch": [
+   "If Barnes receives facing goal inside Muñoz, Forest need midfield help on that side.",
+   "If Delap wins the first contact and Gibbs-White collects the next pass, Newcastle’s press is exposing Burn.",
+   "If Murphy repeatedly crosses from deep into three set centre-backs, Forest are controlling the quality of delivery."
+  ],
+  "ahead": [
+   "Forest must release at least one wing-back. Elanga becomes especially useful against Williams on the break, but Newcastle need to keep a spare defender when Delap and Igor Jesus attack crosses.",
+   "Forest can sink into a back five and concede deep crosses to Murphy. Watch for Wissa alongside Fernández-Pardo to occupy another centre-back, at the cost of protection around González."
+  ],
+  "sources": [
+   [
+    "Sports Mole · Both projected teams and absences",
+    "https://www.sportsmole.co.uk/football/newcastle-united/preview/newcastle-vs-nottm-forest-prediction-team-news-lineups_611954.html"
+   ],
+   [
+    "Newcastle · Jaissle’s selection run",
+    "https://www.newcastleunited.com/en/news/man-city-h-team-news-26-27"
+   ],
+   [
+    "Jaissle · Thiaw injury update",
+    "https://sports.yahoo.com/soccer/articles/jaissle-gives-thiaw-injury-insists-230900735.html"
+   ],
+   [
+    "Sky Sports · Newcastle starters against City",
+    "https://www.skysports.com/football/newcastle-united-vs-manchester-city/teams/8399565158750403232"
+   ],
+   [
+    "Sky Sports · Forest starters at Old Trafford",
+    "https://www.skysports.com/football/man-utd-vs-n-forest/teams/6687971766930714232"
+   ]
+  ]
+ },
+ "MUN": {
+  "title": "Hume can test United’s makeshift left side",
+  "verdict": "United have a slight home advantage through Fernandes and Rashford, especially with Angulo suspended. Sky recorded just 0.58 xG for United in the Forest win. Sunderland have kept clean sheets on their last two league trips and can challenge a reshuffled defence with Hume’s crosses and Danso’s throws.",
+  "teams": [
+   {
+    "xi": [
+     [
+      "Lammens"
+     ],
+     [
+      "Mazraoui",
+      "Maguire",
+      "Shaw",
+      "Dalot"
+     ],
+     [
+      "Tielemans",
+      "A. Santos"
+     ],
+     [
+      "Mbeumo",
+      "B. Fernandes",
+      "Mount"
+     ],
+     [
+      "Rashford"
+     ]
+    ],
+    "selection": "Dorgu needs assessment, so Dalot could start on the left. Santos offers fresh legs in Mainoo’s place after the Forest win. Cunha’s illness and doubts over Šeško favour retaining Rashford, though he and Mbeumo can swap the central role."
+   },
+   {
+    "xi": [
+     [
+      "Roefs"
+     ],
+     [
+      "Mukiele",
+      "Danso",
+      "O’Nien"
+     ],
+     [
+      "Hume",
+      "Ahoka",
+      "Diarra",
+      "Reinildo"
+     ],
+     [
+      "Sadiki",
+      "Fofana"
+     ],
+     [
+      "Isidor"
+     ]
+    ],
+    "selection": "Angulo’s fifth booking forces a change. Fofana can carry the ball from the left. Isidor returned off the bench at Everton and could replace Tutierov to attack crosses. Brobbey and Xhaka remain out, with Le Fée’s fitness a late question."
+   }
+  ],
+  "battles": [
+   [
+    "The space behind Dalot",
+    "Hume can start high while Mukiele advances underneath him. If Mount follows Mukiele, Dalot must choose between closing the cross early and covering Isidor’s run outside Shaw. United can send Santos across to block the inside pass, but Sadiki may then have room at the top of the box."
+   ],
+   [
+    "Fernandes between two markers",
+    "If Ahoka follows Fernandes towards midfield, Mount can move off the left into that space and release Rashford across Danso. Sunderland can keep Ahoka close to Diarra and ask Sadiki to press Fernandes from behind. That forces United to play wider, where Reinildo can meet Mbeumo with O’Nien covering."
+   ],
+   [
+    "Who controls the loose ball?",
+    "Danso’s long throw can pull Maguire towards the near post and leave space behind him for Mukiele. The first clearance is only half the job. Sadiki can wait outside for the loose ball. United can station Tielemans there and keep Rashford high to stop Sunderland committing every defender."
+   ]
+  ],
+  "watch": [
+   "If Hume crosses before Dalot gets within tackling distance, Isidor should get chances across Shaw.",
+   "If Fernandes receives mostly beside Tielemans, Sunderland have pushed the creative threat away from goal.",
+   "Check the first two long throws. A clean United clearance that still reaches Sadiki signals a second-ball problem."
+  ],
+  "ahead": [
+   "Sunderland will need Hume and Reinildo higher to support Isidor. That gives Rashford channels to attack, particularly if Fernandes can receive the first pass out of defence.",
+   "Le Bris can drop the wing-backs to form a five. United may need Diallo to beat a defender outside, since repeated high balls would favour Danso and Mukiele."
+  ],
+  "sources": [
+   [
+    "Sports Mole · Projected teams and fitness doubts",
+    "https://www.sportsmole.co.uk/football/man-utd/relegation-battle/preview/man-utd-vs-sunderland-prediction-team-news-lineups_611977.html"
+   ],
+   [
+    "Man United · Angulo ban and Sunderland absences",
+    "https://www.manutd.com/en/news/how-to-watch-and-follow-united-v-sunderland-on-30-dec-2026"
+   ],
+   [
+    "Sky Sports · United starters against Forest",
+    "https://www.skysports.com/football/man-utd-vs-n-forest/teams/6687971766930714232"
+   ],
+   [
+    "Sky Sports · Sunderland starters at Everton",
+    "https://www.skysports.com/football/everton-vs-sunderland/teams/5870779451477524232"
+   ],
+   [
+    "Sky Sports · United shot quality against Forest",
+    "https://www.skysports.com/football/man-utd-vs-n-forest/stats/6687971766930714232"
+   ],
+   [
+    "Opta · Sunderland away form",
+    "https://theanalyst.com/articles/man-utd-vs-sunderland-prediction-premier-league-preview-12-26"
+   ],
+   [
+    "The Guardian · Danso’s throw at Everton",
+    "https://www.theguardian.com/football/2026/dec/26/everton-sunderland-premier-league-match-report"
+   ]
+  ]
+ },
+ "IPS": {
+  "title": "Can Davis follow Palmer and still catch Gusto?",
+  "verdict": "Chelsea should create the better chances if Palmer can turn inside Davis. The margin depends heavily on who attacks his deliveries. Ipswich have blanked in four of five, yet Chelsea have kept one clean sheet in eight. Clarke breaking into the space behind Gusto is a credible equaliser.",
+  "teams": [
+   {
+    "xi": [
+     [
+      "Walton"
+     ],
+     [
+      "Ouattara",
+      "Diop",
+      "O’Shea",
+      "Davis"
+     ],
+     [
+      "Lukić",
+      "Matusiwa"
+     ],
+     [
+      "Fatawu",
+      "Florentino",
+      "Clarke"
+     ],
+     [
+      "Flemming"
+     ]
+    ],
+    "selection": "I’d keep the eleven that held Brentford. Emersonn is out, while Furlong and Palacios remain doubtful. Florentino can drop alongside the two holding midfielders. Starting Enciso instead would put a more inventive passer behind Flemming but weaken the first challenge on Caicedo."
+   },
+   {
+    "xi": [
+     [
+      "Martínez"
+     ],
+     [
+      "Gusto",
+      "Acheampong",
+      "Colwill",
+      "Chavarría"
+     ],
+     [
+      "Caicedo",
+      "Lavia"
+     ],
+     [
+      "Palmer",
+      "Rogers",
+      "Neto"
+     ],
+     [
+      "Welbeck"
+     ]
+    ],
+    "selection": "I’d bring Colwill back from suspension and restore Lavia for Henderson. James and Hato remain out. Reports on João Pedro’s knee scan are encouraging, but his minutes remain uncertain. Welbeck is the cautious projection. A fit João Pedro raises the threat from low deliveries."
+   }
+  ],
+  "battles": [
+   [
+    "Davis has two runners to cover",
+    "If Palmer drifts inside and Davis follows, Gusto gets a straight run to the byline. Ipswich can pass Palmer to Matusiwa and keep Davis wide, but that leaves Rogers free to appear behind the midfielder. Clarke tracking Gusto closes both routes at the cost of Ipswich’s quickest counter on that side."
+   ],
+   [
+    "Florentino’s choice on the first pass",
+    "Flemming can angle his approach towards Acheampong and steer possession to Colwill. If Florentino then jumps towards Caicedo, Lavia can peel away on the far side. Chelsea gain little if Lukić gets across before the pass. Watch whether Lavia receives facing forwards or has to return it immediately."
+   ],
+   [
+    "Fatawu can attack the far side",
+    "When Clarke breaks down the left, Flemming can occupy Colwill while Fatawu runs behind Chavarría on the far side. The first diagonal ball matters more than a slow overlap. Chelsea can prevent it by keeping Chavarría narrow and asking Neto to follow Ouattara, freeing the full-back to track Fatawu."
+   ]
+  ],
+  "watch": [
+   "If Gusto reaches the byline twice before Clarke recovers, Chelsea have already found the overload that produced their opener at Coventry.",
+   "Check the first three low crosses. An empty near post would make Chelsea’s territorial advantage less convincing, particularly with Welbeck starting.",
+   "If Florentino wins the ball high but Flemming is still isolated, Ipswich’s extra midfielder is disrupting Chelsea without producing a route to goal."
+  ],
+  "ahead": [
+   "Ipswich can pull Florentino back into a five-man midfield and leave Clarke higher when possible. Chelsea may need Palmer closer to the striker and Neto holding the opposite touchline to stretch that block.",
+   "Expect Enciso to enter earlier to release Fatawu or Clarke. With fewer midfielders protecting Ipswich after a turnover, Rogers could carry directly at Diop before Davis gets back."
+  ],
+  "sources": [
+   [
+    "Sports Mole · both projected teams and absences",
+    "https://www.sportsmole.co.uk/football/ipswich-town/relegation-battle/preview/ipswich-vs-chelsea-prediction-team-news-lineups_611973.html"
+   ],
+   [
+    "Sports Mole · João Pedro scan update, 28 Dec",
+    "https://www.sportsmole.co.uk/football/chelsea/injury-news/news/chelsea-given-pedro-injury-update-ahead-of-ipswich-game_611991.html"
+   ],
+   [
+    "Ipswich Town · Brentford starters",
+    "https://www.itfc.co.uk/news/2026/december/26/team-news---brentford--h-/"
+   ],
+   [
+    "Chelsea · Coventry starters",
+    "https://www.chelseafc.com/en/news/article/confirmed-chelsea-line-up-vs-coventry-city-271226"
+   ],
+   [
+    "TWTD · Aluko on Florentino’s role",
+    "https://t.twtd.co.uk/ipswich-town-news/53488/aluko-a-lot-to-be-proud-about-today"
+   ],
+   [
+    "Sky Sports · how Gusto and Palmer combined",
+    "https://www.skysports.com/football/coventry-vs-chelsea/report/559605"
+   ]
+  ]
+ },
+ "COV": {
+  "title": "Brentford can attack the space behind Mfuni",
+  "verdict": "Brentford have the better route to goal if Ouattara can turn Coventry’s left wing-back. One goal in their last two games tempers that advantage. Coventry can change the contest by restoring Rudoni behind Thomas-Asante, particularly if Brentford send both full-backs forward together.",
+  "teams": [
+   {
+    "xi": [
+     [
+      "Rushworth"
+     ],
+     [
+      "Amenda",
+      "Thomas",
+      "Pinnock"
+     ],
+     [
+      "Van Ewijk",
+      "Torp",
+      "Hamer",
+      "Mfuni"
+     ],
+     [
+      "Sakamoto",
+      "Gboho"
+     ],
+     [
+      "Thomas-Asante"
+     ]
+    ],
+    "selection": "I’d keep the back three from Chelsea and try Thomas-Asante for Chérif. Yirenkyi is suspended, with Awoniyi, Wright and Eccles injured. Rudoni returned to the bench on Sunday. Starting him in a 4-2-3-1 would give Coventry another runner beyond the striker."
+   },
+   {
+    "xi": [
+     [
+      "Kelleher"
+     ],
+     [
+      "Kayode",
+      "Ajer",
+      "Van den Berg",
+      "Lewis-Potter"
+     ],
+     [
+      "Sangaré",
+      "Janelt"
+     ],
+     [
+      "Ouattara",
+      "Damsgaard",
+      "Anthony"
+     ],
+     [
+      "Thiago"
+     ]
+    ],
+    "selection": "Kelleher is available after his one-game ban. I’d expect Sangaré to replace Yarmoliuk to cover Kayode’s advances. Collins, Hickey and Henry remain unavailable. Schade could take Anthony’s place if Andrews wants more runs behind Van Ewijk and fewer early crosses."
+   }
+  ],
+  "battles": [
+   [
+    "Ouattara can pull Pinnock wide",
+    "When Mfuni steps towards Kayode, Ouattara can sprint into the channel outside Pinnock. If Pinnock goes across, Thiago can attack the gap between him and Thomas. Coventry’s best answer is for Gboho to follow Kayode and leave Mfuni goal-side of Ouattara, sacrificing a potential outlet after a regain."
+   ],
+   [
+    "Damsgaard can escape the midfield pair",
+    "Thiago dropping towards Hamer can tempt the midfielder away from Damsgaard. If Torp is already closing Janelt, the Dane can receive the next pass facing Coventry’s back line. Thomas could step out with Thiago instead, but only if Amenda and Pinnock tuck in before Anthony makes a diagonal run."
+   ],
+   [
+    "Van Ewijk can trap Lewis-Potter",
+    "Lewis-Potter’s five goals make his forward runs a real concern for Coventry. There is a price if Hamer can release Van Ewijk quickly after possession changes. Sakamoto can pull Van den Berg inside to open that lane. Brentford can leave Janelt deeper to cover, reducing support for Damsgaard."
+   ]
+  ],
+  "watch": [
+   "See who follows Kayode on his first two overlaps. If Mfuni has to leave Ouattara, look for a cutback towards Thiago.",
+   "If Thomas-Asante’s first touches keep coming near halfway with nobody beyond him, Coventry may need Rudoni earlier than planned.",
+   "If Van Ewijk receives behind Lewis-Potter and Janelt arrives late, Coventry have a repeatable way to turn Brentford’s left flank around."
+  ],
+  "ahead": [
+   "Coventry can drop both wing-backs and challenge Brentford to beat three centre-backs in the air. Schade attacking the far post would make that strategy less comfortable, especially when Mfuni has followed Ouattara.",
+   "Lampard could remove a centre-back, put Rudoni behind Thomas-Asante and push Van Ewijk higher. That improves Coventry’s presence in the box but gives Anthony a long runway whenever Brentford clear."
+  ],
+  "sources": [
+   [
+    "Sports Mole · predicted teams, injuries and bans",
+    "https://www.sportsmole.co.uk/football/coventry-city/relegation-battle/preview/coventry-vs-brentford-prediction-team-news-lineups_611967.html"
+   ],
+   [
+    "Brentford · Coventry’s formation options",
+    "https://www.brentfordfc.com/en/news/match-previews-coventry-city-v-brentford-premier-league-30-12-2026"
+   ],
+   [
+    "RotoWire · Kelleher available again",
+    "https://www.rotowire.com/soccer/headlines/caoimhin-kelleher-news-available-again-after-one-game-ban-555272"
+   ],
+   [
+    "Chelsea · Coventry’s last starting XI",
+    "https://www.chelseafc.com/en/news/article/confirmed-chelsea-line-up-vs-coventry-city-271226"
+   ],
+   [
+    "Ipswich Town · Brentford’s last starting XI",
+    "https://www.itfc.co.uk/news/2026/december/26/team-news---brentford--h-/"
+   ],
+   [
+    "Brentford · Sangaré and Yarmoliuk rotation",
+    "https://www.brentfordfc.com/en/news/confirmed-ipswich-town-v-brentford-team-news-balcombe-premier-league-debut"
+   ]
+  ]
+ },
+ "CRY": {
+  "title": "Osorio can test Bournemouth’s reshuffled left flank",
+  "verdict": "Bournemouth have a slight edge if Evanilson returns to connect their front four. Palace have taken six points from four league games, though, and Truffert’s suspension gives Osorio a clear target. If Palace force Soler to defend facing his own goal, the balance could swing quickly.",
+  "teams": [
+   {
+    "xi": [
+     [
+      "Henderson"
+     ],
+     [
+      "Richards",
+      "Disasi",
+      "Canvot"
+     ],
+     [
+      "Mingueza",
+      "Wharton",
+      "Kamada",
+      "Mitchell"
+     ],
+     [
+      "Osorio",
+      "Pino"
+     ],
+     [
+      "Strand Larsen"
+     ]
+    ],
+    "selection": "With Mateta and Sarr injured, I’d try Strand Larsen for Nketiah to give Palace a target over Bournemouth’s midfield. Mingueza could replace Khalaili to support Osorio. Canvot started against Arsenal and gets the nod over Lerma on the left."
+   },
+   {
+    "xi": [
+     [
+      "Petrović"
+     ],
+     [
+      "Smith",
+      "Hill",
+      "Silva",
+      "Soler"
+     ],
+     [
+      "Adams",
+      "Scott"
+     ],
+     [
+      "Rayan",
+      "Kluivert",
+      "Tavernier"
+     ],
+     [
+      "Evanilson"
+     ]
+    ],
+    "selection": "Truffert’s fifth booking opens the left-back spot for Soler, with Juanlu and Tóth injured. I’d recall Evanilson after he began on the bench at Spurs. Kroupi could stay in the eleven behind him for a more direct threat than Kluivert."
+   }
+  ],
+  "battles": [
+   [
+    "Osorio against Soler",
+    "Wharton can find Osorio inside Soler as Mingueza accelerates outside. If Soler follows Osorio, Silva has to decide whether to leave Strand Larsen and cover the overlap. Bournemouth could ask Tavernier to track Mingueza all the way, but that puts one of their leading scorers a long way from Evanilson."
+   ],
+   [
+    "Evanilson can create the spare runner",
+    "Evanilson has six goals and five assists. A short run towards Scott could drag Disasi forwards, giving Kluivert a lane into the box. Palace can keep Disasi central by asking Kamada to challenge Evanilson instead. That solution leaves Scott more time to switch the ball to Rayan against Mitchell."
+   ],
+   [
+    "The first header and the loose ball",
+    "If Adams blocks the pass into Wharton, Henderson can go straight to Strand Larsen against Hill. The outcome depends on Pino reaching the loose ball before Scott. Bournemouth can move Adams closer to the centre-backs to collect knockdowns, which would reopen the shorter pass into Wharton on the next possession."
+   ]
+  ],
+  "watch": [
+   "If Osorio repeatedly receives on the turn inside Soler, Palace can attack before Bournemouth’s midfield recovers.",
+   "Watch Disasi when Evanilson drops. If Kluivert gets behind him twice, Palace’s three centre-backs are losing their numerical advantage.",
+   "If Tavernier is pinned near his own corner flag, Bournemouth are sacrificing a player with four away league goals to protect Soler."
+  ],
+  "ahead": [
+   "Palace have surrendered leads of three goals against Villa and two at Sunderland. Keeping Osorio high would force Soler to stay back instead of joining sustained pressure on the Palace right.",
+   "Palace could pair Nketiah with Strand Larsen and let Kamada deliver from deeper positions. With both wing-backs advancing, Tavernier should have more room to break into the space outside Richards."
+  ],
+  "sources": [
+   [
+    "Sports Mole · both projected teams and absences",
+    "https://www.sportsmole.co.uk/football/crystal-palace/relegation-battle/preview/crystal-palace-vs-bournemouth-prediction-team-news-lineups_611972.html"
+   ],
+   [
+    "The Stats Zone · selection alternatives and bans",
+    "https://www.thestatszone.com/crystal-palace-vs-bournemouth-preview-team-news-prediction-256623"
+   ],
+   [
+    "Crystal Palace · Arsenal starters",
+    "https://www.cpfc.co.uk/match/2645357/men/premier-league/2026-27/crystal-palace-vs-arsenal-2026-12-27/"
+   ],
+   [
+    "Last Word on Sports · Bournemouth starters at Spurs",
+    "https://lastwordonsports.com/football/2026/12/26/tottenham-vs-bournemouth-cl-dec/"
+   ],
+   [
+    "Opta Analyst · Palace’s second-half record",
+    "https://theanalyst.com/articles/crystal-palace-vs-arsenal-stats-premier-league-12-2026"
+   ]
+  ]
+ }
+};
+</script><script>
+
+const schedule=[
+ ['HUL','LEE',30,'03:30'],['TOT','BHA',30,'03:30'],['EVE','MCI',30,'04:15'],
+ ['COV','BRE',31,'03:30'],['CRY','BOU',31,'03:30'],['FUL','ARS',31,'03:30'],['MUN','SUN',31,'03:30'],
+ ['NEW','NFO',31,'03:30'],['AVL','LIV',31,'04:15'],['IPS','CHE',31,'04:15']
+]
+const context={
+ HUL:'Hull have allowed 95 shots on target, yet conceded only 17 goals. Leeds have created 50 big chances to Hull’s 26. The question is whether Leeds can get behind the back five before it sets.',
+ TOT:'Spurs average 61.4% possession and Brighton 59.6%. The difference is what follows. Brighton have created 67 big chances to Tottenham’s 34. Watch who can turn a midfield regain into a clear shot before the other side recovers.',
+ EVE:'City have allowed the fewest shots in the league, 172, but 40 big chances. Everton’s 45 big chances suggest they can find a good opening even if long spells pass without a shot.',
+ COV:'Brentford have allowed 271 shots but only 35 big chances. Coventry have allowed 292 shots and 47 big chances. The decisive difference may be how many second balls drop to a free player in the area.',
+ CRY:'Palace have taken just 168 shots to Bournemouth’s 260, yet trail only 48–52 on big chances. A quiet spell for Palace can still end in the clearest chance of the half.',
+ FUL:'Arsenal have allowed only 27 big chances. Fulham have created 31 and conceded 56. Fulham’s best chance of changing that pattern comes before Arsenal recover their shape.',
+ MUN:'United lead the league with 322 shots but have allowed 61 big chances. Sunderland have taken only 191 shots. A large United shot advantage could coexist with Sunderland getting the cleaner looks.',
+ NEW:'Forest have created 27.7 xG to Newcastle’s 21.0, yet Newcastle have outscored Forest 26–17. Check the quality of the first chances before trusting the form table.',
+ AVL:'Villa have scored 31 from 27.2 xG. Liverpool have scored 24 from 32.1. Liverpool also concede fewer big chances, 32 against 49. Villa need to keep turning a smaller number of openings into better finishes.',
+ IPS:'Ipswich have allowed 63 big chances and Chelsea 53. Chelsea’s attacking edge is substantial, but Ipswich should still look for the first forward pass when Chelsea’s full-backs advance.'
+}
+let activeFixture='HUL',view='Tactics'
+const kickoff=([a,b,d,t])=>`${d===30?'Wed':'Thu'} ${d} Dec · ${t} HKT`
+const formation=v=>v.xi.slice(1).map(row=>row.length).join('–')
+const fixtureTitle=f=>brief(by(f[0]))+' vs '+brief(by(f[1]))
+const tabsPreview=['Tactics','Predicted XIs','What to watch']
+const displayTab=['tactics','lineups','watch']
+const scheduleURL='https://www.premierleague.com/en/news/4713230'
+function previewCard(f){
+ const v=previews[f[0]]
+ return `<a class="meet" href="#preview/${f[0]}"><div class="eyebrow">Next match · ${kickoff(f)}</div><div class="row"><h3>${fixtureTitle(f)}</h3><span>Full preview</span></div><p>${v.title}</p></a>`
+}
+function menu(){
+ return `<aside class="fixtures card"><div class="bar"><h2>Fixtures</h2><small>Hong Kong time</small></div>${[30,31].map(d=>`<div class="day">${d==30?'Wednesday':'Thursday'} ${d} December</div>${schedule.filter(f=>f[2]==d).map(f=>`<a class="game ${activeFixture==f[0]?'chosen':''}" ${activeFixture==f[0]?'aria-current="page"':''} href="#preview/${f[0]}/${displayTab[tabsPreview.indexOf(view)]}"><div>${f.slice(0,2).map(k=>`<span>${kit(k,24)}${brief(by(k))}</span>`).join('')}</div><time>${f[3]}</time></a>`).join('')}`).join('')}</aside>
+ <select class="mobile fixturePicker" aria-label="Select fixture" onchange="go('preview/'+this.value+'/${displayTab[tabsPreview.indexOf(view)]}')">${schedule.map(f=>`<option value="${f[0]}" ${activeFixture==f[0]?'selected':''}>${fixtureTitle(f)} · ${f[2]} Dec ${f[3]}</option>`).join('')}</select>`
+}
+function pitchLineup(k,v){
+ return `<article class="formation"><div class="row"><h3>${brief(by(k))}</h3><b>${formation(v)}</b></div>
+ <div class="field" aria-label="${by(k).name} predicted starting eleven">
+ <svg class="lines" preserveAspectRatio="none" viewBox="0 0 300 420" aria-hidden="true"><path d="M9 10H291V410H9ZM9 210H291M66 10V73H234V10M113 10V32H187V10M66 410V347H234V410M113 410V388H187V410"/><circle cx="150" cy="210" r="35"/><path d="M125 73Q150 98 175 73M125 347Q150 322 175 347"/><circle cx="150" cy="210" r="1.8"/></svg>
+ ${v.xi.map(row=>`<div class="unit" style="--n:${row.length}">${[...row].reverse().map(name=>`<div class="footballer">${kit(k,35)}<span>${name}</span></div>`).join('')}</div>`).join('')}</div>
+ <h4>${k} selection notes</h4><p>${v.selection}</p></article>`
+}
+function signal(f){
+ const [a,b]=f.slice(0,2).map(by)
+ return `<section class="box dataread"><div class="eyebrow">What the numbers say</div><p>${context[a.id]}</p>
+ ${table(['Through MW17',a.id,b.id],[['Season xGD',signed(a.xgd),signed(b.xgd)],['Big chances for / against',a.big+' / '+a.ba,b.big+' / '+b.ba],['Last 5 xGD',signed(a.fgd),signed(b.fgd)],['Home / away points per game',fix(a.home.ppg,2),fix(b.away.ppg,2)]])}
+ <div class="row"><small>xGD = expected goal difference</small><a href="#compare/${a.id}/${b.id}">Compare stats</a></div></section>`
+}
+function previewPage(){
+ let f=getFixture(activeFixture),[a,b]=f,v=previews[a]
+ let section=view==='Tactics'?`<div class="eyebrow">Matchup verdict</div><h2>${v.title}</h2><p>${v.verdict}</p>
+ <div class="battles"><h3>Key tactical battles</h3><ul>${v.battles.map(([title,note])=>`<li><h4>${title}</h4><p>${note}</p></li>`).join('')}</ul></div>
+ ${signal(f)}`:
+ view==='Predicted XIs'?`<h2>Projected starting lineups</h2><p class="muted">Both sides attack towards the top. These are projections based on recent games and team news.</p>
+ <div class="pairfields">${v.teams.map((t,i)=>pitchLineup(f[i],t)).join('')}</div>`:
+ `<div class="eyebrow">Opening 15 minutes</div><h2>What to watch</h2><ul class="watchlist">${v.watch.map(s=>`<li>${s}</li>`).join('')}</ul>
+ <div class="section"><h3>How the first goal changes the game</h3>
+ ${v.ahead.map((x,i)=>`<div class="box"><h4 class="team">${kit(f[i])} If ${brief(by(f[i]))} lead</h4><p>${x}</p></div>`).join('')}</div>${signal(f)}`
+ const sources=[...v.sources,['Premier League · Fixture times',scheduleURL],...links.slice(0,3),...[a,b].map(k=>['PL Stats · '+by(k).name,seasonURL(by(k))])]
+ return `<div class="previewLayout">${menu()}<article class="card dossier">
+ <div class="duel"><div class="time">${kickoff(f)}</div><div class="sides">${[a,b].map((k,i)=>`${i?'<span class="versus">vs</span>':''}<a href="#league/${k}" title="Open ${by(k).name} report">${kit(k,62)}<div><h2>${brief(by(k))}</h2><small>${i?'Away':'Home'} &nbsp; · &nbsp; ${formation(v.teams[i])}</small></div></a>`).join('')}</div></div>
+ <div class="tabs gameTabs">${tabsPreview.map((s,i)=>`<button class="${view==s?'active':''}" aria-pressed="${s==view}" onclick="go('preview/${a}/${displayTab[i]}')">${s}</button>`).join('')}</div>
+ <div class="pad">${section}
+ <details class="section"><summary>Team news and sources</summary><p class="muted">Projected on 29 December 2026 from published team news, recent selections and tactical fit. Recheck late fitness calls before kickoff. Season and recent xG use different models.</p>${sources.map(link).join('')}<a href="#guide">Data methods</a></details></div>
+ <div class="footer"><a class="button" href="#league/${a}/Tactics">${a} report</a><a class="button" href="#league/${b}/Tactics">${b} report</a><a class="button" href="#compare/${a}/${b}">${icon('compare')}Compare</a></div></article></div>`
+}
+
+
+</script><script>
+
+const {clubs,games,players,creators}=DATA, $=s=>document.getElementById(s), by=id=>clubs.find(c=>c.id===id)
+const week=17, cut='27 Dec 2026', months=['','','','','','','','','Aug','Sep','Oct','Nov','Dec']
+const short={BHA:'Brighton',NEW:'Newcastle',MCI:'Man City',MUN:'Man United',NFO:'Nottm Forest',TOT:'Tottenham',BOU:'Bournemouth',COV:'Coventry',IPS:'Ipswich',LEE:'Leeds'}
+const brief=c=>short[c.id]||c.name
+const faces=['ARS','MCI','BHA','LIV','AVL','LEE','BRE','CHE','HUL','NEW','TOT','BOU','NFO','EVE','SUN','COV','MUN','FUL','CRY','IPS']
+const palette=['e22835 ffffff s','82caee ffffff','1672cb ffffff v','c61931 ffffff','822443 89c7ed s','ffffff f7c935','e12835 ffffff v','1951b6 ffffff','ffae16 1a2122 v','1b2125 ffffff v','ffffff 16244a','d42038 222528 v','ed2035 ffffff','1544ad ffffff','ffffff d22337 v','87d0ed 244983','d81c30 221f29','ffffff 232731','174cbd ee2e40 v','2558b6 ffffff']
+function kit(id,w=27){
+const [a,b,t]=palette[faces.indexOf(id)].split(' '),shape='M22 4L11 8 1 24 11 30 16 24 16 57 48 57 48 24 53 30 63 24 53 8 42 4Q32 13 22 4Z'
+return `<svg aria-hidden="true" class="kit" width="${w}" height="${w}" viewBox="0 0 64 64"><path fill="#${a}" d="${shape}"/><g fill="#${b}">${t=='s'?'<path d="M22 4L11 8 1 24 11 30 16 24ZM42 4L53 8 63 24 53 30 48 24Z"/>':t=='v'?'<path d="M19 7h5v50h-5zM29 9h6v48h-6zM40 7h5v50h-5z"/>':''}<path d="M21 5Q32 18 43 5L40 4Q32 11 24 4ZM1 24l10 6 2-3-10-6zm62 0-10 6-2-3 10-6z"/></g><path d="M16 24l3-7v37h26V17l3 7v33H16Z" fill="#0a291c" opacity=".09"/><path fill="none" stroke="#18352d" stroke-opacity=".35" stroke-width="1.4" d="${shape}"/><path fill="#fff" opacity=".86" stroke="#1235" d="M38 16h6v5l-3 2-3-2z"/></svg>`
+}
+const icons={compare:'M3 6h12v13H3zM9 6V3h12v13h-6',calendar:'M3 5h18v16H3zM7 3v4m10-4v4M3 11h18',ask:'M20 15a2 2 0 0 1-2 2H9l-6 4V5a2 2 0 0 1 2-2h13a2 2 0 0 1 2 2zM8 9h7m-7 4h4',notes:'M5 3h14v18H5zM9 8h6m-6 4h6m-6 4h3',close:'M5 5l14 14M19 5 5 19',swap:'M4 8h15l-4-4M20 16H5l4 4'}
+const icon=i=>`<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="${icons[i]}"/></svg>`
+const links=[['PL Standings · League table and form','https://www.plstandings.com/'],['PredictStats · Season xG, xGA and xPts','https://predictstats.com/en/stats/premier-league/xg'],['Balonario · Match-by-match xG','https://balonario.com/en/competition/premier-league/matchday-17/'],['Timeline · Finishing','https://www.timelinesoccer.com/epl/2026-27/players/expected-goals/'],['Timeline · Chance creation','https://www.timelinesoccer.com/epl/2026-27/players/creativity/']]
+const link=([label,url])=>`<a href="${url}" target="_blank" rel="noopener noreferrer">${label}</a>`
+const seasonURL=c=>'https://plstats.uk/teams/'+c.slug+'/stats/'
+const fix=(x,n=1)=>x==null?'–':Number(x).toFixed(n),signed=(x,n=1)=>(x>0?'+':'')+fix(x,n)
+const color=x=>x>0?'pos':x<0?'neg':''
+const gap=(x,n=1)=>`<span class="gap ${color(x)}">${signed(x,n)}</span>`
+const result=r=>`<span class="res ${r}">${r}</span>`
+const form=c=>`<span class="form" aria-label="Last five, oldest first, ${c.form}">${[...c.form].map(result).join('')}</span>`
+function log(id){return games.filter(m=>m[2]==id||m[3]==id).map(([week,date,a,b,g,h,x,y])=>{const home=a===id,[gf,ga,xf,xa]=home?[g,h,x,y]:[h,g,y,x],r=gf>ga?'W':gf<ga?'L':'D'
+return {week,date:(date%100)+' '+months[Math.floor(date/100)],home,venue:home?'H':'A',opp:home?b:a,gf,ga,xf,xa,r,points:r=='W'?3:r=='D'?1:0}})}
+function sum(ms){const n=ms.length,s=k=>ms.reduce((a,m)=>a+m[k],0),gf=s('gf'),ga=s('ga'),xf=s('xf'),xa=s('xa'),pts=s('points'),gd=gf-ga,xgd=+(xf-xa).toFixed(1),rec=['W','D','L'].map(r=>ms.filter(m=>m.r==r).length).join('–')
+return {n,pts,ppg:pts/n,gf,ga,gd,xf,xa,xgd,rec,form:ms.map(m=>m.r).join('')}}
+for(let c of clubs){c.diff=+(c.pts-c.xp).toFixed(1);c.ms=log(c.id);c.last=sum(c.ms.slice(-5));c.home=sum(c.ms.filter(m=>m.home));c.away=sum(c.ms.filter(m=>!m.home));c.fpts=c.last.pts;c.gd=c.gf-c.ga;c.fgd=c.last.xgd;c.bigDiff=c.big-c.ba}
+const fixtures=schedule
+const getFixture=id=>fixtures.find(f=>f.slice(0,2).includes(id))
+const trend={
+ARS:'The last five include big advantages against Brentford and Bournemouth but a 1.9 xG deficit against United. Two draws can mean very different things. Check chance supply in settled play before putting the blame on finishing.',
+MCI:'City matched or beat their opponent on xG in all five. The largest margins came against Chelsea and Hull. The gap at Newcastle was just 0.5, worth remembering when judging the away recovery.',
+BHA:'Ipswich and Fulham account for the entire net xG advantage of the last five. The attack is producing, but those two performances give a flattering picture of the typical margin against stronger opposition.',
+LIV:'Liverpool created a 1.7 xG advantage against both Leeds and Hull and drew both. Chelsea won the chance battle by 2.3. The finishing problem is real, but it cannot explain every dropped point.',
+AVL:'Three straight wins include a negative chance balance against Chelsea. Villa are scoring efficiently while conceding more big chances than they create. Check how easily the next opponent can play through the first press.',
+LEE:'Fulham alone produced a 2.3 xG advantage for Leeds. Liverpool had the upper hand by 1.7. The season-long big-chance balance is much stronger than this five-game run against several top sides.',
+BRE:'No positive xG margin in five, though Arsenal account for 2.5 of the 3.7 deficit. Ipswich also created more on this measure. Keeping the score close and making enough chances to win need separate assessments.',
+CHE:'Chelsea won the xG battle in four of five, but the Liverpool game alone accounts for the net advantage. The return of a clinical striker changes the attack faster than it changes the defence.',
+HUL:'Hull took eight points from five while losing the xG battle four times. They beat Bournemouth and Spurs by a combined 4–0 from 1.8 xG against 3.9. At home they’re almost level on chances, at −0.03 xGD per game. Away, it falls to −0.50. Ninth looks generous, especially on the road.',
+NEW:'Three wins in five came with an almost even chance balance. Each of the five margins was 0.5 xG or smaller. Small changes in finishing or keeper performance can swing this run quickly.',
+TOT:'None of the last five xG margins exceeded 0.4 either way. The Hull loss and Bournemouth win went against the chance balance. A narrow scoreline is a poor guide to whether the attack is improving.',
+BOU:'Winless in five despite creating more xG in four. The Arsenal defeat pulls the aggregate down sharply. Look at the number and quality of the chances their forwards keep getting before writing off the attack.',
+NFO:'Forest sit far below their season xPts, yet their last five are almost level on chances. The Everton win was convincing. Against United the margin was tiny, so the season deficit alone offers little reason to expect an immediate rebound.',
+EVE:'One point from five despite a marginally positive chance balance. Everton created more against Villa, Fulham and Sunderland. The drop in results is steeper than the drop in opportunities.',
+SUN:'Eight points from five with a negative chance balance. Sunderland took the win at Everton despite trailing by 0.5 xG. The switch of shape deserves attention, with its defensive cost still to be tested.',
+COV:'Four successive negative xG margins since beating Ipswich. Against Chelsea the gap was smaller than the score suggests, but the pattern across opponents points to a persistent problem keeping teams out.',
+MUN:'United were ahead on xG in three of five, including a 1.9 advantage against Arsenal. The 2–0 win over Forest was much closer on chances. The earlier loss may tell us more about progress in open play than the win.',
+FUL:'Leeds and Brighton alone put Fulham 5.4 xG in the red. The earlier three games were closer. The latest defeats reflect a sharp deterioration in chances as well as poor finishing.',
+CRY:'Palace took six points despite losing the xG comparison in every one of the five games. The deficits were often small, but the run offers little evidence they can regularly play from ahead.',
+IPS:'Ipswich shaded both Newcastle and Brentford on xG but took one point from those two games. Brighton inflicted most of the recent deficit. Check whether the midfield changes survive against a stronger press.'}
+let id='HUL',tab='Overview',sort='rank',dir=1,mode='Season',page='league',mobileTable=false,home='HUL',away='LEE',period='Venue',playerClub='',playerMode='Finishing',pkey=3,pdir=-1,query='',mins=0
+const options=(list,sel)=>list.map(x=>`<option ${sel===x?'selected':''}>${x}</option>`).join('')
+const clubOpts=(sel,except)=>[...clubs].filter(c=>c.id!=except).sort((a,b)=>a.name.localeCompare(b.name)).map(c=>`<option value="${c.id}" ${c.id==sel?'selected':''}>${c.name}</option>`).join('')
+const btn=(s,i,f,cl='')=>`<button class="btn ${cl}" aria-label="${s}" onclick="${f}">${icon(i)}${s}</button>`
+const arrow=(a,b,n)=>a===b?n>0?' ▴':' ▾':''
+function standings(){
+let cols=mode=='Season'?[['pts','Pts'],['xp','xPts'],['diff','Gap']]:mode=='Last five'?[['fpts','Pts'],['fgd','xGD']]:mode=='Chances'?[['big','For'],['ba','Ag.'],['bigDiff','Gap']]:[['xg','xG'],['xga','xGA'],['xgd','xGD']]
+let rows=[...clubs].sort((a,b)=>dir*(a[sort]-b[sort])||a.rank-b.rank)
+const th=([k,label],cl='')=>`<th class="${cl}" aria-sort="${sort==k?(dir>0?'ascending':'descending'):'none'}"><button onclick="order('${k}')">${label}${arrow(k,sort,dir)}</button></th>`
+return `<div class="bar"><h2>League table</h2><select aria-label="Table metrics" onchange="mode=this.value;sort=mode=='Last five'?'fpts':mode=='Chances'?'bigDiff':mode=='Expected goals'?'xgd':'rank';dir=sort=='rank'?1:-1;draw()">${options(['Season','Expected goals','Chances','Last five'],mode)}</select></div>
+<div class="scroll"><table class="league"><thead><tr>${th(['rank','#'])}<th class="l">Club</th>${mode=='Last five'?'<th class="c">Last 5</th>':th(['fpts','Last 5'],'c')}${cols.map(v=>th(v)).join('')}</tr></thead>
+<tbody>${rows.map(c=>`<tr class="${c.id==id?'sel':''}" onclick="choose('${c.id}')"><td>${c.rank}</td><td class="l"><button class="team" aria-label="Open ${c.name} report">${kit(c.id)}<span class="label">${brief(c)}</span></button></td><td>${form(c)}</td>${cols.map(([k])=>`<td>${['diff','xgd','fgd','bigDiff'].includes(k)?gap(c[k],k=='bigDiff'?0:1):['xg','xga','xp'].includes(k)?fix(c[k]):'<b>'+c[k]+'</b>'}</td>`).join('')}</tr>`).join('')}</tbody></table></div>
+<div class="tfoot">${({Season:'Gap = points minus expected points.',Chances:'Big chances created, conceded and the difference.', 'Expected goals':'Season xG for, against and difference.','Last five':'Points and xG difference in the last five games.'})[mode]} Form runs oldest to newest. Select a heading to sort.</div>`
+}
+function order(k){dir=k===sort?-dir:['rank','xga','ba'].includes(k)?1:-1;sort=k;$('standings').innerHTML=standings()}
+function choose(k){id=k;mobileTable=false;tab='Overview';go('league/'+id);if(innerWidth<=900)window.scrollTo(0,0);else if(scrollY>200)window.scrollTo(0,document.querySelector('.layout').offsetTop-12)}
+function compare(k){let f=getFixture(k);go('compare/'+f[0]+'/'+f[1])}
+function chart(c){
+let ms=c.ms.slice(-5),ceil=Math.ceil(Math.max(...ms.map(m=>Math.max(m.xf,m.xa)))+.42)
+const col=(v,cl)=>`<i class="${cl}" style="height:${100*v/ceil}%"><span>${fix(v)}</span></i>`
+return `<div class="section"><div class="row"><h3 style="margin:0">Last five matches</h3><div class="legend"><span><i class="for"></i>xG</span><span><i class="against"></i>xGA</span></div></div><div class="chart"><div class="plot" style="--h:${100/ceil}%">${Array.from({length:ceil},(_,i)=>`<span class="tick" style="bottom:${i*100/ceil}%">${i}</span>`).join('')}${ms.map(m=>`<div class="pair" title="${m.date} · ${by(m.opp).name} (${m.venue})">${col(m.xf,'for')}${col(m.xa,'against')}</div>`).join('')}</div><div class="xaxis">${ms.map(m=>`<div>${m.opp} <span style="font-weight:400">${m.venue}</span><small>${m.gf}–${m.ga}</small></div>`).join('')}</div></div><div class="row"><small>Balonario · Team score first</small><button class="pos" onclick="switchTab('Matches')">All matches</button></div></div>`
+}
+
+
+function table(headers,rows){return `<div class="scroll"><table class="compact"><thead><tr>${headers.map(s=>'<th>'+s+'</th>').join('')}</tr></thead><tbody>${rows.map(row=>'<tr>'+row.map(s=>'<td>'+s+'</td>').join('')+'</tr>').join('')}</tbody></table></div>`}
+const rank=(c,key,asc=false)=>1+clubs.filter(v=>asc?v[key]<c[key]:v[key]>c[key]).length
+const bigName=id=>by(id).name
+const isFot=k=>reports[k].sources.some(s=>s[0].includes('FotMob'))
+function panel(c){
+let k=c.id,t=reports[k],f=getFixture(k),s=c.last
+if(tab=='Overview')return `<div class="eyebrow">Scouting verdict</div><h2>${t.headline}</h2><p>${trend[k]}</p>${chart(c)}
+
+<div class="section"><h3>Season performance</h3>${table(['Measure','Actual','Expected','Gap'],[['Points',c.pts,fix(c.xp),gap(c.diff)],['Scored',c.gf,fix(c.xg),gap(c.gf-c.xg)],['Conceded',c.ga,fix(c.xga),signed(c.ga-c.xga)],['Goal difference',signed(c.gd,0),signed(c.xgd),gap(c.gd-c.xgd)]])}<small>Actual minus expected · PredictStats</small></div>
+<div class="section"><h3>Form by venue and opponent</h3>${splits(c)}</div>`
+if(tab=='Tactics')return `<div class="eyebrow">In possession</div><h2>${t.headline}</h2><p>${t.attack}</p>
+<div class="section"><h3>Out of possession</h3><p>${t.defence}</p></div><div class="box"><h3>What to watch</h3><p>${t.test}</p></div>
+<div class="section"><h3>How they compare</h3>${table(['Per match','Team','League','Rank'],[['Possession','pos'],['Shots','shots'],['On target','sot'],['Big chances','big'],['Corners','corn'],['Shots faced','sa',1],['On target faced','sta',1],['Big chances faced','ba',1],['Clean sheets','cs']].map(([label,key,asc])=>{const fmt=v=>key=='pos'?fix(v)+'%':key=='cs'?Math.round(100*v/week)+'%':fix(v/week,2);return [label,fmt(c[key]),fmt(clubs.reduce((s,v)=>s+v[key],0)/20),'#'+rank(c,key,asc)]}))}<small>PL Stats · Fewer chances or shots faced rank higher. Clean sheets shown as a share of matches.</small></div>`
+if(tab=='Players')return `<div class="eyebrow">Player watch</div><h2>Four players to follow</h2><small>${isFot(k)?'FotMob':'Timeline'} estimates · Gaps describe past performance. Small samples can swing quickly.</small>${t.players.map(([name,type,note])=>`<div class="player"><div class="row"><h3>${name}</h3><span class="pill ${type.split(' ')[0].toLowerCase()}">${type}</span></div><p>${note}</p></div>`).join('')}<div class="section"><div class="row"><h3>Leading shooters by xG</h3><button class="pos" onclick="openPlayers('${k}')">Full table</button></div>${table(['Player','Min','G','xG','G − xG'],players.filter(p=>p[0]==k).slice(0,6).map(([,name,m,g,x])=>[name,m,g,fix(x,2),gap(g-x,2)]))}<small>Timeline · Model estimates may differ from the notes.</small></div>`
+return `<div class="eyebrow">Last five</div><h2>${s.pts} points · ${signed(s.xgd)} xGD</h2><p>${trend[k]}</p>${chart(c)}<div class="section"><h3>Form by venue and opponent</h3>${splits(c)}</div>
+<div class="section"><h3>Match log</h3><p class="muted">Newest first. Team score first. Select a date for the source.</p>${table(['Date','Opp.','Result','Score','xG','xGA'],[...c.ms].reverse().map(m=>[`<a class="pos" target="_blank" rel="noopener" href="https://balonario.com/en/competition/premier-league/matchday-${m.week}/">${m.date}</a>`,m.opp+' '+m.venue,result(m.r),m.gf+'–'+m.ga,fix(m.xf),fix(m.xa)]))}<small>Balonario · Rounded match estimates can differ from the season model.</small></div>`
+}
+function splits(c){return table(['Split','W–D–L','Pts/G','GF–GA','xGD/G'],[['Home',c.home],['Away',c.away],['Last 5',c.last],['vs 1–10',sum(c.ms.filter(m=>by(m.opp).rank<=10))],['vs 11–20',sum(c.ms.filter(m=>by(m.opp).rank>10))]].map(([label,m])=>[label,m.rec,fix(m.ppg,2),m.gf+'–'+m.ga,gap(m.xgd/m.n,2)]))+'<small>Balonario · xG difference per game. Opponents grouped by their position after MW17, across both venues.</small>'}
+function readNote(k){try{return localStorage.getItem('tl26-'+k)||''}catch{return ''}}
+function report(){
+let c=by(id),t=reports[id],all=[...t.sources,['PL Stats · Team and player totals',seasonURL(c)],...links]
+return `<div class="hero">
+<svg class="pitch" viewBox="0 0 220 340" fill="none" stroke="white" stroke-width="1.6" aria-hidden="true"><path d="M8 8H212V332H8ZM8 170H212M47 8V60H173V8M79 8V26H141V8M47 332V280H173V332M79 332V314H141V332"/><circle cx="110" cy="170" r="31"/><circle cx="110" cy="170" r="3" fill="white"/><path d="M84 60Q110 88 136 60M84 280Q110 252 136 280"/></svg>
+<div class="mark">${kit(c.id,66)}<div><h2>${c.name}</h2><small>${sum(c.ms).rec} W–D–L &nbsp; · &nbsp; ${c.pts} points</small></div>${btn('Compare','compare',"compare('"+id+"')")}</div>
+<div class="statline">${[['Position','#'+c.rank],['xPts rank','#'+c.xrank],['xGD',signed(c.xgd)],['Pts gap',signed(c.diff)]].map(([l,v],i)=>`<div><small>${l}</small><b class="${i==3?'lime':''}">${v}</b></div>`).join('')}</div></div>
+<div class="tabs">${['Overview','Tactics','Players','Matches'].map(v=>`<button class="${v==tab?'active':''}" aria-pressed="${tab==v}" onclick="switchTab('${v}')">${v}</button>`).join('')}</div>
+<div class="pad">${previewCard(getFixture(id))}${panel(c)}
+
+<details><summary>Sources for ${brief(c)}</summary>${all.filter((v,i)=>all.findIndex(a=>a[1]==v[1])==i).map(link).join('')}<a href="#guide">Model differences and definitions</a></details></div>
+<div class="footer">${btn(readNote(id)?'Edit note':'Add note','notes','note()')}</div>`
+}
+function switchTab(v){tab=v;$('nav').querySelector('a[href^="#league"]').href='#league/'+id+'/'+tab;history.replaceState(null,'','#league/'+id+'/'+tab);$('report').innerHTML=report()}
+function league(){return `<div class="layout ${mobileTable?'showtable':''}"><div class="mobile switcher"><button class="btn" onclick="mobileTable=!mobileTable;draw()">${mobileTable?'Team report':'League table'}</button><select aria-label="Select team" onchange="choose(this.value)">${clubOpts(id)}</select></div><section class="card standings" id="standings">${standings()}</section><section class="card report" id="report">${report()}</section></div>`}
+function comparison(){
+let a=by(home),b=by(away),f=fixtures.find(v=>v[0]===home&&v[1]===away),season=period=='Season',venue=period=='Venue'
+let metrics=c=>{let m=season?sum(c.ms):venue?c.id==home?c.home:c.away:period=='Last five'?c.last:sum(c.ms.filter(m=>(by(m.opp).rank<=10)===(period=='vs top half')))
+return [m.n,m.ppg,m.gf/m.n,m.ga/m.n,(season?c.xg:m.xf)/m.n,(season?c.xga:m.xa)/m.n,(season?c.xgd:m.xgd)/m.n,...(season?[c.big/week,c.ba/week,c.shots/week,c.sa/week,c.pos]:[])]}
+let left=metrics(a),right=metrics(b),labels=['Games','Points/G','Goals/G','Conceded/G','xG/G','xGA/G','xGD/G','Big chances/G','Big faced/G','Shots/G','Shots faced/G','Possession %']
+return `<div class="compare"><div class="vs"><select aria-label="Home club" onchange="go('compare/'+this.value+'/'+away)">${clubOpts(home,away)}</select>${btn('','swap',"go('compare/'+away+'/'+home)").replace('aria-label=""','aria-label="Swap home and away"')}<select aria-label="Away club" onchange="go('compare/'+home+'/'+this.value)">${clubOpts(away,home)}</select></div>
+<div class="card pad"><div class="pickers">${[a,b].map((c,i)=>`<div class="mark"><small>${i?'Away':'Home'} · #${c.rank}</small>${kit(c.id,58)}<h3>${brief(c)}</h3>${form(c)}</div>`).join('')}</div>
+<div class="vs" style="margin-top:22px"><select aria-label="Comparison period" onchange="period=this.value;draw()"><option value="Venue" ${venue?'selected':''}>Home vs away records</option>${options(['Season','Last five','vs top half','vs bottom half'],period)}</select></div>
+${left.map((v,i)=>{let w=right[i],den=Math.max(Math.abs(v),Math.abs(w),.001);const line=(n,t)=>`<div><b>${i==6?signed(n,2):fix(n,i==0?0:i==11?1:2)}</b><span class="track"><i class="${t}" style="width:${Math.abs(n)/den*100}%"></i></span></div>`;return `<div class="split">${line(v,'for')}<small>${labels[i]}</small>${line(w,'against')}</div>`}).join('')}
+<small>${season?'PredictStats xG and PL Stats events':'Balonario match estimates'} · Bars show magnitude relative to the larger value in each row. Form always shows the last five overall.</small>
+${f?previewCard(f):''}
+<div class="footer" style="margin-top:18px;padding-bottom:0"><small>Raw averages. Opponent groups use MW17 positions.</small></div></div>
+<div class="pickers" style="margin-top:20px">${[a,b].map(c=>`<div class="card pad"><div class="eyebrow">${c.name}</div><h2>${reports[c.id].headline}</h2><p>${reports[c.id].test}</p><div class="section"><h3>Key players</h3><p>${reports[c.id].players.slice(0,3).map(p=>p[0]).join(' · ')}</p></div><br><a class="button" href="#league/${c.id}/Tactics">Read tactics</a></div>`).join('')}</div></div>`
+}
+function openPlayers(k){mins=0;query='';playerMode='Finishing';pkey=3;pdir=-1;go('players/'+k)}
+function indexPage(){
+return `<section class="card"><div class="bar"><div class="actions"><select aria-label="Player metric" onchange="playerMode=this.value;pkey=playerMode=='Finishing'?3:4;pdir=-1;draw()">${options(['Finishing','Creation'],playerMode)}</select>
+<select aria-label="Filter by club" onchange="go('players/'+this.value)"><option value="">All clubs</option>${clubOpts(playerClub)}</select>${playerMode=='Finishing'?`<select aria-label="Minimum minutes" onchange="mins=+this.value;playerTable()"><option value="0">All minutes</option>${[450,900,1350].map(m=>`<option value="${m}" ${mins==m?'selected':''}>${m}+ min</option>`).join('')}</select>`:''}</div><input type="search" class="lookup" id="lookup" placeholder="Search players" aria-label="Search players" oninput="query=this.value;playerTable()"></div>
+<div id="plist"></div></section>`
+}
+const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replaceAll('ø','o')
+function playerTable(){
+const shot=playerMode=='Finishing',labels=shot?['Club','Player','Min','Goals','xG','G − xG','xG/90']:['Club','Player','Assists','xA','Chances','Big chances','A − xA']
+const rows=(shot?players:creators).filter(p=>(!playerClub||p[0]==playerClub)&&(!shot||p[2]>=mins)&&norm(p[1]+' '+by(p[0]).name).includes(norm(query))).map(p=>shot?[...p,+(p[3]-p[4]).toFixed(2),90*p[4]/p[2]]:[...p,p[3]==null?null:+(p[2]-p[3]).toFixed(2)])
+rows.sort((a,b)=>a[pkey]==null?1:b[pkey]==null?-1:pdir*(typeof a[pkey]=='string'?a[pkey].localeCompare(b[pkey]):a[pkey]-b[pkey]))
+$('plist').innerHTML=`<div class="tfoot" style="padding-top:0">${rows.length} players · ${shot?'Goals above or below expected, including penalties. Use the minutes filter to limit small samples.':'Chances and big chances created. A dash means the source omits xA.'} Select a player for their club report.</div><div class="scroll"><table><thead><tr>${labels.map((l,i)=>`<th class="${i<2?'l':''}"><button onclick="pdir=pkey==${i}?-pdir:${i<2?1:-1};pkey=${i};playerTable()">${l}${arrow(i,pkey,pdir)}</button></th>`).join('')}</tr></thead><tbody>${rows.map(([k,n,...v])=>`<tr class="pick" onclick="go('league/${k}/Players')"><td><span class="team">${kit(k,23)}${k}</span></td><td class="l"><button>${n}</button></td>${v.map((x,i)=>'<td>'+(x==null?'–':i==(shot?3:4)?gap(x,2):(shot?[2,4]:[1]).includes(i)?fix(x,2):x)+'</td>').join('')}</tr>`).join('')}</tbody></table></div><div class="tfoot">Timeline Football · ${shot?'Players with a published positive xG total. Per 90 calculated from displayed xG and minutes.':'Players with recorded chances created.'} <a class="pos" href="#guide">Sources and definitions</a></div>`}
+
+
+function guide(){return `<div class="card pad guide"><h3>How to read the table</h3>
+<p>Start with the points gap. Then check how the chances were created, the quality of opponents and the score when those chances came. Compare home and away records before applying the verdict to a fixture.</p>
+<p><b>xG</b> adds up estimated scoring probabilities for shots. <b>xGA</b> measures the chances conceded. <b>xGD</b> is the difference. A high xG total can include penalties and late chances against a side protecting a lead. <b>xA</b> estimates expected assists. A big chance is a provider judgement about a particularly good scoring opportunity.</p>
+<p><b>xPts</b> estimates points from each game’s chance totals. PredictStats models both goal counts as independent Poisson variables and adds three times the win probability to the draw probability. The gap is actual points minus xPts. A positive gap can reflect finishing, saves, game state or chance. It does not tell you the next result. Ranks follow source order including ties before rounding.</p>
+<h3>What the numbers cover</h3>
+<p>The 2026/27 league through 27 December 2026 covers 170 fixtures. The table uses PL Standings and PredictStats. The points gap uses the displayed xPts, so rounding can shift it by 0.1. Season xGD uses the provider’s separately rounded figure. PL Stats supplies club event counts. Match logs, recent form commentary and venue xG use Balonario matchday pages 1–17, rounded to one decimal per match. Each date in a match log links to its source. Opponent splits use current positions, which can be influenced by the results being measured. They are a quick check on schedule strength. Season totals and match estimates come from different models and will not always add up.</p>
+<p>The player tables use Timeline’s finishing and creativity lists. Missing entries are not zeros. Player notes use the provider named on the club tab, sometimes with additional match sources. Differences between FotMob, Opta, Sky and Timeline can be material. Compare estimates within one source. A player above xG is not automatically due a drought.</p>
+<p>Team reports combine sourced observations with tactical interpretations. The figures are unadjusted for schedule, red cards and lineup changes. They do not establish a betting edge or account for prices.</p>
+<h3>Matchweek 18 previews</h3><p>Team news checked on 29 December 2026. Kickoffs use Hong Kong time, eight hours ahead of the UK in December. Projections combine last selections, reported availability and tactical judgement. The two XIs are possibilities. Late team news and rotation can change them. The tactical scenarios are interpretations, not forecasts of a particular result. Each fixture includes its sources.</p><p>This edition is a dated snapshot. Notes are stored in this browser only.</p>
+
+<div class="section links"><h3>Core sources</h3>${links.map(link).join('')}${link(['PL Stats · Team profiles','https://plstats.uk/teams/'])}<p class="muted">Source pages may update after the snapshot date. Each report lists its own match and tactics sources. Shirt icons are illustrative club colours.</p></div></div>`}
+const dialog=$('modal')
+function edit(title,sub,value){
+dialog.innerHTML=`<div class="row"><h2>${title}</h2><button onclick="dialog.close()" aria-label="Close">${icon('close')}</button></div><p>${sub}</p><textarea id="promptText" rows="8" aria-label="${title}"></textarea><div id="feedback" role="status" class="muted"></div><div class="actions"><button class="btn" onclick="dialog.close()">Close</button><button class="btn primary" onclick="saveNote()">Save note</button></div>`
+$('promptText').value=value;dialog.showModal()}
+function note(){edit(brief(by(id))+' notes','Saved only in this browser. Clear the text and save to remove your note.',readNote(id))}
+function saveNote(){try{localStorage.setItem('tl26-'+id,$('promptText').value.trim());dialog.close();$('report').innerHTML=report()}catch{$('feedback').textContent='This browser blocked local storage. Copy your note before closing.'}}
+
+
+
+
+const pages={preview:['Previews','Opponent previews','Premier League · Matchweek 18'],league:['League','Premier League','Team scouting and underlying performance'],compare:['Compare','Compare teams','Choose a home side and an away side.'],players:['Players','Player explorer','Compare finishing and chance creation across all 20 clubs.'],guide:['Methodology','Sources and methods','How to interpret and update this edition.']}
+function draw(){
+$('nav').innerHTML=Object.entries(pages).map(([k,v])=>`<a class="${page==k?'active':''}" href="#${k}${k=='preview'?'/'+(page=='league'?getFixture(id)[0]:activeFixture):k=='league'?'/'+(page=='preview'&&!getFixture(activeFixture).slice(0,2).includes(id)?activeFixture:id)+'/'+tab:k=='compare'?'/'+(page=='preview'?getFixture(activeFixture):page=='league'?getFixture(id):[home,away]).slice(0,2).join('/'):''}">${v[0]}</a>`).join('')
+$('main').innerHTML=`<div class="title"><div><h1>${pages[page][1]}</h1><p class="muted">${pages[page][2]}</p></div><div class="meta">${icon('calendar')} ${page=='preview'?'Team news · 29 Dec 2026':'Matchweek '+week+' &nbsp;·&nbsp; Through '+cut}</div></div>`+({preview:previewPage,league,compare:comparison,players:indexPage,guide})[page]()
+if(page=='players'){$('lookup').value=query;playerTable()}}
+function go(route){if(location.hash=='#'+route)routePage();else location.hash=route}
+function routePage(){
+const [p,a,b]=location.hash.slice(1).split('/'),old=page;page=Object.hasOwn(pages,p)?p:'preview'
+if(page=='preview'){activeFixture=getFixture(a)?.[0]||activeFixture;view=tabsPreview[displayTab.indexOf(b)]||'Tactics'}
+if(page=='league'){if(by(a))id=a;tab=['Tactics','Players','Matches'].includes(b)?b:'Overview';mobileTable=false}
+if(page=='compare'&&by(a)&&by(b)&&a!=b){home=a;away=b}
+if(page=='players'){playerClub=by(a)?a:''}
+draw();if(page!==old||page=='preview'||page=='league'&&innerWidth<=900)window.scrollTo(0,0)
+}
+window.addEventListener('hashchange',routePage);routePage()
+
+
+</script>
+</body></html>
